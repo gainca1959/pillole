@@ -1,0 +1,69 @@
+{
+  "formato": "pillole-lezioni",
+  "versione": 1,
+  "argomenti": {
+    "bio": {"n": "Biologia", "c": "#5b3a8c", "d": "Cellule, geni, cervello ed evoluzione"}
+  },
+  "lezioni": [
+    {"id": "bio1", "t": "bio", "ti": "I mitocondri", "s": "Le centrali energetiche venute da un batterio",
+     "c": [
+      "I mitocondri sono le centrali energetiche delle cellule: usano zuccheri e ossigeno per produrre ATP, la molecola che fornisce energia a quasi tutti i processi del corpo.",
+      "Il consumo è enorme: ogni giorno il nostro organismo produce e ricicla una quantità di ATP paragonabile al proprio peso corporeo.",
+      "I mitocondri hanno un piccolo DNA tutto loro, separato da quello del nucleo: nell'uomo circa 16.500 coppie di basi e 37 geni. Si eredita quasi esclusivamente dalla madre.",
+      "Secondo la teoria dell'endosimbiosi, sostenuta con forza da Lynn Margulis a partire dal 1967, i mitocondri discendono da batteri inglobati da un'altra cellula circa due miliardi di anni fa, e mai più digeriti."
+     ],
+     "k": "In ogni tua cellula lavorano i discendenti di antichi batteri: senza quell'alleanza la vita complessa non esisterebbe.",
+     "q": [
+      ["Da chi si eredita il DNA mitocondriale?", ["Dal padre", "Quasi solo dalla madre", "Da entrambi in parti uguali"], 1, "Per questo è usato per ricostruire le linee materne."],
+      ["Da che cosa discendono i mitocondri, secondo la teoria dell'endosimbiosi?", ["Da virus", "Da batteri inglobati da un'altra cellula", "Da cristalli minerali"], 1, "Lo suggerisce anche il fatto che hanno un DNA proprio."]
+     ]},
+    {"id": "bio2", "t": "bio", "ti": "CRISPR, le forbici dei geni", "s": "Da difesa dei batteri a terapia",
+     "c": [
+      "CRISPR nasce nei batteri: è un sistema di difesa con cui conservano frammenti del DNA dei virus che li hanno attaccati, per riconoscerli e tagliarli se tornano.",
+      "Nel 2012 Jennifer Doudna ed Emmanuelle Charpentier mostrarono che la proteina Cas9, guidata da un piccolo RNA, si può programmare per tagliare un punto preciso di qualsiasi DNA. Nel 2020 hanno ricevuto il Nobel per la chimica.",
+      "Funziona come un correttore di testo: l'RNA guida trova la sequenza, Cas9 la taglia e la cellula ripara il taglio, eliminando o modificando un gene.",
+      "Nel 2023 è stata approvata la prima terapia basata su CRISPR, per l'anemia falciforme e la beta-talassemia: le cellule del midollo del paziente vengono modificate in laboratorio e poi reinfuse."
+     ],
+     "k": "Una scoperta nata dallo studio dei batteri è diventata in pochi anni uno strumento per curare malattie genetiche.",
+     "q": [
+      ["Da dove viene il sistema CRISPR?", ["Dai batteri", "Dalle piante", "È stato inventato da zero in laboratorio"], 0, "È il loro sistema di difesa contro i virus."],
+      ["Che cosa guida Cas9 nel punto giusto del DNA?", ["Un piccolo RNA", "Un anticorpo", "Un campo magnetico"], 0, "L'RNA guida riconosce la sequenza da tagliare."]
+     ]},
+    {"id": "bio3", "t": "bio", "ti": "Come funziona un vaccino", "s": "La memoria del sistema immunitario",
+     "c": [
+      "Nel 1796 il medico inglese Edward Jenner inoculò a un bambino materiale preso da una lesione di vaiolo bovino, una malattia lieve. Poi lo espose al vaiolo umano: il bambino non si ammalò.",
+      "Dal latino «vacca» deriva la parola vaccino. Il principio è insegnare al sistema immunitario a riconoscere un nemico senza dover affrontare la malattia vera.",
+      "Dopo un'infezione o un vaccino restano nel corpo cellule della memoria, linfociti B e T, che al secondo incontro con lo stesso microbo reagiscono molto più in fretta e con più forza.",
+      "Grazie alla vaccinazione di massa il vaiolo, che nel solo Novecento uccise centinaia di milioni di persone, fu dichiarato eradicato dall'OMS nel 1980: la prima malattia umana eliminata dal pianeta."
+     ],
+     "k": "Un vaccino è un'esercitazione: il corpo impara a riconoscere il nemico prima di incontrarlo davvero.",
+     "q": [
+      ["Da dove viene la parola «vaccino»?", ["Dal latino vacca", "Dal latino vacuum", "Dal nome di un medico"], 0, "Per il vaiolo bovino usato da Jenner."],
+      ["Che cosa permette una risposta più rapida al secondo incontro con un microbo?", ["Le cellule della memoria", "I globuli rossi", "Le piastrine"], 0, "Linfociti B e T che «ricordano» il nemico."]
+     ]},
+    {"id": "bio4", "t": "bio", "ti": "Il cervello che cambia", "s": "Neuroni, energia e plasticità",
+     "c": [
+      "Il cervello umano contiene circa 86 miliardi di neuroni, secondo il conteggio di Suzana Herculano-Houzel (2009). Ognuno può formare migliaia di connessioni, le sinapsi.",
+      "Pesa circa il 2% del corpo, ma a riposo consuma circa il 20% della sua energia.",
+      "Le connessioni cambiano con l'uso: è la plasticità. Nel 2000 Eleanor Maguire mostrò che i tassisti di Londra, che memorizzano migliaia di strade, hanno la parte posteriore dell'ippocampo più grande della media.",
+      "«I neuroni che si attivano insieme si collegano insieme»: questa sintesi delle idee di Donald Hebb (1949) spiega perché ripetere un'abilità la rende via via più facile e automatica."
+     ],
+     "k": "Il cervello si modella con quello che facciamo: ogni abilità esercitata rafforza i propri circuiti.",
+     "q": [
+      ["Quanta energia consuma il cervello a riposo?", ["Circa il 2%", "Circa il 20%", "Circa il 50%"], 1, "Pur pesando solo il 2% del corpo."],
+      ["Che cosa mostrò lo studio sui tassisti di Londra?", ["Una parte dell'ippocampo più grande", "Meno neuroni della media", "Una vista migliore"], 0, "La memoria spaziale allenata lascia traccia nel cervello."]
+     ]},
+    {"id": "bio5", "t": "bio", "ti": "L'evoluzione in diretta", "s": "Quando la selezione si vede in pochi anni",
+     "c": [
+      "L'evoluzione non è sempre lentissima. Nell'Inghilterra industriale dell'Ottocento la fuliggine annerì i tronchi, e la forma scura della falena delle betulle, prima rara, divenne la più comune.",
+      "Gli uccelli catturavano più facilmente le falene chiare, ben visibili sulla corteccia scura. Quando nel Novecento l'aria è tornata più pulita, le falene chiare sono tornate a prevalere.",
+      "Alle Galápagos Peter e Rosemary Grant misurano i fringuelli da decenni. Dopo la siccità del 1977, quando restavano soprattutto semi grandi e duri, la generazione successiva aveva in media becchi più grossi.",
+      "Lo stesso meccanismo agisce oggi sotto i nostri occhi: usando antibiotici selezioniamo i batteri che resistono. Per questo vanno presi solo quando servono e per tutto il tempo indicato dal medico."
+     ],
+     "k": "La selezione naturale non è solo storia antica: quando l'ambiente cambia, si può osservare in pochi anni.",
+     "q": [
+      ["Perché la falena scura si diffuse nell'Inghilterra industriale?", ["Era mimetizzata sui tronchi anneriti", "Volava più veloce", "Si nutriva di fuliggine"], 0, "Gli uccelli vedevano meglio quelle chiare."],
+      ["Che cosa accadde ai becchi dei fringuelli dopo la siccità del 1977?", ["Diventarono più piccoli", "In media diventarono più grossi", "Non cambiarono"], 1, "Becchi grossi aprivano meglio i semi duri rimasti."]
+     ]}
+  ]
+}

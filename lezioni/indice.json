@@ -1,0 +1,51 @@
+[
+ {
+  "f": "spazio.json",
+  "n": "Spazio",
+  "d": "4 lezioni: il Sole, la Luna, Venere, gli sbarchi lunari",
+  "ids": [
+   "spa1",
+   "spa2",
+   "spa3",
+   "spa4"
+  ]
+ },
+ {
+  "f": "animali-e-scienza.json",
+  "n": "Animali e scienza",
+  "d": "5 lezioni sugli animali e 3 di scienza",
+  "ids": [
+   "ani1",
+   "ani2",
+   "ani3",
+   "ani4",
+   "ani5",
+   "sci5",
+   "sci6",
+   "sci7"
+  ]
+ },
+ {
+  "f": "biologia.json",
+  "n": "Biologia",
+  "d": "5 lezioni: mitocondri, CRISPR, vaccini, cervello, evoluzione",
+  "ids": [
+   "bio1",
+   "bio2",
+   "bio3",
+   "bio4",
+   "bio5"
+  ]
+ },
+ {
+  "f": "cleopatra.json",
+  "n": "La storia di Cleopatra",
+  "d": "4 lezioni di storia, da leggere in ordine",
+  "ids": [
+   "cle1",
+   "cle2",
+   "cle3",
+   "cle4"
+  ]
+ }
+]

@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pillole</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pillole">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f13" media="(prefers-color-scheme: dark)">
+<meta name="claude:search" content="App di microlearning quotidiano in italiano: ogni giorno propone brevi lezioni da pochi minuti, a schede da scorrere come storie, su psicologia, storia, scienza, finanza, filosofia e comunicazione. Ogni lezione finisce con un quiz; streak, punti, ripasso a intervalli e lezioni salvate tengono traccia dei progressi. Simile alle app di apprendimento a pillole quotidiane.">
+<style>
+:root{color-scheme:light dark;--acc:#f0642a;--bg:#ffffff;--ink:#16161d;--mute:#5f5f6b;--line:#e6e4e0;--soft:#f3f1ee;--accd:#c4440f}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f13;--ink:#f2f1ee;--mute:#a4a4b0;--line:#2a2a33;--soft:#1b1b22;--accd:#ff8a55}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f0f13;--ink:#f2f1ee;--mute:#a4a4b0;--line:#2a2a33;--soft:#1b1b22;--accd:#ff8a55}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;min-height:44px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+h1,h2,h3{margin:0;line-height:1.1}
+.app{max-width:560px;margin:0 auto;padding:16px 16px 96px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0 18px}
+.brand{font-weight:800;font-size:22px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--acc);display:inline-block}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--soft);border-radius:99px;padding:6px 12px;font-weight:700;font-size:15px}
+.pill svg{width:18px;height:18px;color:var(--acc)}
+.hello{font-size:34px;font-weight:800;letter-spacing:-.02em;margin:4px 0 6px}
+.sub{color:var(--mute);margin:0 0 18px}
+.hero{position:relative;display:block;width:100%;text-align:left;border-radius:22px;padding:22px;background:var(--c);color:#fff;min-height:300px;overflow:hidden}
+.hero .tp{font-size:14px;font-weight:700;opacity:.9}
+.hero h2{font-size:34px;letter-spacing:-.02em;margin:10px 0 12px;max-width:85%}
+.hero p{margin:0;opacity:.92;max-width:34ch}
+.hero .go{position:absolute;left:22px;bottom:20px;display:inline-flex;gap:8px;align-items:center;background:#fff;color:#16161d;border-radius:99px;padding:10px 18px;font-weight:700}
+.hero .art{position:absolute;right:-30px;bottom:-30px;width:190px;height:190px;opacity:.22;stroke-width:1.2}
+.hero.done .go{background:rgba(255,255,255,.22);color:#fff}
+.goal{display:flex;align-items:center;gap:14px;background:var(--soft);border-radius:18px;padding:14px 16px;margin:14px 0}
+.ring{width:54px;height:54px;flex:none}
+.ring circle{fill:none;stroke-width:6}
+.goal b{display:block}
+.goal span{color:var(--mute);font-size:15px}
+h3.sec{font-size:20px;margin:26px 0 12px}
+.row{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:12px;border-radius:16px;background:var(--soft);margin-bottom:10px}
+.sw{width:52px;height:52px;border-radius:14px;background:var(--c);color:#fff;display:grid;place-items:center;flex:none}
+.row .tx{flex:1}
+.row b{display:block;line-height:1.25}
+.row small{color:var(--mute);font-size:14px}
+.ok{color:#1f8a4c}
+.rev{background:var(--ink);color:var(--bg)}
+.rev small{color:inherit;opacity:.75}
+.rev .sw{background:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chip{border-radius:99px;padding:8px 14px;background:var(--soft);font-weight:600;font-size:15px;border:2px solid transparent}
+.chip[aria-pressed=true]{background:var(--c,var(--ink));color:#fff;border-color:var(--c,var(--ink))}
+.search{width:100%;font-size:16px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{background:var(--soft);border-radius:16px;padding:14px}
+.tile b{font-size:28px;display:block;line-height:1.1}
+.tile span{color:var(--mute);font-size:14px}
+.heat{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:8px}
+.heat i{aspect-ratio:1;border-radius:6px;background:var(--line)}
+.heat i.on{background:var(--acc)}
+.heat i.td{outline:2px solid var(--ink);outline-offset:1px}
+.heat em{font-style:normal;font-size:13px;color:var(--mute);text-align:center}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--c)}
+.tprog{margin-bottom:12px}
+.tprog div{display:flex;justify-content:space-between;font-size:15px}
+.set{background:var(--soft);border-radius:16px;padding:4px 16px;margin-bottom:10px}
+.set>div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.set>div:last-child{border:0}
+.seg{display:flex;background:var(--bg);border-radius:12px;padding:3px}
+.seg button{padding:6px 14px;border-radius:9px;font-weight:600;min-height:38px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+input[type=time]{font-size:16px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:99px;padding:12px 22px;font-weight:700;background:var(--ink);color:var(--bg)}
+.btn.acc{background:var(--acc);color:#fff}
+.btn.gh{background:var(--soft);color:var(--ink)}
+.btn.w{width:100%}
+.lnk{color:var(--accd);font-weight:600;padding:0 4px}
+.empty{color:var(--mute);padding:10px 2px}
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom)}
+.nav div{display:flex;max-width:560px;width:100%}
+.nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;font-weight:600;color:var(--mute);padding:8px 0 10px;position:relative}
+.nav button[aria-current=page]{color:var(--ink)}
+.nav button[aria-current=page] svg{color:var(--acc)}
+.nav .bd{position:absolute;top:4px;left:calc(50% + 6px);background:var(--acc);color:#fff;border-radius:99px;font-size:11px;padding:0 6px;line-height:17px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 16px;display:flex;gap:12px;align-items:center;max-width:calc(100% - 32px);width:520px;z-index:30;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.toast[hidden]{display:none}
+.toast p{margin:0;flex:1;font-size:15px}
+.toast .btn{padding:8px 14px;background:var(--acc);color:#fff}
+/* player */
+.pl{position:fixed;inset:0;z-index:40;background:var(--c);color:#fff;display:flex;flex-direction:column}
+.pl[hidden],.ov[hidden]{display:none}
+.plh{display:flex;flex-direction:column;gap:10px;padding:12px 16px 4px;max-width:640px;width:100%;margin:0 auto}
+.segs{display:flex;gap:4px}
+.segs i{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.3);overflow:hidden}
+.segs i.f{background:#fff}
+.plb{display:flex;align-items:center;gap:4px}
+.plb .tt{flex:1;font-weight:700;font-size:15px;opacity:.9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;color:#fff}
+.ib[aria-pressed=true]{background:rgba(255,255,255,.22)}
+.sc{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.sc::-webkit-scrollbar{display:none}
+.sc.lock{overflow-x:hidden}
+.sl{flex:0 0 100%;scroll-snap-align:center;overflow-y:auto;display:flex}
+.sl>div{margin:auto;max-width:640px;width:100%;padding:20px 24px 28px}
+.sl .k{font-size:14px;font-weight:700;opacity:.85;margin-bottom:12px}
+.sl h2{font-size:clamp(34px,8vw,50px);letter-spacing:-.02em;line-height:1.05}
+.sl p.big{font-size:clamp(20px,4.6vw,24px);line-height:1.45;margin:0}
+.sl .num{font-size:64px;font-weight:800;line-height:1;opacity:.35;margin-bottom:6px}
+.cardk{background:rgba(255,255,255,.16);border-radius:20px;padding:22px}
+.opts{display:grid;gap:10px;margin-top:18px}
+.opt{text-align:left;background:rgba(255,255,255,.16);border-radius:14px;padding:14px 16px;font-size:17px;font-weight:600;border:2px solid transparent;color:#fff}
+.opt:hover:not(:disabled){background:rgba(255,255,255,.26)}
+.opt.y{background:#fff;color:#14532d;border-color:#fff}
+.opt.n{border-color:#fff;background:rgba(0,0,0,.25)}
+.opt:disabled{cursor:default}
+.expl{margin-top:14px;font-size:16px;opacity:.95}
+.plf{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 16px calc(14px + env(safe-area-inset-bottom));max-width:640px;width:100%;margin:0 auto}
+.plf .btn{background:#fff;color:#16161d}
+.plf .btn:disabled{opacity:.45;cursor:default}
+.plf .ib:disabled{opacity:.3}
+.big3{font-size:56px;font-weight:800}
+/* onboarding */
+.ov{position:fixed;inset:0;z-index:50;background:var(--bg);overflow-y:auto}
+.ov>div{max-width:560px;margin:0 auto;padding:28px 20px 40px;min-height:100%;display:flex;flex-direction:column}
+.ov h1{font-size:clamp(36px,9vw,48px);letter-spacing:-.03em;margin:18px 0 12px}
+.ov .grow{flex:1}
+.tps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
+.tpb{border-radius:18px;padding:16px;text-align:left;background:var(--soft);border:3px solid transparent;display:flex;flex-direction:column;gap:10px;min-height:118px}
+.tpb .sw{width:42px;height:42px;border-radius:12px}
+.tpb b{font-size:17px}
+.tpb[aria-pressed=true]{border-color:var(--c);background:var(--soft);background:color-mix(in srgb,var(--c) 14%,var(--bg))}
+.choice{display:grid;gap:10px;margin:18px 0}
+.choice button{text-align:left;padding:16px;border-radius:16px;background:var(--soft);border:3px solid transparent}
+.choice button[aria-pressed=true]{border-color:var(--acc)}
+.choice small{display:block;color:var(--mute)}
+.steps{display:flex;gap:6px}
+.steps i{flex:1;height:4px;border-radius:4px;background:var(--line)}
+.steps i.f{background:var(--acc)}
+.cf{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.5);display:grid;place-items:center;padding:20px}
+.cf[hidden]{display:none}
+.cf>div{background:var(--bg);border-radius:20px;padding:22px;max-width:420px;width:100%;max-height:88vh;overflow-y:auto}
+.pk{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.pk small{display:block;color:var(--mute);font-size:14px}
+.pk .btn{padding:8px 16px;min-height:40px}
+.cf p{margin:8px 0 18px;color:var(--mute)}
+.cf .bt{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+textarea{width:100%;min-height:90px;font:13px/1.4 ui-monospace,monospace;border-radius:12px;border:1px solid var(--line);background:var(--soft);padding:10px;color:var(--ink)}
+@media(prefers-reduced-motion:no-preference){.sc{scroll-behavior:smooth}.opt,.chip,.tpb{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<div class="app" id="app"></div>
+<nav class="nav" aria-label="Sezioni"><div id="nav"></div></nav>
+<div class="toast" id="toast" hidden role="status"><p id="toastT"></p><button class="btn" id="toastB">Inizia</button><button class="ib" id="toastX" aria-label="Chiudi" style="color:inherit"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+
+<section class="pl" id="pl" hidden aria-label="Lezione">
+  <div class="plh">
+    <div class="segs" id="segs"></div>
+    <div class="plb">
+      <span class="tt" id="plT"></span>
+      <button class="ib" id="plV" aria-label="Leggi ad alta voce" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
+      <button class="ib" id="plS" aria-label="Salva lezione" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+      <button class="ib" id="plX" aria-label="Chiudi"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="sc" id="sc"></div>
+  <div class="plf">
+    <button class="ib" id="plP" aria-label="Scheda precedente"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="btn" id="plN">Avanti</button>
+  </div>
+</section>
+
+<div class="ov" id="onb" hidden></div>
+<div class="cf" id="cf" hidden role="dialog" aria-modal="true"><div id="cfB"></div></div>
+
+<script>
+{
+/* ---------- contenuti ---------- */
+const TOPICS={
+ psi:{n:'Psicologia',c:'#c8412b',d:'Come pensiamo e decidiamo',i:'<circle cx="12" cy="9" r="6"/><path d="M9 21h6M10 15v6M14 15v6"/>'},
+ sto:{n:'Storia',c:'#94620e',d:'Gli eventi che ci hanno formato',i:'<path d="M4 20h16M6 20V9M10 20V9M14 20V9M18 20V9M3 9l9-5 9 5z"/>'},
+ sci:{n:'Scienza',c:'#1b6f80',d:'Natura, corpo e universo',i:'<path d="M9 3h6M10 3v6L4 19a1.5 1.5 0 0 0 1.3 2h13.4A1.5 1.5 0 0 0 20 19l-6-10V3"/>'},
+ fin:{n:'Finanza',c:'#2b6a3a',d:'Soldi, risparmio, investimenti',i:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>'},
+ fil:{n:'Filosofia',c:'#3a47a3',d:'Le grandi domande',i:'<path d="M12 3v18M5 8h14M7 8l-3 7a3 3 0 0 0 6 0zM17 8l-3 7a3 3 0 0 0 6 0z"/>'},
+ com:{n:'Comunicazione',c:'#a8346a',d:'Parlare, ascoltare, convincere',i:'<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/>'}
+};
+const L=[
+{id:'psi1',t:'psi',ti:'L\'effetto Dunning-Kruger',s:'Perché chi sa poco spesso si sente sicuro',c:[
+'Nel 1999 gli psicologi David Dunning e Justin Kruger, alla Cornell University, fecero svolgere a degli studenti test di logica, grammatica e umorismo. Poi chiesero a ciascuno di stimare il proprio risultato.',
+'Chi era finito nel quarto più basso si collocava in media intorno al 60° percentile: pensava di essere sopra la media. Chi era più bravo tendeva invece a sottovalutarsi leggermente.',
+'La spiegazione proposta: le competenze che servono per fare bene un compito sono le stesse che servono per accorgersi di farlo male. Se non le hai, ti manca anche lo strumento per giudicarti.',
+'Attenzione al mito: l\'effetto non dice che «gli ignoranti sono i più sicuri di tutti». Parte del fenomeno potrebbe dipendere da artefatti statistici, e il dibattito tra ricercatori è ancora aperto.'],
+k:'Quando ti senti molto sicuro su un tema nuovo, chiedi un parere esterno: è il modo più rapido per calibrare il tuo giudizio.',
+q:[['Nello studio originale, come si valutavano i partecipanti meno competenti?',['Sopra la media','Esattamente al loro livello','Molto sotto la media'],0,'Pur essendo nel quarto più basso, si collocavano in media intorno al 60° percentile.'],
+['Quale idea spiega l\'effetto?',['Chi è incompetente mente di proposito','Le stesse abilità servono per fare un compito e per giudicarlo','Gli esperti sono sempre modesti'],1,'Senza le competenze necessarie manca anche il metro per valutarsi.']]},
+{id:'psi2',t:'psi',ti:'Il bias di conferma',s:'Cerchiamo ragioni, non verità',c:[
+'Nel 1960 lo psicologo Peter Wason propose un gioco: la sequenza 2-4-6 segue una regola segreta. I partecipanti potevano proporre altre terne di numeri, sapere se la rispettavano, e poi indovinare la regola.',
+'Quasi tutti ipotizzavano «numeri pari che crescono di due» e proponevano terne come 8-10-12, ricevendo sempre un sì. Pochi provavano terne che avrebbero potuto smentire l\'idea, come 1-2-3.',
+'La regola era semplicemente «tre numeri in ordine crescente». Cercando solo conferme, molti annunciavano con sicurezza una regola sbagliata.',
+'È il bias di conferma: tendiamo a cercare, ricordare e interpretare le informazioni in modo che diano ragione a ciò che pensiamo già. Agisce nelle notizie che leggiamo, nelle diagnosi, negli investimenti.'],
+k:'Per mettere alla prova un\'idea chiediti: che cosa dovrei osservare se fossi in torto? Poi vai a cercarlo.',
+q:[['Qual era la regola segreta di Wason?',['Numeri pari che crescono di due','Tre numeri in ordine crescente','Multipli di due'],1,'Una regola molto più ampia di quella che quasi tutti ipotizzavano.'],
+['Qual è la strategia migliore contro il bias di conferma?',['Cercare prove che potrebbero smentire l\'ipotesi','Raccogliere altri esempi a favore','Fidarsi della prima intuizione'],0,'Un\'ipotesi si mette davvero alla prova solo cercando ciò che potrebbe smentirla.']]},
+{id:'psi3',t:'psi',ti:'L\'effetto Zeigarnik',s:'Perché le cose lasciate a metà non ci mollano',c:[
+'Negli anni \'20, a Berlino, lo psicologo Kurt Lewin notò che un cameriere ricordava perfettamente le ordinazioni non ancora pagate, ma le dimenticava appena il conto era saldato.',
+'La sua allieva Bluma Zeigarnik lo verificò in laboratorio nel 1927: i partecipanti interrotti durante semplici compiti ricordavano quelli lasciati a metà meglio di quelli completati.',
+'L\'idea è che un obiettivo aperto crei una tensione mentale che lo tiene attivo nella memoria. Per questo una puntata che finisce con un colpo di scena è difficile da togliersi dalla testa.',
+'Le repliche successive hanno dato risultati contrastanti, ma un\'idea collegata ha retto meglio: scrivere un piano concreto per un compito in sospeso riduce i pensieri intrusivi (Masicampo e Baumeister, 2011).'],
+k:'Se un lavoro in sospeso ti gira in testa, annota il prossimo passo concreto: spesso basta a liberare la mente.',
+q:[['Chi ispirò l\'osservazione iniziale?',['Un cameriere','Un insegnante','Un tassista'],0,'Ricordava le ordinazioni solo finché non erano pagate.'],
+['Che cosa aiuta a ridurre i pensieri su un compito in sospeso?',['Ignorarlo','Scrivere un piano concreto','Cominciare un altro compito'],1,'Pianificare il prossimo passo «chiude» in parte l\'obiettivo aperto.']]},
+{id:'psi4',t:'psi',ti:'Quanto serve per un\'abitudine',s:'Il mito dei 21 giorni',c:[
+'Il famoso numero dei «21 giorni» nasce dalle osservazioni di un chirurgo plastico degli anni \'60, Maxwell Maltz, sull\'adattamento dei pazienti al nuovo aspetto. Non da uno studio sulle abitudini.',
+'Nel 2009 Phillippa Lally, a Londra, seguì 96 volontari che volevano introdurre un nuovo comportamento quotidiano. In media servirono 66 giorni perché diventasse automatico, con enormi differenze: da 18 a 254.',
+'Saltare un giorno ogni tanto non comprometteva il risultato. Contavano la ripetizione nello stesso contesto e la semplicità: bere un bicchiere d\'acqua a colazione diventava automatico prima di una serie di flessioni.',
+'Un trucco utile è agganciare il nuovo gesto a uno che fai già: «dopo aver fatto il caffè, leggo una pagina». Il contesto stabile fa da segnale e riduce lo sforzo di ricordarsi.'],
+k:'Parti piccolo, scegli un aggancio fisso e non abbatterti per un giorno saltato: conta la costanza nel tempo.',
+q:[['Nello studio di Lally, quanti giorni servirono in media?',['21','66','100'],1,'Con un intervallo molto ampio: da 18 a 254 giorni.'],
+['Che effetto aveva saltare un giorno ogni tanto?',['Azzerava i progressi','Non comprometteva il risultato','Raddoppiava il tempo necessario'],1,'Conta la ripetizione nel tempo, non la perfezione.']]},
+
+{id:'sto1',t:'sto',ti:'La Biblioteca di Alessandria',s:'Come si perde il sapere',c:[
+'Fondata all\'inizio del III secolo a.C. sotto i Tolomei, la Biblioteca di Alessandria voleva raccogliere tutto il sapere del mondo conosciuto. Le stime sui rotoli posseduti variano moltissimo: da decine a centinaia di migliaia.',
+'Secondo le fonti antiche, i libri trovati sulle navi che entravano nel porto venivano copiati. Spesso alla biblioteca restava l\'originale, mentre ai proprietari tornava la copia.',
+'Lì lavorarono studiosi come Eratostene, che stimò la circonferenza della Terra con sorprendente precisione confrontando le ombre del Sole a Siene e ad Alessandria.',
+'Non ci fu un unico grande incendio. Quello legato a Cesare, nel 48 a.C., danneggiò parte delle raccolte, ma il declino fu lento: fondi tagliati, studiosi espulsi, guerre nei secoli successivi.'],
+k:'Il sapere raramente scompare in un colpo solo: si perde quando nessuno lo finanzia e lo copia più.',
+q:[['Che cosa misurò Eratostene?',['La distanza Terra-Luna','La circonferenza della Terra','L\'altezza del Faro'],1,'Usando le ombre del Sole in due città diverse.'],
+['Come finì la Biblioteca?',['In un unico incendio','Con un lento declino durato secoli','Fu trasferita a Roma'],1,'L\'incendio del 48 a.C. fu solo un episodio.']]},
+{id:'sto2',t:'sto',ti:'La peste nera',s:'L\'epidemia che cambiò l\'Europa',c:[
+'Nel 1347 alcune navi genovesi provenienti da Caffa, in Crimea, approdarono a Messina. Con loro arrivò la peste, causata dal batterio Yersinia pestis, trasmesso dalle pulci dei ratti e anche da persona a persona.',
+'Tra il 1347 e il 1351 morì una quota stimata tra il 30 e il 50% della popolazione europea. Secondo molti storici Firenze perse più di metà dei suoi abitanti.',
+'Nel 1377 Ragusa, oggi Dubrovnik, impose ai viaggiatori un isolamento di trenta giorni. In seguito il periodo fu portato a quaranta: da qui la parola «quarantena».',
+'Con meno braccia disponibili, i salari di contadini e artigiani salirono e in molte zone il sistema feudale si indebolì. Boccaccio ambientò il Decameron proprio durante la peste del 1348.'],
+k:'Le grandi crisi cambiano anche l\'economia e le parole: «quarantena» è un\'eredità diretta della peste.',
+q:[['Dove arrivò la peste in Italia nel 1347?',['Messina','Napoli','Venezia'],0,'Su navi genovesi provenienti dalla Crimea.'],
+['Che cosa accadde ai salari dopo l\'epidemia?',['Diminuirono','Aumentarono','Rimasero uguali'],1,'La manodopera era diventata scarsa.']]},
+{id:'sto3',t:'sto',ti:'La stampa di Gutenberg',s:'Un sistema fatto di pezzi già noti',c:[
+'Intorno al 1450, a Magonza, Johannes Gutenberg combinò caratteri mobili in metallo, un inchiostro a base oleosa e un torchio simile a quelli per il vino. Nessun elemento era nuovo da solo: la novità era il sistema.',
+'La sua Bibbia, completata verso il 1455, fu stampata in circa 180 copie. Ne sopravvivono meno di 50, alcune complete e altre parziali.',
+'Entro il 1500 in Europa erano stati stampati milioni di libri. Venezia divenne la capitale della stampa: lì Aldo Manuzio introdusse il corsivo e libri di piccolo formato, antenati dei tascabili.',
+'I testi diventarono più economici e tutti uguali tra loro: gli errori si correggevano nell\'edizione successiva e le idee viaggiavano più veloci. La Riforma e la rivoluzione scientifica ne furono accelerate.'],
+k:'Le grandi innovazioni spesso uniscono tecnologie esistenti in un sistema nuovo.',
+q:[['Quale città divenne la capitale della stampa?',['Firenze','Venezia','Parigi'],1,'Grazie anche a tipografi come Aldo Manuzio.'],
+['Circa quante copie della Bibbia di Gutenberg furono stampate?',['18','180','1.800'],1,'Oggi ne sopravvivono meno di 50.']]},
+{id:'sto4',t:'sto',ti:'La notte del Muro',s:'Una frase che aprì un confine',c:[
+'Il 9 novembre 1989 Günter Schabowski, portavoce del governo della Germania Est, annunciò in conferenza stampa nuove regole per i viaggi all\'estero. Non era stato informato bene sui dettagli.',
+'Un giornalista chiese da quando valessero. Schabowski scorse i fogli e rispose: «Per quanto ne so, da subito, immediatamente». In realtà le regole dovevano partire il giorno dopo, con procedure ordinate.',
+'La notizia passò in TV e migliaia di berlinesi dell\'Est si presentarono ai valichi. Al checkpoint di Bornholmer Straße l\'ufficiale Harald Jäger, senza ordini chiari, decise in tarda serata di aprire la sbarra.',
+'Il Muro, costruito nel 1961, cadde quella notte senza un colpo sparato. Meno di un anno dopo, il 3 ottobre 1990, la Germania era riunificata.'],
+k:'I grandi eventi possono dipendere anche da un errore di comunicazione nel momento giusto.',
+q:[['In che anno fu costruito il Muro?',['1949','1961','1975'],1,'E cadde 28 anni dopo, nel 1989.'],
+['Che cosa portò all\'apertura dei valichi?',['Un ordine da Mosca','Una frase in conferenza stampa','Uno sciopero generale'],1,'«Da subito, immediatamente».']]},
+
+{id:'sci1',t:'sci',ti:'Perché il cielo è blu',s:'La luce che rimbalza sull\'aria',c:[
+'La luce del Sole contiene tutti i colori. Attraversando l\'atmosfera incontra molecole di azoto e ossigeno, molto più piccole della lunghezza d\'onda della luce.',
+'Queste molecole diffondono la luce in tutte le direzioni, ma non allo stesso modo: la diffusione di Rayleigh è molto più forte per le onde corte. Il blu viene diffuso circa cinque o sei volte più del rosso.',
+'Il violetto verrebbe diffuso ancora di più, ma il Sole ne emette meno e i nostri occhi sono poco sensibili a quella tinta. Il risultato che percepiamo è l\'azzurro.',
+'Al tramonto la luce attraversa uno strato d\'aria molto più spesso. Gran parte del blu viene diffuso lungo il percorso e ai nostri occhi arrivano soprattutto arancione e rosso.'],
+k:'Il colore del cielo è luce solare diffusa dalle molecole d\'aria: più corta è l\'onda, più viene diffusa.',
+q:[['Quale luce viene diffusa di più dall\'aria?',['Il rosso','Il giallo','Le onde corte, come blu e violetto'],2,'La diffusione di Rayleigh cresce al diminuire della lunghezza d\'onda.'],
+['Perché il tramonto è rosso?',['La luce attraversa più aria e perde il blu','Il Sole si raffredda','L\'aria si scalda'],0,'Il blu viene diffuso via lungo il percorso.']]},
+{id:'sci2',t:'sci',ti:'Che cosa fa il sonno',s:'Cicli, sogni e memoria',c:[
+'Il sonno non è uno stato unico: durante la notte attraversiamo cicli di circa 90 minuti, alternando sonno leggero, sonno profondo e sonno REM, la fase dei sogni più vividi.',
+'Nella prima parte della notte prevale il sonno profondo. Verso il mattino le fasi REM si allungano: chi accorcia la notte perde soprattutto quelle.',
+'Nel 2013 il gruppo di Maiken Nedergaard osservò nei topi che durante il sonno il liquido cerebrospinale rimuove più rapidamente i prodotti di scarto dal cervello. Nell\'uomo la ricerca su questo meccanismo è ancora in corso.',
+'Il sonno aiuta anche la memoria: dormire dopo aver studiato favorisce il consolidamento di ciò che si è imparato. Per gli adulti la raccomandazione generale è di almeno 7 ore a notte.'],
+k:'Studiare la sera e poi dormire bene è una strategia di apprendimento, non tempo perso.',
+q:[['Quanto dura circa un ciclo di sonno?',['30 minuti','90 minuti','3 ore'],1,'Ogni notte se ne susseguono diversi.'],
+['Quali fasi si allungano verso il mattino?',['Le fasi REM','Il sonno profondo','Nessuna'],0,'Per questo dormire poco taglia soprattutto il REM.']]},
+{id:'sci3',t:'sci',ti:'Placebo e nocebo',s:'Il potere delle aspettative',c:[
+'Un placebo è un trattamento senza principio attivo, come una pillola di zucchero. Eppure in molti studi chi lo riceve riferisce miglioramenti reali, soprattutto per dolore, nausea e stanchezza.',
+'Non è «tutto immaginario»: le aspettative possono attivare i sistemi del cervello che regolano il dolore. In alcuni esperimenti l\'effetto placebo si riduce se si somministra naloxone, che blocca gli oppioidi naturali.',
+'Esiste anche il contrario, l\'effetto nocebo: aspettarsi effetti collaterali può farli comparire. Per questo il modo in cui medici e foglietti illustrativi presentano i rischi conta.',
+'I farmaci si testano con studi in doppio cieco contro placebo: né il paziente né lo sperimentatore sanno chi riceve cosa. Un farmaco vale se funziona meglio del placebo, non solo meglio di niente.'],
+k:'Le aspettative modificano l\'esperienza: contano nella cura, ma un placebo non sostituisce una terapia efficace.',
+q:[['Che cos\'è l\'effetto nocebo?',['Un placebo più forte','Sintomi negativi causati dalle aspettative','Un farmaco senza effetti collaterali'],1,'È il rovescio dell\'effetto placebo.'],
+['In uno studio in doppio cieco…',['Solo il paziente non sa che cosa riceve','Né paziente né sperimentatore sanno chi riceve cosa','Tutti sanno chi riceve il placebo'],1,'Così le aspettative non falsano i risultati.']]},
+{id:'sci4',t:'sci',ti:'I tardigradi',s:'Gli animali che si mettono in pausa',c:[
+'I tardigradi sono animali lunghi meno di un millimetro, con otto zampe tozze. Vivono quasi ovunque: nei muschi, nei licheni, nei sedimenti marini, dalle montagne ai fondali.',
+'Quando l\'ambiente si secca, molte specie entrano in criptobiosi: perdono quasi tutta l\'acqua, si contraggono in una forma detta «tun» e riducono il metabolismo a livelli quasi impercettibili.',
+'In questo stato resistono a condizioni estreme: freddo vicino allo zero assoluto, radiazioni elevate e persino il vuoto dello spazio, dove alcuni esemplari sono sopravvissuti nel 2007 durante la missione FOTON-M3.',
+'Una delle loro difese è una proteina chiamata Dsup, che protegge il DNA. Inserita in cellule umane in laboratorio, ha ridotto i danni da raggi X di circa il 40%.'],
+k:'La forza dei tardigradi non sta nel combattere l\'ambiente, ma nel mettersi in pausa finché le condizioni migliorano.',
+q:[['Come si chiama lo stato di sospensione dei tardigradi?',['Criptobiosi','Fotosintesi','Mitosi'],0,'In questo stato il metabolismo quasi si ferma.'],
+['Dove sono sopravvissuti nel 2007?',['In un vulcano','Nello spazio','Sotto i ghiacci antartici'],1,'Durante la missione FOTON-M3.']]},
+
+{id:'fin1',t:'fin',ti:'L\'interesse composto',s:'Gli interessi che fanno interessi',c:[
+'Con l\'interesse composto gli interessi maturati si sommano al capitale e producono a loro volta interessi. All\'inizio la crescita sembra lenta, poi accelera.',
+'Esempio: 10.000 € al 5% annuo diventano 10.500 € dopo un anno, circa 16.300 € dopo 10 anni e circa 43.200 € dopo 30. Con l\'interesse semplice, dopo 30 anni sarebbero 25.000 €.',
+'La regola del 72 aiuta a fare i conti a mente: dividendo 72 per il tasso annuo si ottiene circa il numero di anni per raddoppiare. Al 6% servono circa 12 anni, al 3% circa 24.',
+'Il tempo è l\'ingrediente più potente: chi inizia a risparmiare a 25 anni ha un grande vantaggio su chi inizia a 35. Vale anche al contrario: i debiti a tasso alto crescono nello stesso modo.'],
+k:'Inizia presto, anche con poco, e stai lontano dai debiti costosi: il composto lavora in entrambe le direzioni.',
+q:[['Con la regola del 72, in quanti anni raddoppia un capitale al 9%?',['Circa 6','Circa 8','Circa 12'],1,'72 ÷ 9 = 8.'],
+['Qual è l\'ingrediente più potente dell\'interesse composto?',['Il tempo','Il numero di conti','La valuta'],0,'Più anni lasci lavorare il capitale, più accelera.']]},
+{id:'fin2',t:'fin',ti:'L\'inflazione',s:'Perché i soldi fermi perdono valore',c:[
+'L\'inflazione è l\'aumento generale dei prezzi nel tempo. Con la stessa banconota, anno dopo anno, si comprano meno cose: si riduce il potere d\'acquisto.',
+'La Banca Centrale Europea punta a un\'inflazione del 2% nel medio periodo. Un\'inflazione bassa e stabile è considerata sana; un calo prolungato dei prezzi può frenare consumi e investimenti.',
+'Al 2% annuo i prezzi raddoppiano in circa 36 anni (72 ÷ 2). Nell\'autunno 2022 l\'inflazione dell\'area euro superò il 10%, il livello più alto dalla nascita dell\'euro.',
+'Per questo conviene ragionare in termini reali: un conto che rende l\'1% con l\'inflazione al 3% fa perdere circa il 2% di potere d\'acquisto all\'anno.'],
+k:'Confronta sempre i rendimenti con l\'inflazione: quello che conta è il rendimento reale.',
+q:[['Qual è l\'obiettivo di inflazione della BCE?',['0%','2%','5%'],1,'Nel medio periodo.'],
+['Rendimento 1%, inflazione 3%: il rendimento reale è circa…',['+4%','+2%','−2%'],2,'1% − 3% ≈ −2% di potere d\'acquisto.']]},
+{id:'fin3',t:'fin',ti:'Il fondo di emergenza',s:'Il cuscinetto che viene prima di tutto',c:[
+'Un fondo di emergenza è una somma messa da parte solo per gli imprevisti: una spesa medica, un guasto all\'auto, la perdita del lavoro. Non serve per le vacanze né per investire.',
+'La regola più diffusa è accantonare da 3 a 6 mesi di spese essenziali: affitto o mutuo, bollette, spesa, trasporti. Chi ha un reddito variabile o una famiglia a carico tende verso la cifra più alta.',
+'Deve essere liquido e sicuro, per esempio su un conto separato. L\'obiettivo non è farlo rendere, ma averlo disponibile in pochi giorni senza perdite.',
+'Senza questo cuscinetto un imprevisto finisce spesso su carta di credito o prestiti, con interessi alti. Si può costruire a piccoli passi: un bonifico automatico ogni mese, appena arriva lo stipendio.'],
+k:'Prima il cuscinetto, poi gli investimenti: è ciò che ti evita di vendere nel momento peggiore.',
+q:[['Quanto dovrebbe coprire, secondo la regola più diffusa?',['Una settimana','3-6 mesi di spese essenziali','Due anni di stipendio'],1,'Di più se il reddito è variabile.'],
+['Dove conviene tenerlo?',['In azioni','In uno strumento liquido e sicuro','In criptovalute'],1,'Deve essere disponibile subito e senza perdite.']]},
+{id:'fin4',t:'fin',ti:'Il peso dei costi',s:'Pochi decimali, migliaia di euro',c:[
+'Quando si investe, i costi sembrano piccoli: l\'1 o il 2% all\'anno. Ma vengono tolti ogni anno dal capitale, e così riducono anche gli interessi composti futuri.',
+'Esempio: 10.000 € investiti per 30 anni con un rendimento lordo del 6%. Con costi dello 0,2% annuo si arriva a circa 54.300 €; con costi del 2%, a circa 32.400 €. La differenza supera i 20.000 €.',
+'Nei fondi il costo annuo si trova come «costi correnti» o TER nel documento informativo chiamato KID. Vanno considerate anche commissioni d\'ingresso, di gestione del conto e di negoziazione.',
+'I costi sono una delle poche variabili che controlli davvero: i rendimenti futuri sono incerti, le commissioni sono certe. Per questo molti investitori di lungo periodo preferiscono strumenti diversificati e a basso costo.'],
+k:'Una differenza di pochi decimali all\'anno, su decenni, vale migliaia di euro: leggi sempre i costi.',
+q:[['Nell\'esempio, quanto costa in 30 anni pagare il 2% invece dello 0,2%?',['Circa 2.000 €','Oltre 20.000 €','Quasi niente'],1,'Circa 54.300 € contro 32.400 €.'],
+['Dove trovi i costi correnti di un fondo?',['Nel KID','Nel codice IBAN','Sul sito della BCE'],0,'Il documento informativo chiave del prodotto.']]},
+
+{id:'fil1',t:'fil',ti:'Ciò che dipende da noi',s:'La lezione di Epitteto',c:[
+'Epitteto nacque schiavo intorno al 50 d.C. e divenne uno dei maestri più ascoltati dell\'antichità. Il Manuale che raccoglie il suo insegnamento si apre con una distinzione: alcune cose dipendono da noi, altre no.',
+'Dipendono da noi giudizi, intenzioni, desideri, azioni. Non dipendono da noi il corpo, la reputazione, i beni, le scelte degli altri. Gran parte del turbamento, diceva, nasce dal confondere le due liste.',
+'Non è rassegnazione: lo stoico si impegna su ciò che può influenzare e accetta con calma il risultato. L\'arciere sceglie l\'arco, la mira e il momento; dove andrà la freccia, una volta scoccata, non dipende più da lui.',
+'Questa idea ha influenzato Marco Aurelio e, molti secoli dopo, la terapia cognitivo-comportamentale, che lavora proprio sul modo in cui interpretiamo gli eventi.'],
+k:'Davanti a un problema fai due colonne: che cosa posso fare io, che cosa non dipende da me. Investi energia solo sulla prima.',
+q:[['Secondo Epitteto, che cosa dipende da noi?',['La reputazione','I nostri giudizi e le nostre azioni','Le scelte degli altri'],1,'Il resto va accettato con serenità.'],
+['Quale terapia moderna si è ispirata agli stoici?',['Cognitivo-comportamentale','Psicoanalisi freudiana','Omeopatia'],0,'I suoi fondatori citavano esplicitamente Epitteto.']]},
+{id:'fil2',t:'fil',ti:'Il rasoio di Occam',s:'Meno ipotesi, più chiarezza',c:[
+'Guglielmo di Ockham era un frate francescano inglese del XIV secolo. Il principio che porta il suo nome dice, in sostanza: non moltiplicare le ipotesi oltre il necessario.',
+'La formula famosa «entia non sunt multiplicanda praeter necessitatem» non compare nei suoi scritti: è una formulazione successiva. Ockham espresse idee simili, e il principio era noto già prima di lui.',
+'Come si usa: se due spiegazioni rendono conto degli stessi fatti, preferisci quella con meno assunzioni. Il rumore in soffitta è più probabilmente un topo che un fantasma che si muove solo quando nessuno guarda.',
+'Attenzione: non dice che la spiegazione più semplice è sempre vera. È una regola per scegliere da dove partire. Se arrivano nuovi dati, una teoria più complessa può essere quella giusta.'],
+k:'Tra due spiegazioni equivalenti parti da quella con meno ipotesi, ma resta pronto a cambiare idea.',
+q:[['Secondo il rasoio di Occam, la spiegazione più semplice…',['È sempre vera','È il punto di partenza preferibile, a parità di fatti spiegati','Va scartata'],1,'È un criterio di scelta, non una garanzia di verità.'],
+['Chi era Ockham?',['Un frate francescano del XIV secolo','Un filosofo greco','Uno scienziato dell\'Ottocento'],0,'Inglese, filosofo e teologo.']]},
+{id:'fil3',t:'fil',ti:'La nave di Teseo',s:'Che cosa ci rende noi stessi',c:[
+'Plutarco racconta che gli Ateniesi conservarono a lungo la nave con cui Teseo era tornato da Creta. Quando una tavola marciva, la sostituivano con una nuova.',
+'Alla fine nessuna tavola originale era rimasta. I filosofi si chiesero: è ancora la nave di Teseo? E se sì, quanti pezzi si possono cambiare prima che smetta di esserlo?',
+'Secoli dopo Thomas Hobbes aggiunse una variante: se qualcuno raccogliesse le tavole vecchie e ricostruisse la nave, quale delle due sarebbe quella vera?',
+'Il paradosso riguarda anche noi: molte cellule del corpo si rinnovano, ricordi e opinioni cambiano. Che cosa ci rende la stessa persona nel tempo? Continuità, memoria, forma? Se ne discute ancora.'],
+k:'L\'identità può dipendere più dalla continuità e dalla funzione che dalla materia di cui siamo fatti.',
+q:[['Chi racconta la storia della nave?',['Plutarco','Platone','Omero'],0,'Nella Vita di Teseo.'],
+['Quale variante aggiunse Hobbes?',['La nave affonda','Con le tavole vecchie si ricostruisce una seconda nave','La nave viene ridipinta'],1,'Quale delle due è l\'originale?']]},
+{id:'fil4',t:'fil',ti:'Il velo di ignoranza',s:'Regole giuste senza sapere chi sarai',c:[
+'Nel 1971 il filosofo americano John Rawls pubblicò Una teoria della giustizia, proponendo un esperimento mentale per decidere quali regole rendono giusta una società.',
+'Immagina di scegliere le regole prima di sapere chi sarai: ricco o povero, sano o malato, con quali talenti e quale origine. Sei dietro un «velo di ignoranza».',
+'Secondo Rawls, in quella posizione sceglieremmo libertà fondamentali uguali per tutti e accetteremmo disuguaglianze solo se migliorano la condizione di chi sta peggio. È il «principio di differenza».',
+'Le sue conclusioni sono discusse, per esempio da Robert Nozick, che difendeva diritti di proprietà più forti. Ma il metodo resta utile: costringe a valutare le regole senza pensare solo alla propria posizione.'],
+k:'Per giudicare una regola chiediti se la accetteresti senza sapere in quale posto della società finirai.',
+q:[['Che cosa nasconde il velo di ignoranza?',['Le leggi esistenti','La propria posizione nella società','La storia del paese'],1,'Così si sceglie in modo imparziale.'],
+['Il principio di differenza ammette disuguaglianze se…',['Premiano chi lavora di più','Migliorano la condizione di chi sta peggio','Le decide il mercato'],1,'È il cuore della proposta di Rawls.']]},
+
+{id:'com1',t:'com',ti:'L\'ascolto attivo',s:'Ascoltare per capire, non per rispondere',c:[
+'Negli anni \'50 lo psicologo Carl Rogers e Richard Farson descrissero l\'«ascolto attivo»: ascoltare per capire davvero l\'altro, non per preparare la propria risposta.',
+'Tre gesti pratici: riformulare con parole tue ciò che hai sentito («Quindi ti preoccupa la scadenza…»), dare un nome all\'emozione che percepisci e fare domande aperte che invitano a spiegare.',
+'Riformulare ha un doppio vantaggio: l\'altro si sente capito e tu verifichi di aver capito. Se hai frainteso, può correggerti subito, prima che nasca un equivoco.',
+'Gli ostacoli più comuni: interrompere, dare consigli non richiesti, spostare il discorso su di sé («Anche a me è successo…»). Spesso chi parla vuole prima di tutto essere ascoltato.'],
+k:'Nella prossima conversazione importante, prima di rispondere riformula: «Se ho capito bene…».',
+q:[['Che cosa significa riformulare?',['Ripetere parola per parola','Dire con parole proprie ciò che si è capito','Cambiare argomento'],1,'È anche un modo per verificare di aver capito.'],
+['Quale di questi è un ostacolo all\'ascolto?',['Fare domande aperte','Dare consigli non richiesti','Dare un nome all\'emozione'],1,'Spesso l\'altro cerca ascolto, non soluzioni.']]},
+{id:'com2',t:'com',ti:'Il mito del 7-38-55',s:'Le parole contano più di quanto si dica',c:[
+'Forse hai sentito che nella comunicazione le parole pesano il 7%, il tono il 38% e il linguaggio del corpo il 55%. È una delle statistiche più citate nei corsi di comunicazione.',
+'Deriva da due studi di Albert Mehrabian del 1967. I partecipanti ascoltavano singole parole pronunciate con toni diversi o guardavano foto di volti, e dovevano giudicare l\'atteggiamento di chi parlava.',
+'Le percentuali valgono per una situazione precisa: quando parole e segnali non verbali si contraddicono e si giudica un sentimento, come la simpatia. Mehrabian stesso ha precisato che non valgono per la comunicazione in generale.',
+'Se fossero vere in assoluto, capiremmo il 93% di un film in una lingua sconosciuta. Il non verbale conta, soprattutto per le emozioni, ma il contenuto resta essenziale.'],
+k:'Quando tono e parole non coincidono, si crede al tono. Negli altri casi le parole contano eccome.',
+q:[['Le percentuali 7-38-55 valgono…',['Per ogni comunicazione','Quando parole e segnali non verbali si contraddicono e si giudica un sentimento','Solo per le email'],1,'Lo ha chiarito lo stesso Mehrabian.'],
+['Chi condusse gli studi?',['Albert Mehrabian','Carl Rogers','Paul Watzlawick'],0,'Nel 1967.']]},
+{id:'com3',t:'com',ti:'L\'effetto pratfall',s:'Il fascino di un piccolo errore',c:[
+'Nel 1966 Elliot Aronson fece ascoltare a degli studenti la registrazione di un concorrente a un quiz. In una versione era bravissimo, nell\'altra mediocre.',
+'In alcune registrazioni, alla fine, il concorrente si rovesciava addosso una tazza di caffè. Quello bravissimo che faceva la goffaggine risultava il più simpatico di tutti.',
+'Lo stesso incidente rendeva invece meno simpatico il concorrente mediocre. Un piccolo errore rende più umano chi appare già competente, ma non aiuta chi non ha ancora dimostrato nulla.',
+'Ammettere un piccolo errore o un limite può quindi aumentare la fiducia, a patto che la competenza sia già evidente. Fingere di essere perfetti crea spesso distanza.'],
+k:'Prima dimostra competenza, poi non temere di mostrarti umano: un piccolo errore può avvicinarti agli altri.',
+q:[['Chi diventava più simpatico dopo l\'incidente?',['Il concorrente mediocre','Il concorrente bravissimo','Entrambi allo stesso modo'],1,'L\'errore lo rendeva più umano.'],
+['Quale incidente usò Aronson?',['Una tazza di caffè rovesciata','Una risposta sbagliata','Un ritardo'],0,'Un piccolo gesto goffo.']]},
+{id:'com4',t:'com',ti:'Il metodo Feynman',s:'Spiegare per capire',c:[
+'Il fisico Richard Feynman, premio Nobel nel 1965, era famoso per saper spiegare idee complesse con parole semplici. Da lui prende il nome un metodo di studio molto pratico.',
+'Primo passo: scegli un concetto e scrivine una spiegazione come se dovessi darla a un ragazzino, senza gergo tecnico.',
+'Secondo: individua i punti in cui ti blocchi o in cui usi parole difficili per coprire un vuoto. Lì non hai capito davvero: torna alla fonte e ristudia quella parte.',
+'Terzo: semplifica e aggiungi esempi o analogie. Se riesci a spiegarlo in modo chiaro a qualcuno, lo ricorderai molto meglio: spiegare è uno dei modi migliori per imparare.'],
+k:'Se non sai spiegarlo con parole semplici, probabilmente non l\'hai ancora capito fino in fondo.',
+q:[['Che cosa segnala un punto in cui usi parole difficili?',['Che sei un esperto','Un possibile vuoto di comprensione','Che il concetto è facile'],1,'È lì che conviene ristudiare.'],
+['Il primo passo è spiegare il concetto…',['In modo tecnico','A un ragazzino, senza gergo','In inglese'],1,'La semplicità mette alla prova la comprensione.']]}
+];
+/* lezioni aggiunte da file */
+const BASE=L.length,BASE_IDS=new Set(L.map(l=>l.id)),BASE_T=new Set(Object.keys(TOPICS));
+const EXTRA_KEY='pillole.extra';
+const DEF_I='<path d="M4 19V5a2 2 0 0 1 2-2h14v14H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h14"/>';
+const str=x=>typeof x==='string'&&x.trim().length>0;
+function addTopic(k,o){if(TOPICS[k])return;TOPICS[k]={n:String(o.n||k).replace(/[<>&"']/g,''),c:/^#[0-9a-f]{6}$/i.test(o.c||'')?o.c:'#4a4a5a',d:String(o.d||'').replace(/[<>&"']/g,''),i:DEF_I}}
+function validL(l){return !!(l&&str(l.id)&&/^[A-Za-z0-9_-]{1,40}$/.test(l.id)&&TOPICS[l.t]&&str(l.ti)&&typeof l.s==='string'&&Array.isArray(l.c)&&l.c.length>=1&&l.c.length<=10&&l.c.every(str)&&str(l.k)&&Array.isArray(l.q)&&l.q.length>=1&&l.q.length<=5&&l.q.every(q=>Array.isArray(q)&&str(q[0])&&Array.isArray(q[1])&&q[1].length>=2&&q[1].length<=5&&q[1].every(str)&&Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length&&typeof q[3]==='string'))}
+let EX={argomenti:{},lezioni:[]};
+try{const e=JSON.parse(localStorage.getItem(EXTRA_KEY)||'null');if(e&&Array.isArray(e.lezioni))EX={argomenti:e.argomenti||{},lezioni:e.lezioni}}catch(e){}
+Object.entries(EX.argomenti).forEach(([k,o])=>{if(o)addTopic(k,o)});
+EX.lezioni.forEach(l=>{if(validL(l)&&!L.some(x=>x.id===l.id))L.push(l)});
+function importPack(txt){
+ let o;try{o=JSON.parse(txt)}catch(e){return 'Il testo non è un file di lezioni valido.'}
+ const ls=Array.isArray(o)?o:o&&o.lezioni;if(!Array.isArray(ls))return 'Nel file non ci sono lezioni.';
+ const ex={argomenti:Object.assign({},EX.argomenti),lezioni:EX.lezioni.slice()};
+ Object.entries((o&&o.argomenti)||{}).forEach(([k,v])=>{if(/^[A-Za-z0-9_-]{1,20}$/.test(k)&&v&&typeof v==='object'&&!BASE_T.has(k)){ex.argomenti[k]=v;addTopic(k,v)}});
+ let add=0,upd=0,bad=0;const tps=new Set();
+ ls.forEach(l=>{if(!validL(l)||BASE_IDS.has(l.id)){bad++;return}const i=ex.lezioni.findIndex(x=>x.id===l.id);if(i>=0){ex.lezioni[i]=l;upd++}else{ex.lezioni.push(l);add++}tps.add(l.t)});
+ if(!add&&!upd)return 'Nessuna lezione valida nel file.';
+ try{localStorage.setItem(EXTRA_KEY,JSON.stringify(ex))}catch(e){return 'Non riesco a salvare le lezioni su questo dispositivo.'}
+ tps.forEach(t=>{if(!S.topics.includes(t))S.topics.push(t)});S.plan=null;save();
+ return {add,upd,bad};
+}
+const LBY=Object.fromEntries(L.map(l=>[l.id,l]));
+const QBY={};L.forEach(l=>l.q.forEach((q,i)=>QBY[l.id+'.'+i]={l,q}));
+const BOX=[1,3,7,14,30];
+const XP_L=20,XP_Q=5;
+
+/* ---------- stato ---------- */
+const KEY='pillole.v1';
+const DEF={onb:false,topics:[],goal:1,time:'08:30',done:{},saved:[],xp:0,days:{},plan:null,srs:{},best:0,voice:false,notif:''};
+let S;
+try{S=Object.assign({},DEF,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){S=Object.assign({},DEF)}
+const A=window.AndroidApp||null;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+
+const pad=n=>String(n).padStart(2,'0');
+const ds=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const today=()=>ds(new Date());
+const addD=(s,n)=>{const[y,m,d]=s.split('-').map(Number);return ds(new Date(y,m-1,d+n))};
+const $=id=>document.getElementById(id);
+const ico=p=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+p+'</svg>';
+const I={
+ flame:'<path d="M12 3c1 4 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5.3 1.5 1 2.5 2 3 0-3-.5-5.5 1-8.5z"/>',
+ home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
+ comp:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
+ rep:'<path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/>',
+ user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+ play:'<path d="M7 4l13 8-13 8z"/>',
+ check:'<path d="M4 12l5 5L20 6"/>',
+ star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+ book:'<path d="M6 3h12v18l-6-4-6 4z"/>'
+};
+
+const isDone=id=>!!S.done[id];
+function streak(){let d=today(),n=0;if(!S.days[d])d=addD(d,-1);while(S.days[d]){n++;d=addD(d,-1)}return n}
+function todayCount(){return S.days[today()]||0}
+function dueList(){const t=today();return Object.keys(S.srs).filter(k=>QBY[k]&&S.srs[k].due<=t)}
+
+/* piano del giorno: una lezione per argomento a rotazione, prima le non lette */
+function plan(){
+ const t=today();
+ if(S.plan&&S.plan.date===t&&S.plan.ids.every(id=>LBY[id]))return S.plan.ids;
+ const tp=S.topics.length?S.topics:Object.keys(TOPICS);
+ const seed=Math.floor(new Date(t).getTime()/864e5);
+ const order=tp.map((_,i)=>tp[(i+seed)%tp.length]);
+ const ids=[];
+ for(let pass=0;pass<2&&ids.length<3;pass++)
+  for(const k of order){
+   if(ids.length>=3)break;
+   const pool=L.filter(l=>l.t===k&&!ids.includes(l.id)&&(pass||!isDone(l.id)));
+   if(pool.length)ids.push(pool[seed%pool.length].id);
+  }
+ S.plan={date:t,ids};save();return ids;
+}
+
+/* ---------- viste ---------- */
+let view='oggi',filt='',q='';
+const TABS=[['oggi','Oggi',I.home],['esplora','Esplora',I.comp],['ripasso','Ripasso',I.rep],['profilo','Profilo',I.user]];
+function renderNav(){
+ const due=dueList().length;
+ $('nav').innerHTML=TABS.map(([k,n,i])=>`<button data-tab="${k}" ${view===k?'aria-current="page"':''}>${ico(i)}${n}${k==='ripasso'&&due?`<span class="bd">${due}</span>`:''}</button>`).join('');
+}
+function lessonRow(l){
+ const T=TOPICS[l.t],d=isDone(l.id),sv=S.saved.includes(l.id);
+ return `<button class="row" data-open="${l.id}" style="--c:${T.c}"><span class="sw">${ico(T.i)}</span><span class="tx"><b>${esc(l.ti)}</b><small>${T.n} · 4 min${sv?' · salvata':''}</small></span>${d?`<span class="ok" aria-label="Completata">${ico(I.check)}</span>`:''}</button>`;
+}
+function ring(v,max){
+ const r=22,c=2*Math.PI*r,p=Math.min(1,v/max);
+ return `<svg class="ring" viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="${r}" stroke="var(--line)"/>${p?`<circle cx="27" cy="27" r="${r}" stroke="var(--acc)" stroke-dasharray="${c*p} ${c}" transform="rotate(-90 27 27)" stroke-linecap="round"/>`:''}</svg>`;
+}
+function vOggi(){
+ const ids=plan(),mainId=ids.find(id=>!isDone(id))||ids[0],main=LBY[mainId],T=TOPICS[main.t],tc=todayCount(),st=streak(),due=dueList().length;
+ const h=new Date().getHours(),sal=h<12?'Buongiorno':h<18?'Buon pomeriggio':'Buonasera';
+ const gd=tc>=S.goal;
+ return `
+ <p class="sub" style="margin:0">${new Date().toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'})}</p>
+ <h1 class="hello">${sal}</h1>
+ <p class="sub">${gd?'Obiettivo di oggi raggiunto. Puoi continuare o ripassare.':'Cinque minuti, una cosa nuova. Ecco la tua pillola di oggi.'}</p>
+ <button class="hero${isDone(main.id)?' done':''}" data-open="${main.id}" style="--c:${T.c}">
+  <span class="tp">${T.n} · 4 min</span>
+  <h2>${esc(main.ti)}</h2>
+  <p>${esc(main.s)}</p>
+  <span class="go">${isDone(main.id)?ico(I.check)+'Rileggi':ico(I.play)+'Inizia'}</span>
+  <svg class="art" viewBox="0 0 24 24" aria-hidden="true">${T.i}</svg>
+ </button>
+ <div class="goal">${ring(tc,S.goal)}<div><b>${Math.min(tc,S.goal)} di ${S.goal} ${S.goal>1?'lezioni':'lezione'} oggi</b><span>${st?`Serie di ${st} ${st>1?'giorni':'giorno'}`:'Completa una lezione per iniziare la serie'}</span></div></div>
+ ${newPacks().length?`<button class="row rev" data-import><span class="sw">${ico(I.star)}</span><span class="tx"><b>Nuove lezioni disponibili</b><small>${newPacks().map(p=>esc(p.n)).join(' · ')}</small></span></button>`:''}
+ ${due?`<button class="row rev" data-tab="ripasso"><span class="sw">${ico(I.rep)}</span><span class="tx"><b>Ripasso pronto</b><small>${due} ${due>1?'domande':'domanda'} da rivedere</small></span></button>`:''}
+ <h3 class="sec">Altre pillole per te</h3>
+ ${ids.filter(id=>id!==mainId).map(id=>lessonRow(LBY[id])).join('')}
+ <button class="lnk" data-tab="esplora">Tutte le lezioni</button>`;
+}
+function vEsplora(){
+ const qq=q.trim().toLowerCase();
+ const list=L.filter(l=>(!filt||l.t===filt)&&(!qq||(l.ti+' '+l.s+' '+l.c.join(' ')).toLowerCase().includes(qq)));
+ return `<h1 class="hello">Esplora</h1>
+ <input class="search" id="q" type="search" placeholder="Cerca un argomento, un nome, un'idea" value="${q.replace(/"/g,'&quot;')}" aria-label="Cerca">
+ <div class="chips"><button class="chip" data-f="" aria-pressed="${!filt}">Tutti</button>${Object.entries(TOPICS).map(([k,T])=>`<button class="chip" data-f="${k}" style="--c:${T.c}" aria-pressed="${filt===k}">${T.n}</button>`).join('')}</div>
+ <div id="list">${list.length?list.map(lessonRow).join(''):'<p class="empty">Nessuna lezione trovata.</p>'}</div>`;
+}
+function vRipasso(){
+ const due=dueList(),all=Object.keys(S.srs).length;
+ let next='';
+ if(!due.length&&all){const n=Object.values(S.srs).map(x=>x.due).sort()[0];next=`Il prossimo ripasso è previsto per ${new Date(n+'T12:00').toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'})}.`}
+ return `<h1 class="hello">Ripasso</h1>
+ <p class="sub">Le domande dei quiz tornano a intervalli crescenti (1, 3, 7, 14, 30 giorni). Se sbagli, la domanda torna domani.</p>
+ <div class="goal">${ring(due.length?0:1,1)}<div><b>${due.length?`${due.length} ${due.length>1?'domande':'domanda'} da ripassare`:'Tutto in pari'}</b><span>${due.length?'Circa '+Math.max(1,Math.round(due.length*.3))+' min':(next||'Completa una lezione per riempire il ripasso.')}</span></div></div>
+ ${due.length?`<button class="btn acc w" data-review>${ico(I.play)}Inizia il ripasso</button>`:''}
+ <h3 class="sec">Livelli di memoria</h3>
+ ${BOX.map((b,i)=>{const n=Object.values(S.srs).filter(x=>x.b===i).length;return `<div class="tprog" style="--c:var(--acc)"><div><span>Livello ${i+1} · ogni ${b} ${b>1?'giorni':'giorno'}</span><b>${n}</b></div><div class="bar"><i style="width:${all?n/all*100:0}%"></i></div></div>`}).join('')}`;
+}
+function vProfilo(){
+ const st=streak(),nd=Object.keys(S.done).length;
+ const t=today(),wd=(new Date(t+'T12:00').getDay()+6)%7,start=addD(t,-wd-28);
+ const dn=['L','M','M','G','V','S','D'];
+ let cells=dn.map(d=>`<em>${d}</em>`).join('');
+ for(let i=0;i<35;i++){const d=addD(start,i);cells+=`<i class="${S.days[d]?'on':''}${d===t?' td':''}" ${d>t?'style="opacity:.35"':''} title="${d}${S.days[d]?': '+S.days[d]+' lezioni':''}"></i>`}
+ const sv=S.saved.filter(id=>LBY[id]);
+ return `<h1 class="hello">Profilo</h1>
+ <div class="grid">
+  <div class="tile"><b>${st}</b><span>giorni di fila</span></div>
+  <div class="tile"><b>${S.best}</b><span>serie migliore</span></div>
+  <div class="tile"><b>${nd}<small style="font-size:16px;color:var(--mute)">/${L.length}</small></b><span>lezioni completate</span></div>
+  <div class="tile"><b>${S.xp}</b><span>punti</span></div>
+ </div>
+ <h3 class="sec">Ultime 5 settimane</h3>
+ <div class="heat">${cells}</div>
+ <h3 class="sec">Per argomento</h3>
+ ${Object.entries(TOPICS).map(([k,T])=>{const tot=L.filter(l=>l.t===k).length,d=L.filter(l=>l.t===k&&isDone(l.id)).length;return `<div class="tprog" style="--c:${T.c}"><div><span>${T.n}</span><b>${d}/${tot}</b></div><div class="bar"><i style="width:${d/tot*100}%"></i></div></div>`}).join('')}
+ <h3 class="sec">Salvate</h3>
+ ${sv.length?sv.map(id=>lessonRow(LBY[id])).join(''):'<p class="empty">Tocca il segnalibro durante una lezione per ritrovarla qui.</p>'}
+ <h3 class="sec">Impostazioni</h3>
+ <div class="set">
+  <div><span>Argomenti</span><button class="lnk" data-edit-topics>${S.topics.length} scelti · Modifica</button></div>
+  <div><span>Obiettivo giornaliero</span><div class="seg">${[1,2,3].map(n=>`<button data-goal="${n}" aria-pressed="${S.goal===n}">${n}</button>`).join('')}</div></div>
+  <div><label for="tm">Promemoria</label><input type="time" id="tm" value="${S.time}"></div>
+  ${A||('Notification' in window)?`<div><span>Notifiche</span><button class="lnk" data-notif>${notifLabel()}</button></div>`:''}
+ </div>
+ <div class="set">
+  <div><span>Lezioni: ${BASE} di base${L.length>BASE?' + '+(L.length-BASE)+' aggiunte':''}</span><button class="lnk" data-import>Aggiungi</button></div>
+  <div><span>Copia di sicurezza dei progressi</span><button class="lnk" data-backup>Esporta</button></div>
+  <div><span>Ripristina da una copia</span><button class="lnk" data-restore>Importa</button></div>
+  <div><span>Ricomincia da zero</span><button class="lnk" data-reset>Azzera</button></div>
+ </div>
+ <p class="empty" style="font-size:14px">${A?'I progressi restano salvati su questo telefono. Il promemoria arriva ogni giorno all\'ora scelta, se l\'obiettivo del giorno non è ancora raggiunto.':'I progressi restano salvati solo in questo browser. Il promemoria compare mentre l\'app è aperta'+(('Notification' in window)?'.':': per ricordartelo ogni giorno, imposta anche una sveglia o un promemoria ricorrente sul telefono.')}</p>`;
+}
+function notifLabel(){
+ if(A){let p='';try{p=A.notifState()}catch(e){}return p==='granted'?'Attive':p==='denied'?'Bloccate':'Attiva'}
+ if(!('Notification' in window))return 'Non disponibili';
+ try{return Notification.permission==='granted'?'Attive':Notification.permission==='denied'?'Bloccate':'Attiva'}catch(e){return 'Non disponibili'}
+}
+function render(){
+ const V={oggi:vOggi,esplora:vEsplora,ripasso:vRipasso,profilo:vProfilo}[view];
+ const st=streak();
+ $('app').innerHTML=`<header class="top"><span class="brand"><span class="dot"></span>Pillole</span><span class="pill" title="Serie di giorni">${ico(I.flame)}${st}<span style="color:var(--mute);font-weight:600">·</span>${ico(I.star)}${S.xp}</span></header>`+V();
+ renderNav();
+}
+
+/* ---------- player ---------- */
+let P=null; // {mode:'lesson'|'review', slides:[], idx, lesson, answered:{}, qs:[]}
+const sc=$('sc');
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function qSlide(qq,key,label){
+ return {type:'q',key,text:qq[0],html:`<div><p class="k">${label}</p><h2 style="font-size:clamp(26px,6vw,34px)">${esc(qq[0])}</h2><div class="opts">${qq[1].map((o,i)=>`<button class="opt" data-a="${i}" data-k="${key}">${esc(o)}</button>`).join('')}</div><p class="expl" data-x="${key}" hidden></p></div>`};
+}
+function openLesson(id){
+ const l=LBY[id];if(!l)return;const T=TOPICS[l.t];
+ const sl=[{type:'c',text:l.ti+'. '+l.s,html:`<div><p class="k">${T.n} · 4 min</p><h2>${esc(l.ti)}</h2><p class="big" style="margin-top:14px;opacity:.9">${esc(l.s)}</p><p style="margin-top:28px;opacity:.8;font-size:15px">Scorri o tocca Avanti</p></div>`}];
+ l.c.forEach((t,i)=>sl.push({type:'c',text:t,html:`<div><div class="num">${i+1}</div><p class="big">${esc(t)}</p></div>`}));
+ sl.push({type:'c',text:'Da ricordare. '+l.k,html:`<div><p class="k">Da ricordare</p><div class="cardk"><p class="big" style="font-weight:600">${esc(l.k)}</p></div></div>`});
+ l.q.forEach((qq,i)=>sl.push(qSlide(qq,l.id+'.'+i,`Quiz · ${i+1} di ${l.q.length}`)));
+ sl.push({type:'end',text:'',html:''});
+ P={mode:'lesson',lesson:l,slides:sl,idx:0,answered:{},right:0};
+ showPlayer(T.c,T.n);
+}
+function openReview(){
+ const due=dueList().slice(0,10);if(!due.length)return;
+ const sl=due.map((k,i)=>{const{q:qq,l}=QBY[k];return qSlide(qq,k,`Ripasso · ${i+1} di ${due.length} · ${TOPICS[l.t].n}`)});
+ sl.push({type:'end',text:'',html:''});
+ P={mode:'review',slides:sl,idx:0,answered:{},right:0};
+ showPlayer('#2a2a35','Ripasso');
+}
+function showPlayer(c,title){
+ const pl=$('pl');pl.style.setProperty('--c',c);
+ $('plT').textContent=title;
+ sc.innerHTML=P.slides.map((s,i)=>`<section class="sl" data-i="${i}" aria-label="Scheda ${i+1} di ${P.slides.length}">${s.html}</section>`).join('');
+ $('segs').innerHTML=P.slides.map(()=>'<i></i>').join('');
+ $('plS').hidden=P.mode!=='lesson';
+ $('plS').setAttribute('aria-pressed',P.mode==='lesson'&&S.saved.includes(P.lesson.id));
+ $('plV').setAttribute('aria-pressed',S.voice);
+ pl.hidden=false;document.body.style.overflow='hidden';
+ sc.scrollLeft=0;setIdx(0);
+ $('plN').focus();
+}
+function closePlayer(){
+ stopVoice();$('pl').hidden=true;document.body.style.overflow='';P=null;render();
+}
+function setIdx(i){
+ if(!P)return;P.idx=i;const s=P.slides[i];
+ [...$('segs').children].forEach((e,j)=>e.classList.toggle('f',j<=i));
+ const locked=s.type==='q'&&!(s.key in P.answered);
+ sc.classList.toggle('lock',locked);
+ $('plP').disabled=i===0;
+ const nb=$('plN');nb.disabled=locked;
+ nb.textContent=s.type==='end'?'Chiudi':locked?'Scegli una risposta':i===P.slides.length-2?'Concludi':'Avanti';
+ if(s.type==='end'&&!s.built)finish();
+ if(S.voice)speak(s.text);
+}
+function go(i){
+ if(!P)return;i=Math.max(0,Math.min(P.slides.length-1,i));
+ const s=P.slides[P.idx];if(i>P.idx&&s.type==='q'&&!(s.key in P.answered))return;
+ sc.classList.remove('lock');
+ progUntil=Date.now()+700;
+ sc.children[i].scrollIntoView({inline:'start',block:'nearest'});
+ setIdx(i);
+}
+let scT,progUntil=0;
+sc.addEventListener('scroll',()=>{clearTimeout(scT);scT=setTimeout(()=>{if(!P||Date.now()<progUntil)return;const i=Math.round(sc.scrollLeft/sc.clientWidth);if(i!==P.idx){const cur=P.slides[P.idx];if(i>P.idx&&cur.type==='q'&&!(cur.key in P.answered)){sc.children[P.idx].scrollIntoView({inline:'start'});return}setIdx(i)}},90)});
+function answer(btn){
+ const k=btn.dataset.k,a=+btn.dataset.a;if(!P||k in P.answered)return;
+ const{q:qq}=QBY[k],ok=a===qq[2];P.answered[k]=ok;if(ok)P.right++;
+ const box=btn.closest('.opts');
+ [...box.children].forEach((b,i)=>{b.disabled=true;if(i===qq[2])b.classList.add('y');else if(i===a)b.classList.add('n')});
+ const x=sc.querySelector(`[data-x="${k}"]`);x.hidden=false;x.textContent=(ok?'Esatto. ':'Non proprio. ')+qq[3];
+ // ripetizione a intervalli
+ const r=S.srs[k];
+ if(P.mode==='lesson'&&!r)S.srs[k]={b:ok?1:0,due:addD(today(),ok?BOX[1]:BOX[0])};
+ else{const b=ok?Math.min(BOX.length-1,(r?r.b:0)+1):0;S.srs[k]={b,due:addD(today(),BOX[b])}}
+ save();setIdx(P.idx);if(S.voice)speak(x.textContent);
+ $('plN').focus();
+}
+function finish(){
+ const s=P.slides[P.slides.length-1];s.built=true;
+ const t=today();let gained=0,first=false;
+ const before=streak();
+ if(P.mode==='lesson'){
+  const l=P.lesson;
+  if(!S.done[l.id]){S.done[l.id]=t;gained+=XP_L;first=true}
+  gained+=P.right*XP_Q;
+  S.days[t]=(S.days[t]||0)+(first?1:0);
+  if(!S.days[t])delete S.days[t];
+ }else{gained+=P.right*XP_Q;}
+ S.xp+=gained;const st=streak();S.best=Math.max(S.best,st);save();syncNative();
+ const tot=Object.keys(P.answered).length,tc=todayCount();
+ const nextId=P.mode==='lesson'?plan().find(id=>!isDone(id)):null;
+ const msg=P.mode==='review'?'Ripasso completato':first?'Lezione completata':'Lezione ripassata';
+ sc.lastElementChild.innerHTML=`<div style="text-align:center"><p class="k">${msg}</p><div class="big3">+${gained}</div><p class="big">punti · ${P.right} su ${tot} risposte giuste</p>
+ <div class="cardk" style="margin:22px auto 0;max-width:360px;display:flex;align-items:center;gap:14px;text-align:left">${ico(I.flame).replace('<svg','<svg style="width:40px;height:40px"')}<div><b style="font-size:20px">${st} ${st===1?'giorno':'giorni'} di fila</b><div style="opacity:.85;font-size:15px">${st>before?'Serie aggiornata. Torna domani per continuarla.':tc>=S.goal?'Obiettivo di oggi raggiunto.':`Ancora ${S.goal-tc} per l'obiettivo di oggi.`}</div></div></div>
+ ${nextId?`<button class="btn" style="background:#fff;color:#16161d;margin-top:22px" data-next="${nextId}">Prossima pillola: ${esc(LBY[nextId].ti)}</button>`:''}</div>`;
+}
+
+/* ---------- voce ---------- */
+function speak(t){
+ stopVoice();if(!t)return;
+ if(A){try{A.speak(t)}catch(e){}return}
+ try{const u=new SpeechSynthesisUtterance(t);u.lang='it-IT';u.rate=1;const v=speechSynthesis.getVoices().find(v=>/^it/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}
+}
+function stopVoice(){if(A){try{A.stopSpeak()}catch(e){}return}try{speechSynthesis.cancel()}catch(e){}}
+
+/* ---------- onboarding ---------- */
+let ob={step:0,topics:[],goal:1,time:'08:30'};
+function renderOnb(){
+ const o=$('onb'),st=ob.step;
+ const steps=`<div class="steps">${[0,1,2].map(i=>`<i class="${i<=st?'f':''}"></i>`).join('')}</div>`;
+ let h='';
+ if(st===0)h=`<div class="grow" style="display:flex;flex-direction:column;justify-content:center">
+  <span class="brand" style="font-size:26px"><span class="dot"></span>Pillole</span>
+  <h1>Impara qualcosa di nuovo ogni giorno, in cinque minuti.</h1>
+  <p class="sub" style="font-size:18px">Lezioni brevi da sfogliare come storie, un quiz per fissarle e un ripasso che torna al momento giusto.</p>
+  <div class="grid" style="margin:10px 0 0">${Object.values(TOPICS).slice(0,4).map(T=>`<div class="tile" style="background:${T.c};color:#fff;min-height:90px;display:flex;flex-direction:column;justify-content:space-between">${ico(T.i)}<b style="font-size:17px">${T.n}</b></div>`).join('')}</div>
+ </div><button class="btn acc w" data-ob="next">Iniziamo</button>`;
+ if(st===1)h=`${steps}<h1>Che cosa ti incuriosisce?</h1><p class="sub">Scegli almeno tre argomenti. Potrai cambiarli quando vuoi.</p>
+  <div class="tps">${Object.entries(TOPICS).map(([k,T])=>`<button class="tpb" data-tp="${k}" style="--c:${T.c}" aria-pressed="${ob.topics.includes(k)}"><span class="sw">${ico(T.i)}</span><b>${T.n}</b><small style="color:var(--mute)">${T.d}</small></button>`).join('')}</div>
+  <div class="grow"></div><button class="btn acc w" data-ob="next" ${ob.topics.length<3?'disabled style="opacity:.5"':''}>${ob.topics.length<3?`Scegline ancora ${3-ob.topics.length}`:'Continua'}</button>`;
+ if(st===2)h=`${steps}<h1>Quanto tempo al giorno?</h1><p class="sub">Un obiettivo piccolo è più facile da mantenere.</p>
+  <div class="choice">${[[1,'Leggero','1 lezione · circa 5 minuti'],[2,'Regolare','2 lezioni · circa 10 minuti'],[3,'Intenso','3 lezioni · circa 15 minuti']].map(([n,a,b])=>`<button data-g="${n}" aria-pressed="${ob.goal===n}"><b>${a}</b><small>${b}</small></button>`).join('')}</div>
+  <label style="display:flex;justify-content:space-between;align-items:center;background:var(--soft);border-radius:16px;padding:14px 16px">A che ora vuoi il promemoria?<input type="time" id="obt" value="${ob.time}"></label>
+  <div class="grow"></div><button class="btn acc w" data-ob="end">Inizia la prima pillola</button>`;
+ o.innerHTML=`<div>${h}</div>`;
+}
+
+/* ---------- dialoghi ---------- */
+function dialog(html){$('cfB').innerHTML=html;$('cf').hidden=false;const f=$('cfB').querySelector('button,textarea');if(f)f.focus()}
+function closeDialog(){$('cf').hidden=true}
+function topicsDialog(){
+ dialog(`<h3>Argomenti</h3><p>Scegli quelli da cui pescare le pillole di ogni giorno.</p><div class="chips">${Object.entries(TOPICS).map(([k,T])=>`<button class="chip" data-tt="${k}" style="--c:${T.c}" aria-pressed="${S.topics.includes(k)}">${T.n}</button>`).join('')}</div><div class="bt"><button class="btn" data-cf="close">Fatto</button></div>`);
+}
+
+/* catalogo online: lezioni/indice.json accanto alla pagina */
+let CAT=[];
+const packIn=p=>Array.isArray(p.ids)&&p.ids.length>0&&p.ids.every(id=>LBY[id]);
+const newPacks=()=>CAT.filter(p=>!packIn(p));
+function loadCatalog(){
+ if(!/^https?:$/.test(location.protocol))return;
+ try{fetch('lezioni/indice.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(j=>{CAT=Array.isArray(j)?j.filter(p=>p&&typeof p.f==='string'&&/^[A-Za-z0-9_-]+\.json$/.test(p.f)&&typeof p.n==='string'):[];if(!P&&$('cf').hidden)render()}).catch(()=>{})}catch(e){}
+}
+function installPack(f,btn){
+ btn.disabled=true;btn.textContent='…';
+ fetch('lezioni/'+f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(doImport).catch(()=>{btn.disabled=false;btn.textContent='Riprova'});
+}
+function doImport(txt){
+ const r=importPack(txt||''),m=$('lm');m.hidden=false;
+ if(typeof r==='string'){m.style.color='#c8412b';m.textContent=r;return}
+ m.style.color='';m.textContent=(r.add?r.add+(r.add>1?' nuove lezioni aggiunte':' nuova lezione aggiunta'):'')+(r.upd?(r.add?', ':'')+r.upd+' aggiornate':'')+(r.bad?' ('+r.bad+' scartate perché incomplete)':'')+'. Un attimo…';
+ setTimeout(()=>location.reload(),1400);
+}
+function syncNative(){if(!A||!S.onb)return;try{A.setReminder(S.time);if(todayCount()>=S.goal)A.markDone(today())}catch(e){}}
+window.onNative=()=>{if(!P&&$('cf').hidden)render()};
+window.__back=()=>{if(!$('cf').hidden){closeDialog();render();return true}if(P){closePlayer();return true}if(!$('onb').hidden){if(ob.step>0){ob.step--;renderOnb();return true}return false}if(view!=='oggi'){view='oggi';render();scrollTo(0,0);return true}return false};
+
+/* ---------- promemoria ---------- */
+function checkReminder(){
+ const t=today(),now=new Date(),hm=pad(now.getHours())+':'+pad(now.getMinutes());
+ if(!S.onb||S.notif===t||hm<S.time||todayCount()>=S.goal)return;
+ S.notif=t;save();
+ const txt='È l\'ora della tua pillola: '+LBY[plan().find(id=>!isDone(id))||plan()[0]].ti;
+ $('toastT').textContent=txt;$('toast').hidden=false;
+ try{if(Notification.permission==='granted')new Notification('Pillole',{body:txt})}catch(e){}
+}
+
+/* ---------- eventi ---------- */
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.tab){view=d.tab;render();scrollTo(0,0);return}
+ if(d.open){openLesson(d.open);return}
+ if(d.next){openLesson(d.next);return}
+ if('review' in d){openReview();return}
+ if(d.a!==undefined&&d.k){answer(b);return}
+ if(d.f!==undefined){filt=d.f;render();return}
+ if(d.goal){S.goal=+d.goal;save();syncNative();render();return}
+ if('editTopics' in d){topicsDialog();return}
+ if(d.tt){const k=d.tt,i=S.topics.indexOf(k);if(i>=0){if(S.topics.length>1)S.topics.splice(i,1)}else S.topics.push(k);S.plan=null;save();topicsDialog();return}
+ if(d.cf==='close'){closeDialog();render();return}
+ if('notif' in d&&A){try{A.requestNotif()}catch(err){}return}
+ if('notif' in d){try{Notification.requestPermission().then(()=>render()).catch(()=>render())}catch(err){render()}return}
+ if('backup' in d){const txt=JSON.stringify(Object.assign({},S,{_extra:EX}));dialog(`<h3>Copia di sicurezza</h3><p>Copia questo testo e conservalo: potrai incollarlo in «Importa».</p><textarea id="bk" readonly>${esc(txt)}</textarea><div class="bt"><button class="btn gh" data-cf="close">Chiudi</button><button class="btn" data-copy>Copia</button></div>`);return}
+ if('copy' in d){navigator.clipboard.writeText($('bk').value).then(()=>{b.textContent='Copiato'},()=>{$('bk').select();b.textContent='Seleziona e copia'});return}
+ if('restore' in d){dialog(`<h3>Ripristina</h3><p>Incolla qui la copia di sicurezza.</p><textarea id="rs"></textarea><p id="rsE" style="color:#c8412b" hidden>Il testo non è una copia valida.</p><div class="bt"><button class="btn gh" data-cf="close">Annulla</button><button class="btn" data-dorestore>Ripristina</button></div>`);return}
+ if('dorestore' in d){try{const o=JSON.parse($('rs').value);if(typeof o!=='object'||!o.done)throw 0;if(o._extra){try{localStorage.setItem(EXTRA_KEY,JSON.stringify(o._extra))}catch(x){}}delete o._extra;S=Object.assign({},DEF,o);save();location.reload()}catch(err){$('rsE').hidden=false}return}
+ if('import' in d){dialog(`<h3>Aggiungi lezioni</h3>${CAT.length?`<p>Dal catalogo di Pillole:</p>${CAT.map(p=>`<div class="pk"><span><b>${esc(p.n)}</b><small>${esc(p.d||'')}</small></span>${packIn(p)?`<span class="ok">${ico(I.check)}</span>`:`<button class="btn" data-pack="${esc(p.f)}">Aggiungi</button>`}</div>`).join('')}<p style="margin-top:16px">Oppure da un file ricevuto:</p>`:'<p>Scegli il file di lezioni (.json) che hai ricevuto, oppure incollane qui il testo.</p>'}<input type="file" id="lf" accept=".json,application/json,text/plain" hidden><button class="btn gh w" data-pick>Scegli il file</button><textarea id="lt" placeholder="oppure incolla qui il testo" style="margin-top:10px"></textarea><p id="lm" hidden></p><div class="bt"><button class="btn gh" data-cf="close">Chiudi</button><button class="btn" data-doimport>Aggiungi</button></div>`);return}
+ if(d.pack){installPack(d.pack,b);return}
+ if('pick' in d){$('lf').click();return}
+ if('doimport' in d){doImport($('lt').value);return}
+ if('reset' in d){dialog(`<h3>Azzerare tutto?</h3><p>Lezioni completate, serie, punti e ripassi verranno cancellati da questo browser.</p><div class="bt"><button class="btn gh" data-cf="close">Annulla</button><button class="btn acc" data-doreset>Azzera</button></div>`);return}
+ if('doreset' in d){S=Object.assign({},DEF);save();closeDialog();ob={step:0,topics:[],goal:1,time:'08:30'};$('onb').hidden=false;renderOnb();return}
+ if(d.ob==='next'){if(ob.step===1&&ob.topics.length<3)return;ob.step++;renderOnb();return}
+ if(d.tp){const i=ob.topics.indexOf(d.tp);i>=0?ob.topics.splice(i,1):ob.topics.push(d.tp);renderOnb();return}
+ if(d.g){ob.goal=+d.g;renderOnb();return}
+ if(d.ob==='end'){S.topics=ob.topics;S.goal=ob.goal;S.time=$('obt').value||'08:30';S.onb=true;S.plan=null;save();syncNative();$('onb').hidden=true;render();openLesson(plan()[0]);return}
+});
+$('plN').onclick=()=>{if(!P)return;if(P.slides[P.idx].type==='end')closePlayer();else go(P.idx+1)};
+$('plP').onclick=()=>go(P.idx-1);
+$('plX').onclick=closePlayer;
+$('plS').onclick=()=>{if(!P||P.mode!=='lesson')return;const id=P.lesson.id,i=S.saved.indexOf(id);i>=0?S.saved.splice(i,1):S.saved.push(id);save();$('plS').setAttribute('aria-pressed',i<0)};
+$('plV').onclick=()=>{S.voice=!S.voice;save();$('plV').setAttribute('aria-pressed',S.voice);S.voice&&P?speak(P.slides[P.idx].text||sc.children[P.idx].innerText):stopVoice()};
+$('toastB').onclick=()=>{$('toast').hidden=true;openLesson(plan().find(id=>!isDone(id))||plan()[0])};
+$('toastX').onclick=()=>{$('toast').hidden=true};
+$('cf').addEventListener('click',e=>{if(e.target===$('cf')){closeDialog();render()}});
+document.addEventListener('change',e=>{
+ if(e.target.id==='lf'&&e.target.files[0]){const f=e.target.files[0];if(f.size>2e6){$('lm').hidden=false;$('lm').textContent='Il file è troppo grande.';return}f.text().then(doImport,()=>{$('lm').hidden=false;$('lm').textContent='Non riesco a leggere il file.'})}
+});
+document.addEventListener('input',e=>{
+ if(e.target.id==='q'){q=e.target.value;const qq=q.trim().toLowerCase();const list=L.filter(l=>(!filt||l.t===filt)&&(!qq||(l.ti+' '+l.s+' '+l.c.join(' ')).toLowerCase().includes(qq)));$('list').innerHTML=list.length?list.map(lessonRow).join(''):'<p class="empty">Nessuna lezione trovata.</p>'}
+ if(e.target.id==='tm'){S.time=e.target.value||'08:30';S.notif='';save();syncNative()}
+ if(e.target.id==='obt'){ob.time=e.target.value}
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){if(!$('cf').hidden){closeDialog();render()}else if(P)closePlayer();return}
+ if(!P||e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA')return;
+ if(e.key==='ArrowRight'){e.preventDefault();go(P.idx+1)}
+ if(e.key==='ArrowLeft'){e.preventDefault();go(P.idx-1)}
+});
+addEventListener('resize',()=>{if(P)sc.children[P.idx].scrollIntoView({inline:'start',block:'nearest'})});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!P)render()});
+
+/* ---------- avvio ---------- */
+if(!S.onb){$('onb').hidden=false;renderOnb()}
+render();syncNative();loadCatalog();
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!A){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
+setInterval(checkReminder,30000);setTimeout(checkReminder,1500);
+}
+</script>
+</body>
+</html>

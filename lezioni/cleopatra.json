@@ -1,0 +1,54 @@
+{
+  "formato": "pillole-lezioni",
+  "versione": 1,
+  "lezioni": [
+    {"id": "cle1", "t": "sto", "ti": "Cleopatra: chi era davvero", "s": "Cleopatra · 1 di 4 · La regina greca d'Egitto",
+     "c": [
+      "Cleopatra VII nacque nel 69 a.C. e regnò sull'Egitto dal 51 a.C. Non era egiziana d'origine: apparteneva alla dinastia dei Tolomei, discendenti di Tolomeo, un generale macedone di Alessandro Magno.",
+      "Per quasi tre secoli i Tolomei avevano governato parlando greco. Secondo Plutarco Cleopatra fu la prima della sua famiglia a imparare l'egiziano, e parlava anche molte altre lingue.",
+      "Salì al trono a circa 18 anni insieme al fratello Tolomeo XIII, che secondo l'usanza della dinastia era anche suo sposo. I due entrarono presto in conflitto e lei fu costretta a lasciare Alessandria.",
+      "Plutarco scrive che il suo fascino non stava tanto nella bellezza quanto nella conversazione, nell'intelligenza e nella voce. Le monete con il suo ritratto mostrano un profilo deciso, lontano dall'immagine dei film."
+     ],
+     "k": "Cleopatra fu una sovrana colta e una politica abilissima, più che la seduttrice del mito.",
+     "q": [
+      ["A quale dinastia apparteneva Cleopatra?", ["Ai Tolomei, di origine macedone", "Ai faraoni del Nuovo Regno", "Alla dinastia Giulio-Claudia"], 0, "I Tolomei discendevano da un generale di Alessandro Magno."],
+      ["Secondo Plutarco, quale lingua imparò Cleopatra, prima della sua famiglia?", ["Il latino", "L'egiziano", "Il greco"], 1, "I Tolomei prima di lei parlavano solo greco."]
+     ]},
+    {"id": "cle2", "t": "sto", "ti": "Cleopatra e Giulio Cesare", "s": "Cleopatra · 2 di 4 · Il sacco, la guerra, il figlio",
+     "c": [
+      "Nel 48 a.C. Giulio Cesare arrivò ad Alessandria inseguendo il rivale Pompeo. Ma Pompeo era già stato ucciso per ordine dei consiglieri di Tolomeo XIII, che speravano così di ingraziarsi Cesare.",
+      "Cleopatra, in esilio, voleva incontrare Cesare senza farsi catturare dal fratello. Secondo Plutarco entrò nel palazzo nascosta in un sacco per coperte, portato in spalla dal fedele Apollodoro. Il tappeto dei film è un'aggiunta successiva.",
+      "Cesare si schierò con lei. Nella guerra che seguì Tolomeo XIII morì annegato nel Nilo (47 a.C.) e Cleopatra tornò sul trono. Poco dopo nacque suo figlio Tolomeo Cesare, detto Cesarione.",
+      "Dal 46 a.C. Cleopatra soggiornò a Roma, ospite di Cesare. Dopo il suo assassinio, alle Idi di marzo del 44 a.C., lasciò la città e tornò in Egitto."
+     ],
+     "k": "L'alleanza con Cesare riportò Cleopatra sul trono: fu una scelta politica prima ancora che sentimentale.",
+     "q": [
+      ["Secondo Plutarco, come entrò Cleopatra nel palazzo?", ["Arrotolata in un tappeto", "Nascosta in un sacco per coperte", "Travestita da soldato"], 1, "Il tappeto è un'invenzione più tarda, resa famosa dal cinema."],
+      ["Come si chiamava il figlio di Cleopatra e Cesare?", ["Cesarione", "Ottaviano", "Alessandro"], 0, "Il suo nome era Tolomeo Cesare."]
+     ]},
+    {"id": "cle3", "t": "sto", "ti": "Cleopatra e Marco Antonio", "s": "Cleopatra · 3 di 4 · Vele di porpora e una perla",
+     "c": [
+      "Dopo la morte di Cesare il potere romano fu diviso tra Ottaviano e Marco Antonio, che governava l'Oriente. Nel 41 a.C. Antonio convocò Cleopatra a Tarso, in Asia Minore.",
+      "Lei arrivò risalendo il fiume su una nave con la poppa dorata, vele di porpora e remi d'argento, vestita come Afrodite: così la descrive Plutarco. Fu l'inizio di un'alleanza politica e di un amore.",
+      "Plinio il Vecchio racconta una scommessa: Cleopatra sostenne di poter offrire un banchetto da dieci milioni di sesterzi, poi sciolse una perla enorme nell'aceto e la bevve. Probabilmente è una leggenda, ma mostra quanto fosse famosa la sua ricchezza.",
+      "Da Antonio ebbe tre figli, tra cui i gemelli Alessandro Elio e Cleopatra Selene. Nel 34 a.C., con le «donazioni di Alessandria», Antonio assegnò territori d'Oriente a lei e ai figli: a Roma Ottaviano la dipinse come una minaccia straniera."
+     ],
+     "k": "Con Antonio, Cleopatra sognava un grande regno orientale: per Ottaviano fu il pretesto per la guerra.",
+     "q": [
+      ["Come arrivò Cleopatra all'incontro di Tarso?", ["A cavallo", "Su una nave con vele di porpora", "In carrozza"], 1, "Vestita come la dea Afrodite, secondo Plutarco."],
+      ["Chi racconta la storia della perla sciolta nell'aceto?", ["Plinio il Vecchio", "Omero", "Virgilio"], 0, "Nella sua Storia naturale."]
+     ]},
+    {"id": "cle4", "t": "sto", "ti": "La fine di Cleopatra", "s": "Cleopatra · 4 di 4 · Azio e l'ultima regina",
+     "c": [
+      "Il 2 settembre del 31 a.C. la flotta di Antonio e Cleopatra fu sconfitta ad Azio, sulla costa occidentale della Grecia, da quella di Ottaviano guidata da Agrippa.",
+      "Nell'estate del 30 a.C. Ottaviano entrò ad Alessandria. Antonio si tolse la vita; pochi giorni dopo morì anche Cleopatra, a 39 anni, per non essere portata a Roma come prigioniera nel corteo trionfale.",
+      "Il morso dell'aspide è la versione più famosa, ma già Plutarco ammetteva che nessuno conosceva la verità: forse usò un veleno. Con lei finì la dinastia tolemaica e l'Egitto divenne una provincia romana.",
+      "Una curiosità sul tempo: Cleopatra visse più vicina a noi, e allo sbarco sulla Luna, che alla costruzione della Grande Piramide di Giza, che quando lei nacque aveva già circa 2.500 anni."
+     ],
+     "k": "Con Cleopatra finì l'Egitto indipendente dei faraoni: dopo di lei, il paese fu governato da Roma.",
+     "q": [
+      ["Dove avvenne la battaglia decisiva del 31 a.C.?", ["Ad Azio", "A Canne", "A Filippi"], 0, "Sulla costa occidentale della Grecia."],
+      ["Che cosa divenne l'Egitto dopo la morte di Cleopatra?", ["Un regno indipendente", "Una provincia romana", "Una parte della Persia"], 1, "Governata direttamente da Ottaviano, il futuro Augusto."]
+     ]}
+  ]
+}
