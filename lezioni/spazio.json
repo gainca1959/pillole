@@ -1,57 +1,233 @@
 {
-  "formato": "pillole-lezioni",
-  "versione": 1,
-  "argomenti": {
-    "spa": {"n": "Spazio", "c": "#2c3f8f", "d": "Pianeti, stelle ed esplorazione"}
+ "formato": "pillole-lezioni",
+ "versione": 2,
+ "argomenti": {
+  "spa": {
+   "n": "Spazio",
+   "c": "#2c3f8f",
+   "d": "Pianeti, stelle ed esplorazione"
+  }
+ },
+ "lezioni": [
+  {
+   "id": "spa1",
+   "t": "spa",
+   "ti": "Quanto è grande il Sole",
+   "s": "La stella che tiene insieme tutto",
+   "c": [
+    "Il Sole ha un diametro di circa 1,4 milioni di chilometri: in fila, ci vorrebbero circa 109 Terre per attraversarlo da una parte all'altra.",
+    "Il suo volume è ancora più impressionante: dentro il Sole entrerebbero circa 1,3 milioni di pianeti grandi come la Terra.",
+    "Da solo contiene circa il 99,8% di tutta la massa del Sistema solare. Pianeti, lune, asteroidi e comete messi insieme sono le briciole che restano.",
+    "La sua luce impiega circa 8 minuti e 20 secondi per arrivare fino a noi. Quando guardi il Sole (mai direttamente!), lo vedi com'era qualche minuto prima."
+   ],
+   "k": "Il Sole è una stella di media grandezza, ma per noi è gigantesco: contiene quasi tutta la materia del Sistema solare.",
+   "q": [
+    [
+     "Circa quante Terre in fila servono per attraversare il Sole?",
+     [
+      "10",
+      "109",
+      "1.000"
+     ],
+     1,
+     "Il diametro del Sole è circa 109 volte quello terrestre."
+    ],
+    [
+     "Quanto impiega la luce del Sole ad arrivare sulla Terra?",
+     [
+      "Circa 8 secondi",
+      "Circa 8 minuti",
+      "Circa 8 ore"
+     ],
+     1,
+     "Circa 8 minuti e 20 secondi."
+    ],
+    [
+     "Quale parte della massa del Sistema solare contiene il Sole?",
+     [
+      "Circa il 50%",
+      "Circa il 99,8%",
+      "Circa il 10%"
+     ],
+     1,
+     "Il resto sono «briciole»."
+    ],
+    [
+     "Circa quante Terre entrerebbero nel volume del Sole?",
+     [
+      "1.300",
+      "130.000",
+      "1,3 milioni"
+     ],
+     2,
+     "Un volume enorme."
+    ]
+   ]
   },
-  "lezioni": [
-    {"id": "spa1", "t": "spa", "ti": "Quanto è grande il Sole", "s": "La stella che tiene insieme tutto",
-     "c": [
-      "Il Sole ha un diametro di circa 1,4 milioni di chilometri: in fila, ci vorrebbero circa 109 Terre per attraversarlo da una parte all'altra.",
-      "Il suo volume è ancora più impressionante: dentro il Sole entrerebbero circa 1,3 milioni di pianeti grandi come la Terra.",
-      "Da solo contiene circa il 99,8% di tutta la massa del Sistema solare. Pianeti, lune, asteroidi e comete messi insieme sono le briciole che restano.",
-      "La sua luce impiega circa 8 minuti e 20 secondi per arrivare fino a noi. Quando guardi il Sole (mai direttamente!), lo vedi com'era qualche minuto prima."
+  {
+   "id": "spa2",
+   "t": "spa",
+   "ti": "La faccia nascosta della Luna",
+   "s": "Perché vediamo sempre lo stesso lato",
+   "c": [
+    "Dalla Terra vediamo sempre la stessa faccia della Luna. Non è un caso: la Luna impiega lo stesso tempo, circa 27 giorni, a ruotare su sé stessa e a girare intorno a noi.",
+    "Questo fenomeno si chiama rotazione sincrona. In passato la Luna girava più in fretta, ma la gravità della Terra l'ha frenata fino a «agganciarla».",
+    "La faccia che non vediamo non è buia: riceve la luce del Sole quanto l'altra. Per questo gli astronomi preferiscono chiamarla «faccia nascosta», non «lato oscuro».",
+    "Fu fotografata per la prima volta nel 1959 dalla sonda sovietica Luna 3. Nel 2019 la sonda cinese Chang'e 4 è stata la prima ad atterrarci sopra."
+   ],
+   "k": "La Luna ci mostra sempre lo stesso lato perché ruota su sé stessa nello stesso tempo in cui ci gira intorno.",
+   "q": [
+    [
+     "Come si chiama il fenomeno per cui vediamo sempre la stessa faccia della Luna?",
+     [
+      "Eclissi",
+      "Rotazione sincrona",
+      "Fase lunare"
      ],
-     "k": "Il Sole è una stella di media grandezza, ma per noi è gigantesco: contiene quasi tutta la materia del Sistema solare.",
-     "q": [
-      ["Circa quante Terre in fila servono per attraversare il Sole?", ["10", "109", "1.000"], 1, "Il diametro del Sole è circa 109 volte quello terrestre."],
-      ["Quanto impiega la luce del Sole ad arrivare sulla Terra?", ["Circa 8 secondi", "Circa 8 minuti", "Circa 8 ore"], 1, "Circa 8 minuti e 20 secondi."]
-     ]},
-    {"id": "spa2", "t": "spa", "ti": "La faccia nascosta della Luna", "s": "Perché vediamo sempre lo stesso lato",
-     "c": [
-      "Dalla Terra vediamo sempre la stessa faccia della Luna. Non è un caso: la Luna impiega lo stesso tempo, circa 27 giorni, a ruotare su sé stessa e a girare intorno a noi.",
-      "Questo fenomeno si chiama rotazione sincrona. In passato la Luna girava più in fretta, ma la gravità della Terra l'ha frenata fino a «agganciarla».",
-      "La faccia che non vediamo non è buia: riceve la luce del Sole quanto l'altra. Per questo gli astronomi preferiscono chiamarla «faccia nascosta», non «lato oscuro».",
-      "Fu fotografata per la prima volta nel 1959 dalla sonda sovietica Luna 3. Nel 2019 la sonda cinese Chang'e 4 è stata la prima ad atterrarci sopra."
+     1,
+     "Rotazione e rivoluzione durano lo stesso tempo."
+    ],
+    [
+     "La faccia nascosta della Luna è sempre al buio?",
+     [
+      "Sì, sempre",
+      "No, riceve la luce del Sole come l'altra",
+      "Solo d'inverno"
      ],
-     "k": "La Luna ci mostra sempre lo stesso lato perché ruota su sé stessa nello stesso tempo in cui ci gira intorno.",
-     "q": [
-      ["Come si chiama il fenomeno per cui vediamo sempre la stessa faccia della Luna?", ["Eclissi", "Rotazione sincrona", "Fase lunare"], 1, "Rotazione e rivoluzione durano lo stesso tempo."],
-      ["La faccia nascosta della Luna è sempre al buio?", ["Sì, sempre", "No, riceve la luce del Sole come l'altra", "Solo d'inverno"], 1, "È nascosta a noi, non al Sole."]
-     ]},
-    {"id": "spa3", "t": "spa", "ti": "Un giorno su Venere", "s": "Il pianeta dove il giorno dura più dell'anno",
-     "c": [
-      "Venere ruota su sé stessa lentissimamente: un giro completo richiede circa 243 giorni terrestri. Per girare intorno al Sole, invece, gliene bastano circa 225.",
-      "Quindi su Venere una rotazione dura più di un anno! Inoltre gira al contrario rispetto alla maggior parte dei pianeti: lì il Sole sorge a ovest e tramonta a est.",
-      "Venere è il pianeta più caldo del Sistema solare, anche se Mercurio è più vicino al Sole. In superficie ci sono circa 465 °C, abbastanza per fondere il piombo.",
-      "La colpa è della sua atmosfera densissima di anidride carbonica, che trattiene il calore: un effetto serra estremo. La pressione al suolo è circa 90 volte quella sulla Terra."
+     1,
+     "È nascosta a noi, non al Sole."
+    ],
+    [
+     "Quanto impiega la Luna a girare intorno alla Terra?",
+     [
+      "Circa 7 giorni",
+      "Circa 27 giorni",
+      "Circa 365 giorni"
      ],
-     "k": "Venere è il pianeta più caldo non perché sia il più vicino al Sole, ma per il suo enorme effetto serra.",
-     "q": [
-      ["Qual è il pianeta più caldo del Sistema solare?", ["Mercurio", "Venere", "Marte"], 1, "Grazie all'effetto serra della sua atmosfera."],
-      ["Da che parte sorge il Sole su Venere?", ["A est, come da noi", "A ovest", "Non sorge mai"], 1, "Venere ruota in senso opposto alla Terra."]
-     ]},
-    {"id": "spa4", "t": "spa", "ti": "Le impronte sulla Luna", "s": "Passi che possono durare moltissimo",
-     "c": [
-      "Il 20 luglio 1969 Neil Armstrong e Buzz Aldrin, della missione Apollo 11, furono i primi esseri umani a camminare sulla Luna.",
-      "Fino al 1972 in tutto 12 astronauti hanno camminato sulla superficie lunare, tutti delle missioni Apollo americane.",
-      "Sulla Luna non c'è vento né pioggia che possano cancellare le impronte. Solo il lento bombardamento di minuscoli meteoriti le consuma, e servono tempi lunghissimi.",
-      "Con il programma Artemis la NASA e i suoi partner, tra cui l'Agenzia spaziale europea, puntano a riportare persone sulla Luna nei prossimi anni."
+     1,
+     "Lo stesso tempo che impiega a ruotare su sé stessa."
+    ],
+    [
+     "Quale sonda è atterrata per prima sulla faccia nascosta?",
+     [
+      "Luna 3",
+      "Apollo 11",
+      "Chang'e 4"
      ],
-     "k": "Senza vento né acqua, le impronte lasciate sulla Luna possono restare visibili per tempi lunghissimi.",
-     "q": [
-      ["Quanti astronauti hanno camminato sulla Luna?", ["2", "12", "24"], 1, "Tutti tra il 1969 e il 1972."],
-      ["Perché le impronte sulla Luna durano così a lungo?", ["Perché la Luna è fredda", "Perché non ci sono vento e pioggia", "Perché il suolo è di roccia dura"], 1, "Solo i micrometeoriti le consumano, lentissimamente."]
-     ]}
-  ]
+     2,
+     "Nel 2019. Luna 3 l'aveva fotografata nel 1959."
+    ]
+   ]
+  },
+  {
+   "id": "spa3",
+   "t": "spa",
+   "ti": "Un giorno su Venere",
+   "s": "Il pianeta dove il giorno dura più dell'anno",
+   "c": [
+    "Venere ruota su sé stessa lentissimamente: un giro completo richiede circa 243 giorni terrestri. Per girare intorno al Sole, invece, gliene bastano circa 225.",
+    "Quindi su Venere una rotazione dura più di un anno! Inoltre gira al contrario rispetto alla maggior parte dei pianeti: lì il Sole sorge a ovest e tramonta a est.",
+    "Venere è il pianeta più caldo del Sistema solare, anche se Mercurio è più vicino al Sole. In superficie ci sono circa 465 °C, abbastanza per fondere il piombo.",
+    "La colpa è della sua atmosfera densissima di anidride carbonica, che trattiene il calore: un effetto serra estremo. La pressione al suolo è circa 90 volte quella sulla Terra."
+   ],
+   "k": "Venere è il pianeta più caldo non perché sia il più vicino al Sole, ma per il suo enorme effetto serra.",
+   "q": [
+    [
+     "Qual è il pianeta più caldo del Sistema solare?",
+     [
+      "Mercurio",
+      "Venere",
+      "Marte"
+     ],
+     1,
+     "Grazie all'effetto serra della sua atmosfera."
+    ],
+    [
+     "Da che parte sorge il Sole su Venere?",
+     [
+      "A est, come da noi",
+      "A ovest",
+      "Non sorge mai"
+     ],
+     1,
+     "Venere ruota in senso opposto alla Terra."
+    ],
+    [
+     "Quanto dura una rotazione di Venere su sé stessa?",
+     [
+      "Circa 24 ore",
+      "Circa 243 giorni terrestri",
+      "Circa 10 anni"
+     ],
+     1,
+     "Più del suo anno, che dura circa 225 giorni."
+    ],
+    [
+     "Di quale gas è fatta soprattutto l'atmosfera di Venere?",
+     [
+      "Ossigeno",
+      "Anidride carbonica",
+      "Elio"
+     ],
+     1,
+     "Causa un effetto serra estremo."
+    ]
+   ]
+  },
+  {
+   "id": "spa4",
+   "t": "spa",
+   "ti": "Le impronte sulla Luna",
+   "s": "Passi che possono durare moltissimo",
+   "c": [
+    "Il 20 luglio 1969 Neil Armstrong e Buzz Aldrin, della missione Apollo 11, furono i primi esseri umani a camminare sulla Luna.",
+    "Fino al 1972 in tutto 12 astronauti hanno camminato sulla superficie lunare, tutti delle missioni Apollo americane.",
+    "Sulla Luna non c'è vento né pioggia che possano cancellare le impronte. Solo il lento bombardamento di minuscoli meteoriti le consuma, e servono tempi lunghissimi.",
+    "Con il programma Artemis la NASA e i suoi partner, tra cui l'Agenzia spaziale europea, puntano a riportare persone sulla Luna nei prossimi anni."
+   ],
+   "k": "Senza vento né acqua, le impronte lasciate sulla Luna possono restare visibili per tempi lunghissimi.",
+   "q": [
+    [
+     "Quanti astronauti hanno camminato sulla Luna?",
+     [
+      "2",
+      "12",
+      "24"
+     ],
+     1,
+     "Tutti tra il 1969 e il 1972."
+    ],
+    [
+     "Perché le impronte sulla Luna durano così a lungo?",
+     [
+      "Perché la Luna è fredda",
+      "Perché non ci sono vento e pioggia",
+      "Perché il suolo è di roccia dura"
+     ],
+     1,
+     "Solo i micrometeoriti le consumano, lentissimamente."
+    ],
+    [
+     "Chi furono i primi a camminare sulla Luna?",
+     [
+      "Armstrong e Aldrin",
+      "Gagarin e Tereškova",
+      "Collins e Glenn"
+     ],
+     0,
+     "Il 20 luglio 1969, con Apollo 11."
+    ],
+    [
+     "Come si chiama il programma per riportare persone sulla Luna?",
+     [
+      "Apollo",
+      "Artemis",
+      "Gemini"
+     ],
+     1,
+     "Della NASA, con partner come l'ESA."
+    ]
+   ]
+  }
+ ]
 }

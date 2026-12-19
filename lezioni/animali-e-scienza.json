@@ -1,105 +1,453 @@
 {
-  "formato": "pillole-lezioni",
-  "versione": 1,
-  "argomenti": {
-    "ani": {"n": "Animali", "c": "#7a4a2a", "d": "Comportamento e intelligenza animale"}
+ "formato": "pillole-lezioni",
+ "versione": 2,
+ "argomenti": {
+  "ani": {
+   "n": "Animali",
+   "c": "#7a4a2a",
+   "d": "Comportamento e intelligenza animale"
+  }
+ },
+ "lezioni": [
+  {
+   "id": "ani1",
+   "t": "ani",
+   "ti": "La mente del polpo",
+   "s": "Tre cuori, sangue blu e braccia che pensano",
+   "c": [
+    "Il polpo ha tre cuori: due pompano il sangue verso le branchie, il terzo lo spinge nel resto del corpo. E il suo sangue è blu, perché trasporta l'ossigeno con l'emocianina, una proteina a base di rame.",
+    "Ha circa 500 milioni di neuroni, un numero paragonabile a quelli della corteccia di un cane. Circa due terzi però si trovano nelle braccia, che possono esplorare e reagire in parte da sole.",
+    "In Indonesia sono stati filmati polpi che raccolgono gusci di noce di cocco, se li trascinano dietro e li usano come rifugio: uno dei pochi esempi di uso di strumenti tra gli invertebrati (Finn e colleghi, 2009).",
+    "Cambia colore e consistenza della pelle in una frazione di secondo grazie a migliaia di cellule pigmentate, i cromatofori. Curiosamente i suoi occhi sembrano non distinguere i colori: come si mimetizzi così bene è ancora oggetto di studio."
+   ],
+   "k": "Il polpo dimostra che l'intelligenza si è evoluta più volte, per strade molto diverse dalla nostra.",
+   "q": [
+    [
+     "Perché il sangue del polpo è blu?",
+     [
+      "Contiene molto ferro",
+      "Trasporta l'ossigeno con una proteina a base di rame",
+      "Contiene clorofilla"
+     ],
+     1,
+     "L'emocianina, a base di rame, diventa blu quando lega l'ossigeno."
+    ],
+    [
+     "Dove si trova la maggior parte dei neuroni del polpo?",
+     [
+      "Nella testa",
+      "Nelle braccia",
+      "Nei cuori"
+     ],
+     1,
+     "Circa due terzi sono distribuiti nelle braccia."
+    ],
+    [
+     "Quanti cuori ha il polpo?",
+     [
+      "Uno",
+      "Due",
+      "Tre"
+     ],
+     2,
+     "Due per le branchie, uno per il resto del corpo."
+    ],
+    [
+     "Che cosa usavano come rifugio i polpi filmati in Indonesia?",
+     [
+      "Gusci di noce di cocco",
+      "Bottiglie di vetro",
+      "Rami di corallo"
+     ],
+     0,
+     "Un raro uso di strumenti tra gli invertebrati."
+    ]
+   ]
   },
-  "lezioni": [
-    {"id": "ani1", "t": "ani", "ti": "La mente del polpo", "s": "Tre cuori, sangue blu e braccia che pensano",
-     "c": [
-      "Il polpo ha tre cuori: due pompano il sangue verso le branchie, il terzo lo spinge nel resto del corpo. E il suo sangue è blu, perché trasporta l'ossigeno con l'emocianina, una proteina a base di rame.",
-      "Ha circa 500 milioni di neuroni, un numero paragonabile a quelli della corteccia di un cane. Circa due terzi però si trovano nelle braccia, che possono esplorare e reagire in parte da sole.",
-      "In Indonesia sono stati filmati polpi che raccolgono gusci di noce di cocco, se li trascinano dietro e li usano come rifugio: uno dei pochi esempi di uso di strumenti tra gli invertebrati (Finn e colleghi, 2009).",
-      "Cambia colore e consistenza della pelle in una frazione di secondo grazie a migliaia di cellule pigmentate, i cromatofori. Curiosamente i suoi occhi sembrano non distinguere i colori: come si mimetizzi così bene è ancora oggetto di studio."
+  {
+   "id": "ani2",
+   "t": "ani",
+   "ti": "L'intelligenza dei corvi",
+   "s": "Piccolo cervello, grandi idee",
+   "c": [
+    "I corvidi (corvi, cornacchie, gazze, ghiandaie) hanno un cervello piccolo ma con i neuroni molto fitti, e alcune loro capacità ricordano quelle delle grandi scimmie.",
+    "Nel 2002, a Oxford, una cornacchia della Nuova Caledonia di nome Betty piegò da sola un filo di ferro a forma di uncino per ripescare un cestino di cibo da un tubo.",
+    "A Seattle il biologo John Marzluff catturò alcune cornacchie indossando una maschera. Per anni gli uccelli, anche quelli mai catturati, gracchiarono contro chiunque la indossasse: riconoscono i volti e si passano l'informazione.",
+    "In laboratorio alcuni corvi comuni hanno gettato sassi in un tubo pieno d'acqua per far salire il livello e raggiungere un verme che galleggiava, proprio come nella favola di Esopo (Bird ed Emery, 2009)."
+   ],
+   "k": "Un cervello piccolo non significa poca intelligenza: conta come sono organizzati i neuroni.",
+   "q": [
+    [
+     "Che cosa costruì la cornacchia Betty?",
+     [
+      "Un nido",
+      "Un uncino di filo di ferro",
+      "Una trappola"
      ],
-     "k": "Il polpo dimostra che l'intelligenza si è evoluta più volte, per strade molto diverse dalla nostra.",
-     "q": [
-      ["Perché il sangue del polpo è blu?", ["Contiene molto ferro", "Trasporta l'ossigeno con una proteina a base di rame", "Contiene clorofilla"], 1, "L'emocianina, a base di rame, diventa blu quando lega l'ossigeno."],
-      ["Dove si trova la maggior parte dei neuroni del polpo?", ["Nella testa", "Nelle braccia", "Nei cuori"], 1, "Circa due terzi sono distribuiti nelle braccia."]
-     ]},
-    {"id": "ani2", "t": "ani", "ti": "L'intelligenza dei corvi", "s": "Piccolo cervello, grandi idee",
-     "c": [
-      "I corvidi (corvi, cornacchie, gazze, ghiandaie) hanno un cervello piccolo ma con i neuroni molto fitti, e alcune loro capacità ricordano quelle delle grandi scimmie.",
-      "Nel 2002, a Oxford, una cornacchia della Nuova Caledonia di nome Betty piegò da sola un filo di ferro a forma di uncino per ripescare un cestino di cibo da un tubo.",
-      "A Seattle il biologo John Marzluff catturò alcune cornacchie indossando una maschera. Per anni gli uccelli, anche quelli mai catturati, gracchiarono contro chiunque la indossasse: riconoscono i volti e si passano l'informazione.",
-      "In laboratorio alcuni corvi comuni hanno gettato sassi in un tubo pieno d'acqua per far salire il livello e raggiungere un verme che galleggiava, proprio come nella favola di Esopo (Bird ed Emery, 2009)."
+     1,
+     "Piegò il filo da sola per ripescare il cibo."
+    ],
+    [
+     "Che cosa dimostrò l'esperimento delle maschere?",
+     [
+      "Le cornacchie ricordano i volti e si passano l'informazione",
+      "Le cornacchie vedono solo in bianco e nero",
+      "Le cornacchie hanno paura del buio"
      ],
-     "k": "Un cervello piccolo non significa poca intelligenza: conta come sono organizzati i neuroni.",
-     "q": [
-      ["Che cosa costruì la cornacchia Betty?", ["Un nido", "Un uncino di filo di ferro", "Una trappola"], 1, "Piegò il filo da sola per ripescare il cibo."],
-      ["Che cosa dimostrò l'esperimento delle maschere?", ["Le cornacchie ricordano i volti e si passano l'informazione", "Le cornacchie vedono solo in bianco e nero", "Le cornacchie hanno paura del buio"], 0, "Anche uccelli mai catturati reagivano alla maschera."]
-     ]},
-    {"id": "ani3", "t": "ani", "ti": "La danza delle api", "s": "Una mappa disegnata con il corpo",
-     "c": [
-      "Quando un'ape operaia trova fiori ricchi di nettare, torna all'alveare e lo comunica alle compagne con una danza: la danza dell'addome, in inglese «waggle dance».",
-      "L'angolo della danza rispetto alla verticale indica la direzione del cibo rispetto al Sole; la durata della parte scodinzolante indica la distanza. Lo scoprì Karl von Frisch, premio Nobel nel 1973.",
-      "Le api vedono l'ultravioletto ma non il rosso. Molti fiori hanno disegni ultravioletti, invisibili a noi, che guidano gli insetti verso il nettare come piste di atterraggio.",
-      "D'estate un'operaia vive poche settimane e in tutta la vita produce circa un dodicesimo di cucchiaino di miele. Un vasetto è il lavoro di migliaia di api."
+     0,
+     "Anche uccelli mai catturati reagivano alla maschera."
+    ],
+    [
+     "Dove vivono le cornacchie come Betty?",
+     [
+      "In Nuova Caledonia",
+      "In Islanda",
+      "In Messico"
      ],
-     "k": "Le api trasmettono direzione e distanza con un linguaggio fatto di movimento: un codice preciso scoperto solo nel Novecento.",
-     "q": [
-      ["Che cosa indica la durata della parte scodinzolante della danza?", ["La direzione", "La distanza", "Il tipo di fiore"], 1, "La direzione invece è data dall'angolo."],
-      ["Quale colore le api non vedono?", ["Il rosso", "L'ultravioletto", "Il blu"], 0, "In compenso vedono l'ultravioletto, che noi non vediamo."]
-     ]},
-    {"id": "ani4", "t": "ani", "ti": "I record della migrazione", "s": "Gli uccelli che inseguono l'estate",
-     "c": [
-      "La sterna artica nidifica vicino al Polo Nord e passa l'inverno ai margini dell'Antartide. Seguendone alcune con minuscoli geolocalizzatori, nel 2010 i ricercatori misurarono viaggi di circa 70.000 km in un anno.",
-      "Spostandosi da un polo all'altro insegue l'estate tutto l'anno: è probabilmente l'animale che vede più ore di luce al mondo.",
-      "Può vivere oltre 30 anni. In una vita percorre una distanza pari a circa tre viaggi di andata e ritorno tra la Terra e la Luna.",
-      "Altri uccelli puntano sulla resistenza: nel 2022 una giovane pittima minore con un trasmettitore volò senza mai fermarsi dall'Alaska alla Tasmania, oltre 13.000 km in 11 giorni."
+     0,
+     "Sono famose per l'uso di strumenti."
+    ],
+    [
+     "A quale racconto antico somiglia l'esperimento dei sassi nel tubo?",
+     [
+      "Una favola di Esopo",
+      "Un mito norreno",
+      "Una fiaba dei Grimm"
      ],
-     "k": "Alcuni uccelli compiono ogni anno viaggi che per noi sarebbero imprese: la migrazione è una delle meraviglie della natura.",
-     "q": [
-      ["Dove passa l'inverno la sterna artica?", ["In Africa", "Ai margini dell'Antartide", "In Groenlandia"], 1, "Va da un polo all'altro ogni anno."],
-      ["Quanta strada fece senza sosta la pittima minore nel 2022?", ["Circa 1.300 km", "Oltre 13.000 km", "Oltre 130.000 km"], 1, "Dall'Alaska alla Tasmania in 11 giorni."]
-     ]},
-    {"id": "ani5", "t": "ani", "ti": "Gli elefanti", "s": "Suoni che non sentiamo e memoria che salva",
-     "c": [
-      "Gli elefanti comunicano anche con suoni così bassi che il nostro orecchio non li sente: gli infrasuoni. Questi richiami possono viaggiare per alcuni chilometri.",
-      "Percepiscono le vibrazioni del terreno anche con le zampe e la proboscide: è probabile che così raccolgano segnali di altri elefanti lontani.",
-      "Nel 2006 un'elefantessa asiatica dello zoo del Bronx, Happy, toccò più volte con la proboscide un segno disegnato sulla sua testa, visibile solo allo specchio: un indizio di riconoscimento di sé, raro negli animali.",
-      "I branchi sono guidati da una femmina anziana, la matriarca. Uno studio in Kenya ha mostrato che i gruppi con matriarche più anziane reagiscono meglio ai pericoli, come il ruggito dei leoni maschi: l'esperienza conta."
+     0,
+     "Il corvo che getta sassi nella brocca."
+    ]
+   ]
+  },
+  {
+   "id": "ani3",
+   "t": "ani",
+   "ti": "La danza delle api",
+   "s": "Una mappa disegnata con il corpo",
+   "c": [
+    "Quando un'ape operaia trova fiori ricchi di nettare, torna all'alveare e lo comunica alle compagne con una danza: la danza dell'addome, in inglese «waggle dance».",
+    "L'angolo della danza rispetto alla verticale indica la direzione del cibo rispetto al Sole; la durata della parte scodinzolante indica la distanza. Lo scoprì Karl von Frisch, premio Nobel nel 1973.",
+    "Le api vedono l'ultravioletto ma non il rosso. Molti fiori hanno disegni ultravioletti, invisibili a noi, che guidano gli insetti verso il nettare come piste di atterraggio.",
+    "D'estate un'operaia vive poche settimane e in tutta la vita produce circa un dodicesimo di cucchiaino di miele. Un vasetto è il lavoro di migliaia di api."
+   ],
+   "k": "Le api trasmettono direzione e distanza con un linguaggio fatto di movimento: un codice preciso scoperto solo nel Novecento.",
+   "q": [
+    [
+     "Che cosa indica la durata della parte scodinzolante della danza?",
+     [
+      "La direzione",
+      "La distanza",
+      "Il tipo di fiore"
      ],
-     "k": "Negli elefanti l'esperienza delle più anziane è una risorsa per tutto il branco.",
-     "q": [
-      ["Come si chiamano i suoni troppo bassi per il nostro orecchio?", ["Ultrasuoni", "Infrasuoni", "Echi"], 1, "Gli ultrasuoni sono invece troppo acuti."],
-      ["Chi guida un branco di elefanti?", ["Il maschio più forte", "Una femmina anziana", "L'elefante più giovane"], 1, "La matriarca."]
-     ]},
-    {"id": "sci5", "t": "sci", "ti": "Il DNA in numeri", "s": "Due metri chiusi in un nucleo",
-     "c": [
-      "In ogni cellula del tuo corpo c'è una copia del DNA che, srotolata, sarebbe lunga circa 2 metri. Entra in un nucleo di pochi millesimi di millimetro perché è avvolta attorno a proteine chiamate istoni.",
-      "Il genoma umano conta circa 3 miliardi di coppie di basi, scritte con quattro «lettere»: A, T, C e G. Il Progetto Genoma Umano ne pubblicò una sequenza quasi completa nel 2003.",
-      "Sorpresa: i geni che contengono le istruzioni per le proteine sono solo circa 20.000, e occupano poco più dell'1-2% del DNA. Il resto comprende anche regioni che regolano quando e quanto i geni si accendono.",
-      "Nelle sequenze confrontabili, il nostro DNA è uguale a quello dello scimpanzé per circa il 98-99%. Tra due persone qualsiasi la differenza è ancora più piccola: circa lo 0,1%."
+     1,
+     "La direzione invece è data dall'angolo."
+    ],
+    [
+     "Quale colore le api non vedono?",
+     [
+      "Il rosso",
+      "L'ultravioletto",
+      "Il blu"
      ],
-     "k": "Pochi geni, tanta regolazione: ciò che ci distingue dipende molto da come e quando i geni vengono usati.",
-     "q": [
-      ["Quanti geni che codificano proteine abbiamo, circa?", ["2.000", "20.000", "2 milioni"], 1, "Molti meno di quanto si pensasse prima del Progetto Genoma Umano."],
-      ["Quanto sarebbe lungo il DNA di una cellula, srotolato?", ["2 millimetri", "2 metri", "2 chilometri"], 1, "Avvolto attorno agli istoni, sta in un nucleo microscopico."]
-     ]},
-    {"id": "sci6", "t": "sci", "ti": "I batteri che ci abitano", "s": "Il microbiota in numeri veri",
-     "c": [
-      "Per anni si è ripetuto che nel corpo ci sono 10 batteri per ogni cellula umana. Una stima del 2016 di Sender, Fuchs e Milo ha corretto il conto: il rapporto è più o meno 1 a 1.",
-      "Si tratta comunque di circa 38.000 miliardi di batteri, soprattutto nell'intestino, per un peso totale di circa 200 grammi.",
-      "Questo microbiota aiuta a digerire fibre che da soli non sapremmo scomporre, produce alcune vitamine come la K e contribuisce ad allenare il sistema immunitario.",
-      "La sua composizione dipende molto da ciò che mangiamo: una dieta varia e ricca di fibre favorisce una comunità più diversificata. Gli antibiotici, quando servono, la alterano per un periodo."
+     0,
+     "In compenso vedono l'ultravioletto, che noi non vediamo."
+    ],
+    [
+     "Chi scoprì il significato della danza delle api?",
+     [
+      "Charles Darwin",
+      "Karl von Frisch",
+      "Gregor Mendel"
      ],
-     "k": "Non siamo soli nel nostro corpo: migliaia di miliardi di batteri lavorano con noi, e ciò che mangiamo li nutre.",
-     "q": [
-      ["Secondo la stima del 2016, qual è il rapporto tra batteri e cellule umane?", ["10 a 1", "Circa 1 a 1", "100 a 1"], 1, "Il vecchio «10 a 1» era una sovrastima."],
-      ["Quale di queste cose fa il microbiota intestinale?", ["Aiuta a digerire le fibre", "Produce ossigeno", "Regola la vista"], 0, "Scompone fibre che il nostro organismo da solo non digerisce."]
-     ]},
-    {"id": "sci7", "t": "sci", "ti": "Fulmini e tuoni", "s": "Più caldi della superficie del Sole",
-     "c": [
-      "Un fulmine riscalda l'aria lungo il suo percorso fino a circa 30.000 °C: più di cinque volte la temperatura della superficie del Sole.",
-      "Il tuono è l'aria che si espande di colpo per quel calore improvviso. Luce e suono partono insieme, ma la luce arriva quasi subito mentre il suono viaggia a circa 340 metri al secondo.",
-      "Per stimare la distanza di un temporale conta i secondi tra lampo e tuono e dividi per 3: ottieni circa i chilometri. Se sono meno di 30 secondi, il temporale è abbastanza vicino da cercare riparo.",
-      "Sulla Terra cadono circa 40-50 fulmini al secondo. Il luogo più colpito è il lago di Maracaibo, in Venezuela, dove i temporali notturni si ripetono per gran parte dell'anno."
+     1,
+     "Premio Nobel nel 1973."
+    ],
+    [
+     "Quanto miele produce un'operaia in tutta la vita?",
+     [
+      "Un vasetto",
+      "Circa un dodicesimo di cucchiaino",
+      "Un cucchiaio pieno"
      ],
-     "k": "Lampo e tuono nascono insieme: i secondi che li separano ti dicono quanto è lontano il temporale.",
-     "q": [
-      ["Tra lampo e tuono passano 9 secondi: quanto è lontano il temporale?", ["Circa 3 km", "Circa 9 km", "Circa 27 km"], 0, "9 diviso 3 fa circa 3 km."],
-      ["Che cos'è il tuono?", ["Nuvole che si scontrano", "Aria che si espande di colpo per il calore", "L'eco del lampo"], 1, "Il fulmine scalda l'aria in un istante."]
-     ]}
-  ]
+     1,
+     "Un vasetto è il lavoro di migliaia di api."
+    ]
+   ]
+  },
+  {
+   "id": "ani4",
+   "t": "ani",
+   "ti": "I record della migrazione",
+   "s": "Gli uccelli che inseguono l'estate",
+   "c": [
+    "La sterna artica nidifica vicino al Polo Nord e passa l'inverno ai margini dell'Antartide. Seguendone alcune con minuscoli geolocalizzatori, nel 2010 i ricercatori misurarono viaggi di circa 70.000 km in un anno.",
+    "Spostandosi da un polo all'altro insegue l'estate tutto l'anno: è probabilmente l'animale che vede più ore di luce al mondo.",
+    "Può vivere oltre 30 anni. In una vita percorre una distanza pari a circa tre viaggi di andata e ritorno tra la Terra e la Luna.",
+    "Altri uccelli puntano sulla resistenza: nel 2022 una giovane pittima minore con un trasmettitore volò senza mai fermarsi dall'Alaska alla Tasmania, oltre 13.000 km in 11 giorni."
+   ],
+   "k": "Alcuni uccelli compiono ogni anno viaggi che per noi sarebbero imprese: la migrazione è una delle meraviglie della natura.",
+   "q": [
+    [
+     "Dove passa l'inverno la sterna artica?",
+     [
+      "In Africa",
+      "Ai margini dell'Antartide",
+      "In Groenlandia"
+     ],
+     1,
+     "Va da un polo all'altro ogni anno."
+    ],
+    [
+     "Quanta strada fece senza sosta la pittima minore nel 2022?",
+     [
+      "Circa 1.300 km",
+      "Oltre 13.000 km",
+      "Oltre 130.000 km"
+     ],
+     1,
+     "Dall'Alaska alla Tasmania in 11 giorni."
+    ],
+    [
+     "Circa quanti chilometri all'anno percorre la sterna artica?",
+     [
+      "7.000",
+      "70.000",
+      "700.000"
+     ],
+     1,
+     "Misurati nel 2010 con minuscoli geolocalizzatori."
+    ],
+    [
+     "Perché la sterna artica vede così tante ore di luce?",
+     [
+      "Vola solo di notte",
+      "Insegue l'estate da un polo all'altro",
+      "Vive all'equatore"
+     ],
+     1,
+     "È probabilmente l'animale che vede più luce al mondo."
+    ]
+   ]
+  },
+  {
+   "id": "ani5",
+   "t": "ani",
+   "ti": "Gli elefanti",
+   "s": "Suoni che non sentiamo e memoria che salva",
+   "c": [
+    "Gli elefanti comunicano anche con suoni così bassi che il nostro orecchio non li sente: gli infrasuoni. Questi richiami possono viaggiare per alcuni chilometri.",
+    "Percepiscono le vibrazioni del terreno anche con le zampe e la proboscide: è probabile che così raccolgano segnali di altri elefanti lontani.",
+    "Nel 2006 un'elefantessa asiatica dello zoo del Bronx, Happy, toccò più volte con la proboscide un segno disegnato sulla sua testa, visibile solo allo specchio: un indizio di riconoscimento di sé, raro negli animali.",
+    "I branchi sono guidati da una femmina anziana, la matriarca. Uno studio in Kenya ha mostrato che i gruppi con matriarche più anziane reagiscono meglio ai pericoli, come il ruggito dei leoni maschi: l'esperienza conta."
+   ],
+   "k": "Negli elefanti l'esperienza delle più anziane è una risorsa per tutto il branco.",
+   "q": [
+    [
+     "Come si chiamano i suoni troppo bassi per il nostro orecchio?",
+     [
+      "Ultrasuoni",
+      "Infrasuoni",
+      "Echi"
+     ],
+     1,
+     "Gli ultrasuoni sono invece troppo acuti."
+    ],
+    [
+     "Chi guida un branco di elefanti?",
+     [
+      "Il maschio più forte",
+      "Una femmina anziana",
+      "L'elefante più giovane"
+     ],
+     1,
+     "La matriarca."
+    ],
+    [
+     "Che cosa fece l'elefantessa Happy davanti allo specchio?",
+     [
+      "Si spaventò",
+      "Toccò il segno sulla propria testa",
+      "Lo ignorò"
+     ],
+     1,
+     "Un indizio di riconoscimento di sé."
+    ],
+    [
+     "Con quali parti del corpo gli elefanti percepiscono le vibrazioni del terreno?",
+     [
+      "Zampe e proboscide",
+      "Solo le orecchie",
+      "Le zanne"
+     ],
+     0,
+     "Forse così sentono elefanti lontani."
+    ]
+   ]
+  },
+  {
+   "id": "sci5",
+   "t": "sci",
+   "ti": "Il DNA in numeri",
+   "s": "Due metri chiusi in un nucleo",
+   "c": [
+    "In ogni cellula del tuo corpo c'è una copia del DNA che, srotolata, sarebbe lunga circa 2 metri. Entra in un nucleo di pochi millesimi di millimetro perché è avvolta attorno a proteine chiamate istoni.",
+    "Il genoma umano conta circa 3 miliardi di coppie di basi, scritte con quattro «lettere»: A, T, C e G. Il Progetto Genoma Umano ne pubblicò una sequenza quasi completa nel 2003.",
+    "Sorpresa: i geni che contengono le istruzioni per le proteine sono solo circa 20.000, e occupano poco più dell'1-2% del DNA. Il resto comprende anche regioni che regolano quando e quanto i geni si accendono.",
+    "Nelle sequenze confrontabili, il nostro DNA è uguale a quello dello scimpanzé per circa il 98-99%. Tra due persone qualsiasi la differenza è ancora più piccola: circa lo 0,1%."
+   ],
+   "k": "Pochi geni, tanta regolazione: ciò che ci distingue dipende molto da come e quando i geni vengono usati.",
+   "q": [
+    [
+     "Quanti geni che codificano proteine abbiamo, circa?",
+     [
+      "2.000",
+      "20.000",
+      "2 milioni"
+     ],
+     1,
+     "Molti meno di quanto si pensasse prima del Progetto Genoma Umano."
+    ],
+    [
+     "Quanto sarebbe lungo il DNA di una cellula, srotolato?",
+     [
+      "2 millimetri",
+      "2 metri",
+      "2 chilometri"
+     ],
+     1,
+     "Avvolto attorno agli istoni, sta in un nucleo microscopico."
+    ],
+    [
+     "Con quante «lettere» è scritto il DNA?",
+     [
+      "Due",
+      "Quattro",
+      "Ventuno"
+     ],
+     1,
+     "A, T, C e G."
+    ],
+    [
+     "Quanto differisce circa il DNA tra due persone qualsiasi?",
+     [
+      "Lo 0,1%",
+      "Il 10%",
+      "Il 50%"
+     ],
+     0,
+     "Ancora meno che tra noi e lo scimpanzé."
+    ]
+   ]
+  },
+  {
+   "id": "sci6",
+   "t": "sci",
+   "ti": "I batteri che ci abitano",
+   "s": "Il microbiota in numeri veri",
+   "c": [
+    "Per anni si è ripetuto che nel corpo ci sono 10 batteri per ogni cellula umana. Una stima del 2016 di Sender, Fuchs e Milo ha corretto il conto: il rapporto è più o meno 1 a 1.",
+    "Si tratta comunque di circa 38.000 miliardi di batteri, soprattutto nell'intestino, per un peso totale di circa 200 grammi.",
+    "Questo microbiota aiuta a digerire fibre che da soli non sapremmo scomporre, produce alcune vitamine come la K e contribuisce ad allenare il sistema immunitario.",
+    "La sua composizione dipende molto da ciò che mangiamo: una dieta varia e ricca di fibre favorisce una comunità più diversificata. Gli antibiotici, quando servono, la alterano per un periodo."
+   ],
+   "k": "Non siamo soli nel nostro corpo: migliaia di miliardi di batteri lavorano con noi, e ciò che mangiamo li nutre.",
+   "q": [
+    [
+     "Secondo la stima del 2016, qual è il rapporto tra batteri e cellule umane?",
+     [
+      "10 a 1",
+      "Circa 1 a 1",
+      "100 a 1"
+     ],
+     1,
+     "Il vecchio «10 a 1» era una sovrastima."
+    ],
+    [
+     "Quale di queste cose fa il microbiota intestinale?",
+     [
+      "Aiuta a digerire le fibre",
+      "Produce ossigeno",
+      "Regola la vista"
+     ],
+     0,
+     "Scompone fibre che il nostro organismo da solo non digerisce."
+    ],
+    [
+     "Quanto pesano circa i batteri che vivono nel nostro corpo?",
+     [
+      "2 grammi",
+      "200 grammi",
+      "2 chili"
+     ],
+     1,
+     "Sono circa 38.000 miliardi."
+    ],
+    [
+     "Quale vitamina producono alcuni batteri intestinali?",
+     [
+      "La vitamina K",
+      "La vitamina C",
+      "La vitamina D"
+     ],
+     0,
+     "Insieme ad altre sostanze utili."
+    ]
+   ]
+  },
+  {
+   "id": "sci7",
+   "t": "sci",
+   "ti": "Fulmini e tuoni",
+   "s": "Più caldi della superficie del Sole",
+   "c": [
+    "Un fulmine riscalda l'aria lungo il suo percorso fino a circa 30.000 °C: più di cinque volte la temperatura della superficie del Sole.",
+    "Il tuono è l'aria che si espande di colpo per quel calore improvviso. Luce e suono partono insieme, ma la luce arriva quasi subito mentre il suono viaggia a circa 340 metri al secondo.",
+    "Per stimare la distanza di un temporale conta i secondi tra lampo e tuono e dividi per 3: ottieni circa i chilometri. Se sono meno di 30 secondi, il temporale è abbastanza vicino da cercare riparo.",
+    "Sulla Terra cadono circa 40-50 fulmini al secondo. Il luogo più colpito è il lago di Maracaibo, in Venezuela, dove i temporali notturni si ripetono per gran parte dell'anno."
+   ],
+   "k": "Lampo e tuono nascono insieme: i secondi che li separano ti dicono quanto è lontano il temporale.",
+   "q": [
+    [
+     "Tra lampo e tuono passano 9 secondi: quanto è lontano il temporale?",
+     [
+      "Circa 3 km",
+      "Circa 9 km",
+      "Circa 27 km"
+     ],
+     0,
+     "9 diviso 3 fa circa 3 km."
+    ],
+    [
+     "Che cos'è il tuono?",
+     [
+      "Nuvole che si scontrano",
+      "Aria che si espande di colpo per il calore",
+      "L'eco del lampo"
+     ],
+     1,
+     "Il fulmine scalda l'aria in un istante."
+    ],
+    [
+     "Che temperatura raggiunge l'aria attorno a un fulmine?",
+     [
+      "Circa 300 °C",
+      "Circa 3.000 °C",
+      "Circa 30.000 °C"
+     ],
+     2,
+     "Più di cinque volte la superficie del Sole."
+    ],
+    [
+     "Qual è il luogo più colpito dai fulmini al mondo?",
+     [
+      "Il lago di Maracaibo",
+      "Il deserto del Sahara",
+      "Il Polo Nord"
+     ],
+     0,
+     "In Venezuela."
+    ]
+   ]
+  }
+ ]
 }

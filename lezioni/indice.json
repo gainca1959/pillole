@@ -8,7 +8,8 @@
    "spa2",
    "spa3",
    "spa4"
-  ]
+  ],
+  "v": 2
  },
  {
   "f": "animali-e-scienza.json",
@@ -23,7 +24,8 @@
    "sci5",
    "sci6",
    "sci7"
-  ]
+  ],
+  "v": 2
  },
  {
   "f": "biologia.json",
@@ -35,23 +37,25 @@
    "bio3",
    "bio4",
    "bio5"
-  ]
+  ],
+  "v": 2
  },
  {
   "f": "cleopatra.json",
   "n": "La storia di Cleopatra",
-  "d": "4 lezioni di storia, da leggere in ordine",
+  "d": "Percorso in 4 tappe sulla vita di Cleopatra",
   "ids": [
    "cle1",
    "cle2",
    "cle3",
    "cle4"
-  ]
+  ],
+  "v": 2
  },
  {
   "f": "vallombrosa.json",
   "n": "Storia di Vallombrosa",
-  "d": "6 lezioni: dal perdono di Giovanni Gualberto alla riserva naturale",
+  "d": "Percorso in 6 tappe: dal perdono di Giovanni Gualberto alla riserva naturale",
   "ids": [
    "val1",
    "val2",
@@ -59,6 +63,7 @@
    "val4",
    "val5",
    "val6"
-  ]
+  ],
+  "v": 2
  }
 ]

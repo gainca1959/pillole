@@ -1,6 +1,6 @@
 // Pillole: funziona anche offline. Prima prova la rete (così gli aggiornamenti arrivano subito),
 // se manca la connessione usa la copia salvata.
-const CACHE = 'pillole-v1';
+const CACHE = 'pillole-v2';
 const BASE = ['./', 'index.html', 'manifest.webmanifest', 'icone/apple-touch-icon.png', 'icone/icona-192.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)));

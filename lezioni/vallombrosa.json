@@ -1,81 +1,355 @@
 {
-  "formato": "pillole-lezioni",
-  "versione": 1,
-  "argomenti": {
-    "val": {"n": "Vallombrosa", "c": "#3d5a2a", "d": "Storia dell'abbazia e della foresta"}
+ "formato": "pillole-lezioni",
+ "versione": 2,
+ "argomenti": {
+  "val": {
+   "n": "Vallombrosa",
+   "c": "#3d5a2a",
+   "d": "Storia dell'abbazia e della foresta"
+  }
+ },
+ "lezioni": [
+  {
+   "id": "val1",
+   "t": "val",
+   "ti": "Il perdono di Giovanni Gualberto",
+   "s": "Vallombrosa · 1 di 6 · Il santo che rinunciò alla vendetta",
+   "c": [
+    "All'inizio dell'XI secolo Giovanni Gualberto era un giovane nobile fiorentino. Un suo parente era stato ucciso e, secondo il costume del tempo, toccava a lui vendicarlo.",
+    "La tradizione racconta che un Venerdì Santo incontrò l'assassino in una strada stretta. L'uomo, disarmato, si inginocchiò allargando le braccia in croce e chiese pietà. Giovanni lo perdonò.",
+    "Subito dopo entrò nella chiesa di San Miniato al Monte, e mentre pregava il crocifisso avrebbe chinato il capo verso di lui. Quel crocifisso si trova oggi nella chiesa di Santa Trinita, a Firenze.",
+    "Giovanni si fece monaco a San Miniato, ma se ne andò quando scoprì che l'abate aveva comprato la sua carica: la simonia, il commercio delle cariche religiose, sarà il nemico di tutta la sua vita."
+   ],
+   "k": "La storia di Vallombrosa comincia con un perdono: Giovanni Gualberto scelse la pace invece della vendetta.",
+   "q": [
+    [
+     "Che cosa fece Giovanni Gualberto quando incontrò l'assassino del parente?",
+     [
+      "Lo sfidò a duello",
+      "Lo perdonò",
+      "Lo denunciò al vescovo"
+     ],
+     1,
+     "Era un Venerdì Santo, e l'uomo chiedeva pietà con le braccia in croce."
+    ],
+    [
+     "Perché Giovanni lasciò il monastero di San Miniato?",
+     [
+      "Per sposarsi",
+      "Perché l'abate aveva comprato la sua carica",
+      "Per andare in pellegrinaggio"
+     ],
+     1,
+     "La lotta alla simonia divenne la sua missione."
+    ],
+    [
+     "In quale chiesa si trova oggi il crocifisso di San Miniato?",
+     [
+      "Santa Croce",
+      "Santa Trinita",
+      "Il Duomo di Firenze"
+     ],
+     1,
+     "A Firenze."
+    ],
+    [
+     "Come si chiama il commercio delle cariche religiose?",
+     [
+      "Eresia",
+      "Simonia",
+      "Usura"
+     ],
+     1,
+     "Il nemico di tutta la vita di Giovanni Gualberto."
+    ]
+   ],
+   "p": "Storia di Vallombrosa",
+   "img": "immagini/vallombrosa.svg"
   },
-  "lezioni": [
-    {"id": "val1", "t": "val", "ti": "Il perdono di Giovanni Gualberto", "s": "Vallombrosa · 1 di 6 · Il santo che rinunciò alla vendetta",
-     "c": [
-      "All'inizio dell'XI secolo Giovanni Gualberto era un giovane nobile fiorentino. Un suo parente era stato ucciso e, secondo il costume del tempo, toccava a lui vendicarlo.",
-      "La tradizione racconta che un Venerdì Santo incontrò l'assassino in una strada stretta. L'uomo, disarmato, si inginocchiò allargando le braccia in croce e chiese pietà. Giovanni lo perdonò.",
-      "Subito dopo entrò nella chiesa di San Miniato al Monte, e mentre pregava il crocifisso avrebbe chinato il capo verso di lui. Quel crocifisso si trova oggi nella chiesa di Santa Trinita, a Firenze.",
-      "Giovanni si fece monaco a San Miniato, ma se ne andò quando scoprì che l'abate aveva comprato la sua carica: la simonia, il commercio delle cariche religiose, sarà il nemico di tutta la sua vita."
+  {
+   "id": "val2",
+   "t": "val",
+   "ti": "La nascita dell'abbazia",
+   "s": "Vallombrosa · 2 di 6 · Da Acquabella a un ordine monastico",
+   "c": [
+    "Dopo aver lasciato San Miniato, Giovanni si ritirò con pochi compagni in una valle del Pratomagno chiamata Acquabella, a circa mille metri di altezza. Quel luogo prese poi il nome di Vallombrosa, la «valle ombrosa».",
+    "La data tradizionale della fondazione è il 1036, anche se le fonti antiche non concordano del tutto. I monaci seguivano la regola di San Benedetto in modo rigoroso: povertà, silenzio, lavoro e preghiera.",
+    "Attorno a Vallombrosa nacquero altri monasteri, che formarono la congregazione vallombrosana. Ai monaci si affiancavano i conversi, laici che vivevano in comunità e si occupavano dei lavori pratici.",
+    "Giovanni Gualberto morì il 12 luglio 1073 nella badia di Passignano, nel Chianti, e fu proclamato santo nel 1193. Ancora oggi il 12 luglio è la sua festa."
+   ],
+   "k": "Da un piccolo gruppo di eremiti nacque un ordine monastico diffuso in tutta Italia, con la casa madre a Vallombrosa.",
+   "q": [
+    [
+     "Come si chiamava il luogo prima di diventare Vallombrosa?",
+     [
+      "Acquabella",
+      "Camaldoli",
+      "Pratomagno"
      ],
-     "k": "La storia di Vallombrosa comincia con un perdono: Giovanni Gualberto scelse la pace invece della vendetta.",
-     "q": [
-      ["Che cosa fece Giovanni Gualberto quando incontrò l'assassino del parente?", ["Lo sfidò a duello", "Lo perdonò", "Lo denunciò al vescovo"], 1, "Era un Venerdì Santo, e l'uomo chiedeva pietà con le braccia in croce."],
-      ["Perché Giovanni lasciò il monastero di San Miniato?", ["Per sposarsi", "Perché l'abate aveva comprato la sua carica", "Per andare in pellegrinaggio"], 1, "La lotta alla simonia divenne la sua missione."]
-     ]},
-    {"id": "val2", "t": "val", "ti": "La nascita dell'abbazia", "s": "Vallombrosa · 2 di 6 · Da Acquabella a un ordine monastico",
-     "c": [
-      "Dopo aver lasciato San Miniato, Giovanni si ritirò con pochi compagni in una valle del Pratomagno chiamata Acquabella, a circa mille metri di altezza. Quel luogo prese poi il nome di Vallombrosa, la «valle ombrosa».",
-      "La data tradizionale della fondazione è il 1036, anche se le fonti antiche non concordano del tutto. I monaci seguivano la regola di San Benedetto in modo rigoroso: povertà, silenzio, lavoro e preghiera.",
-      "Attorno a Vallombrosa nacquero altri monasteri, che formarono la congregazione vallombrosana. Ai monaci si affiancavano i conversi, laici che vivevano in comunità e si occupavano dei lavori pratici.",
-      "Giovanni Gualberto morì il 12 luglio 1073 nella badia di Passignano, nel Chianti, e fu proclamato santo nel 1193. Ancora oggi il 12 luglio è la sua festa."
+     0,
+     "Era una valle del Pratomagno."
+    ],
+    [
+     "Quale regola seguivano i monaci di Vallombrosa?",
+     [
+      "Quella di San Francesco",
+      "Quella di San Benedetto",
+      "Quella di Sant'Agostino"
      ],
-     "k": "Da un piccolo gruppo di eremiti nacque un ordine monastico diffuso in tutta Italia, con la casa madre a Vallombrosa.",
-     "q": [
-      ["Come si chiamava il luogo prima di diventare Vallombrosa?", ["Acquabella", "Camaldoli", "Pratomagno"], 0, "Era una valle del Pratomagno."],
-      ["Quale regola seguivano i monaci di Vallombrosa?", ["Quella di San Francesco", "Quella di San Benedetto", "Quella di Sant'Agostino"], 1, "Seguivano la regola di San Benedetto in modo molto rigoroso."]
-     ]},
-    {"id": "val3", "t": "val", "ti": "La prova del fuoco", "s": "Vallombrosa · 3 di 6 · Un monaco tra le fiamme",
-     "c": [
-      "Giovanni Gualberto e i suoi monaci accusavano il vescovo di Firenze, Pietro Mezzabarba, di aver comprato la sua carica. La città si divise e ci furono anche violenze contro i monaci.",
-      "Per dimostrare l'accusa si ricorse a un'ordalia, una prova in cui si credeva che Dio rivelasse la verità. Il 13 febbraio 1068, nel monastero di Settimo, vicino a Firenze, un monaco attraversò un passaggio tra due cataste di legna in fiamme.",
-      "Il monaco, Pietro Aldobrandini, ne uscì illeso secondo i racconti dell'epoca. Da quel giorno fu chiamato Pietro Igneo, cioè «del fuoco», e più tardi diventò cardinale.",
-      "Il vescovo fu costretto a lasciare Firenze. L'episodio divenne un simbolo della riforma della Chiesa di quel secolo, che combatteva la compravendita delle cariche religiose."
+     1,
+     "Seguivano la regola di San Benedetto in modo molto rigoroso."
+    ],
+    [
+     "Qual è la data tradizionale della fondazione di Vallombrosa?",
+     [
+      "1036",
+      "1268",
+      "1492"
      ],
-     "k": "Con la prova del fuoco del 1068 i monaci vallombrosani vinsero la loro battaglia contro la simonia a Firenze.",
-     "q": [
-      ["Perché Pietro fu chiamato «Igneo»?", ["Perché aveva i capelli rossi", "Perché superò la prova del fuoco", "Perché lavorava come fabbro"], 1, "Igneo significa «del fuoco»."],
-      ["Di che cosa era accusato il vescovo di Firenze?", ["Di eresia", "Di aver comprato la sua carica", "Di aver tradito il papa"], 1, "La simonia, il commercio delle cariche religiose."]
-     ]},
-    {"id": "val4", "t": "val", "ti": "I monaci della foresta", "s": "Vallombrosa · 4 di 6 · Abeti, regole e un novizio speciale",
-     "c": [
-      "Per secoli i monaci curarono la foresta attorno all'abbazia, soprattutto l'abete bianco. Tagliavano il legname e ripiantavano con regole precise: un esempio antico di gestione del bosco pensata per durare.",
-      "Il legno della foresta era una risorsa preziosa per l'abbazia, e il paesaggio di abeti che vediamo oggi è in gran parte frutto di quel lavoro dell'uomo, non di una natura rimasta intatta.",
-      "Per questo legame con il bosco, nel 1951 papa Pio XII proclamò san Giovanni Gualberto patrono dei forestali. Ogni 12 luglio una delegazione dei forestali offre l'olio per la lampada votiva dell'abbazia.",
-      "Un ospite speciale: da ragazzo, tra il 1575 e il 1578 circa, Galileo Galilei studiò a Vallombrosa e vi fu novizio. Fu il padre a riportarlo a casa: aveva altri progetti per lui."
+     0,
+     "Le fonti antiche però non concordano del tutto."
+    ],
+    [
+     "Dove morì Giovanni Gualberto?",
+     [
+      "A Vallombrosa",
+      "A Passignano",
+      "A Roma"
      ],
-     "k": "La foresta di Vallombrosa è anche un'opera dei monaci, che per secoli l'hanno tagliata e ripiantata con cura.",
-     "q": [
-      ["Quale albero curavano soprattutto i monaci?", ["L'ulivo", "L'abete bianco", "Il castagno"], 1, "Le abetine di Vallombrosa sono famose ancora oggi."],
-      ["Quale grande scienziato studiò da ragazzo a Vallombrosa?", ["Leonardo da Vinci", "Galileo Galilei", "Alessandro Volta"], 1, "Fu novizio intorno al 1575-1578."]
-     ]},
-    {"id": "val5", "t": "val", "ti": "La prima scuola forestale d'Italia", "s": "Vallombrosa · 5 di 6 · Dall'abbazia all'arboreto",
-     "c": [
-      "All'inizio dell'Ottocento le leggi napoleoniche soppressero i monasteri e i monaci dovettero lasciare Vallombrosa. Tornarono dopo la caduta di Napoleone, ma nel 1866 il nuovo Stato italiano soppresse di nuovo gli ordini religiosi e ne incamerò i beni.",
-      "Nel 1869 nei locali dell'abbazia nacque la prima scuola forestale italiana, il Regio Istituto Forestale, diretto da Adolfo di Bérenger. Qui si formarono i tecnici che dovevano curare i boschi del nuovo Regno.",
-      "Per gli studenti fu creato un arboreto, un museo vivente di alberi provenienti da tutto il mondo. Oggi conta più di 3.000 piante di oltre 1.000 specie e varietà diverse.",
-      "Nei primi decenni del Novecento la scuola si trasferì a Firenze, dove sono proseguiti gli studi forestali, oggi all'Università di Firenze. Dopo la Seconda guerra mondiale i monaci sono tornati ad abitare l'abbazia."
+     1,
+     "Il 12 luglio 1073."
+    ]
+   ],
+   "p": "Storia di Vallombrosa",
+   "img": "immagini/vallombrosa.svg"
+  },
+  {
+   "id": "val3",
+   "t": "val",
+   "ti": "La prova del fuoco",
+   "s": "Vallombrosa · 3 di 6 · Un monaco tra le fiamme",
+   "c": [
+    "Giovanni Gualberto e i suoi monaci accusavano il vescovo di Firenze, Pietro Mezzabarba, di aver comprato la sua carica. La città si divise e ci furono anche violenze contro i monaci.",
+    "Per dimostrare l'accusa si ricorse a un'ordalia, una prova in cui si credeva che Dio rivelasse la verità. Il 13 febbraio 1068, nel monastero di Settimo, vicino a Firenze, un monaco attraversò un passaggio tra due cataste di legna in fiamme.",
+    "Il monaco, Pietro Aldobrandini, ne uscì illeso secondo i racconti dell'epoca. Da quel giorno fu chiamato Pietro Igneo, cioè «del fuoco», e più tardi diventò cardinale.",
+    "Il vescovo fu costretto a lasciare Firenze. L'episodio divenne un simbolo della riforma della Chiesa di quel secolo, che combatteva la compravendita delle cariche religiose."
+   ],
+   "k": "Con la prova del fuoco del 1068 i monaci vallombrosani vinsero la loro battaglia contro la simonia a Firenze.",
+   "q": [
+    [
+     "Perché Pietro fu chiamato «Igneo»?",
+     [
+      "Perché aveva i capelli rossi",
+      "Perché superò la prova del fuoco",
+      "Perché lavorava come fabbro"
      ],
-     "k": "Vallombrosa è stata la culla degli studi forestali in Italia, e il suo arboreto è ancora oggi un laboratorio a cielo aperto.",
-     "q": [
-      ["Che cosa nacque nell'abbazia nel 1869?", ["Un ospedale", "La prima scuola forestale italiana", "Un museo d'arte"], 1, "Il Regio Istituto Forestale."],
-      ["Che cos'è un arboreto?", ["Una raccolta di alberi di molte specie", "Un tipo di albero", "Una segheria"], 0, "Quello di Vallombrosa ha alberi da tutto il mondo."]
-     ]},
-    {"id": "val6", "t": "val", "ti": "Poeti, villeggianti e un trenino", "s": "Vallombrosa · 6 di 6 · La fama nel mondo",
-     "c": [
-      "Il poeta inglese John Milton viaggiò in Toscana nel 1638. Nel suo Paradiso perduto paragona gli angeli caduti alle foglie d'autunno che coprono i ruscelli di Vallombrosa: un verso che rese il nome famoso nel mondo inglese.",
-      "Non sappiamo con certezza se Milton visitò davvero l'abbazia, ma nei secoli successivi molti viaggiatori stranieri, tra cui Mary Shelley ed Elizabeth Barrett Browning, salirono a Vallombrosa anche per quel verso.",
-      "Nel 1892 fu inaugurata una ferrovia a cremagliera da Sant'Ellero al Saltino, voluta dal conte Giuseppe Telfener. Il trenino portò i villeggianti in montagna e il Saltino diventò una località turistica alla moda.",
-      "La ferrovia oggi non c'è più e sul suo vecchio tracciato si cammina. Dal 1977 la foresta è una riserva naturale biogenetica di circa 1.270 ettari, oggi affidata ai Carabinieri forestali."
+     1,
+     "Igneo significa «del fuoco»."
+    ],
+    [
+     "Di che cosa era accusato il vescovo di Firenze?",
+     [
+      "Di eresia",
+      "Di aver comprato la sua carica",
+      "Di aver tradito il papa"
      ],
-     "k": "Da luogo di eremiti a meta di poeti e villeggianti, fino a riserva naturale: Vallombrosa ha attraversato mille anni di storia.",
-     "q": [
-      ["In quale opera Milton cita Vallombrosa?", ["Il Paradiso perduto", "La Divina Commedia", "Amleto"], 0, "Paragona gli angeli caduti alle foglie dei ruscelli di Vallombrosa."],
-      ["Che cosa collegava la ferrovia inaugurata nel 1892?", ["Firenze e Arezzo", "Sant'Ellero e il Saltino", "Vallombrosa e Camaldoli"], 1, "Era una ferrovia a cremagliera per i villeggianti."]
-     ]}
-  ]
+     1,
+     "La simonia, il commercio delle cariche religiose."
+    ],
+    [
+     "Dove si svolse la prova del fuoco?",
+     [
+      "Nel monastero di Settimo, vicino a Firenze",
+      "A Vallombrosa",
+      "A Roma"
+     ],
+     0,
+     "Il 13 febbraio 1068."
+    ],
+    [
+     "Che cos'era un'ordalia?",
+     [
+      "Una festa religiosa",
+      "Una prova in cui si credeva che Dio rivelasse la verità",
+      "Una tassa sui monasteri"
+     ],
+     1,
+     "Come attraversare il fuoco."
+    ]
+   ],
+   "p": "Storia di Vallombrosa",
+   "img": "immagini/vallombrosa.svg"
+  },
+  {
+   "id": "val4",
+   "t": "val",
+   "ti": "I monaci della foresta",
+   "s": "Vallombrosa · 4 di 6 · Abeti, regole e un novizio speciale",
+   "c": [
+    "Per secoli i monaci curarono la foresta attorno all'abbazia, soprattutto l'abete bianco. Tagliavano il legname e ripiantavano con regole precise: un esempio antico di gestione del bosco pensata per durare.",
+    "Il legno della foresta era una risorsa preziosa per l'abbazia, e il paesaggio di abeti che vediamo oggi è in gran parte frutto di quel lavoro dell'uomo, non di una natura rimasta intatta.",
+    "Per questo legame con il bosco, nel 1951 papa Pio XII proclamò san Giovanni Gualberto patrono dei forestali. Ogni 12 luglio una delegazione dei forestali offre l'olio per la lampada votiva dell'abbazia.",
+    "Un ospite speciale: da ragazzo, tra il 1575 e il 1578 circa, Galileo Galilei studiò a Vallombrosa e vi fu novizio. Fu il padre a riportarlo a casa: aveva altri progetti per lui."
+   ],
+   "k": "La foresta di Vallombrosa è anche un'opera dei monaci, che per secoli l'hanno tagliata e ripiantata con cura.",
+   "q": [
+    [
+     "Quale albero curavano soprattutto i monaci?",
+     [
+      "L'ulivo",
+      "L'abete bianco",
+      "Il castagno"
+     ],
+     1,
+     "Le abetine di Vallombrosa sono famose ancora oggi."
+    ],
+    [
+     "Quale grande scienziato studiò da ragazzo a Vallombrosa?",
+     [
+      "Leonardo da Vinci",
+      "Galileo Galilei",
+      "Alessandro Volta"
+     ],
+     1,
+     "Fu novizio intorno al 1575-1578."
+    ],
+    [
+     "Chi proclamò san Giovanni Gualberto patrono dei forestali?",
+     [
+      "Pio XII, nel 1951",
+      "Napoleone",
+      "Il granduca di Toscana"
+     ],
+     0,
+     "Ogni 12 luglio i forestali offrono l'olio per la lampada."
+    ],
+    [
+     "Chi riportò a casa il giovane Galileo da Vallombrosa?",
+     [
+      "Il padre",
+      "Il vescovo",
+      "L'abate"
+     ],
+     0,
+     "Aveva altri progetti per lui."
+    ]
+   ],
+   "p": "Storia di Vallombrosa",
+   "img": "immagini/vallombrosa.svg"
+  },
+  {
+   "id": "val5",
+   "t": "val",
+   "ti": "La prima scuola forestale d'Italia",
+   "s": "Vallombrosa · 5 di 6 · Dall'abbazia all'arboreto",
+   "c": [
+    "All'inizio dell'Ottocento le leggi napoleoniche soppressero i monasteri e i monaci dovettero lasciare Vallombrosa. Tornarono dopo la caduta di Napoleone, ma nel 1866 il nuovo Stato italiano soppresse di nuovo gli ordini religiosi e ne incamerò i beni.",
+    "Nel 1869 nei locali dell'abbazia nacque la prima scuola forestale italiana, il Regio Istituto Forestale, diretto da Adolfo di Bérenger. Qui si formarono i tecnici che dovevano curare i boschi del nuovo Regno.",
+    "Per gli studenti fu creato un arboreto, un museo vivente di alberi provenienti da tutto il mondo. Oggi conta più di 3.000 piante di oltre 1.000 specie e varietà diverse.",
+    "Nei primi decenni del Novecento la scuola si trasferì a Firenze, dove sono proseguiti gli studi forestali, oggi all'Università di Firenze. Dopo la Seconda guerra mondiale i monaci sono tornati ad abitare l'abbazia."
+   ],
+   "k": "Vallombrosa è stata la culla degli studi forestali in Italia, e il suo arboreto è ancora oggi un laboratorio a cielo aperto.",
+   "q": [
+    [
+     "Che cosa nacque nell'abbazia nel 1869?",
+     [
+      "Un ospedale",
+      "La prima scuola forestale italiana",
+      "Un museo d'arte"
+     ],
+     1,
+     "Il Regio Istituto Forestale."
+    ],
+    [
+     "Che cos'è un arboreto?",
+     [
+      "Una raccolta di alberi di molte specie",
+      "Un tipo di albero",
+      "Una segheria"
+     ],
+     0,
+     "Quello di Vallombrosa ha alberi da tutto il mondo."
+    ],
+    [
+     "Chi diresse il Regio Istituto Forestale?",
+     [
+      "Adolfo di Bérenger",
+      "Giovanni Gualberto",
+      "Galileo Galilei"
+     ],
+     0,
+     "Nato nel 1869 nei locali dell'abbazia."
+    ],
+    [
+     "Quante piante conta circa l'arboreto oggi?",
+     [
+      "300",
+      "Più di 3.000",
+      "30.000"
+     ],
+     1,
+     "Di oltre 1.000 specie e varietà."
+    ]
+   ],
+   "p": "Storia di Vallombrosa",
+   "img": "immagini/vallombrosa.svg"
+  },
+  {
+   "id": "val6",
+   "t": "val",
+   "ti": "Poeti, villeggianti e un trenino",
+   "s": "Vallombrosa · 6 di 6 · La fama nel mondo",
+   "c": [
+    "Il poeta inglese John Milton viaggiò in Toscana nel 1638. Nel suo Paradiso perduto paragona gli angeli caduti alle foglie d'autunno che coprono i ruscelli di Vallombrosa: un verso che rese il nome famoso nel mondo inglese.",
+    "Non sappiamo con certezza se Milton visitò davvero l'abbazia, ma nei secoli successivi molti viaggiatori stranieri, tra cui Mary Shelley ed Elizabeth Barrett Browning, salirono a Vallombrosa anche per quel verso.",
+    "Nel 1892 fu inaugurata una ferrovia a cremagliera da Sant'Ellero al Saltino, voluta dal conte Giuseppe Telfener. Il trenino portò i villeggianti in montagna e il Saltino diventò una località turistica alla moda.",
+    "La ferrovia oggi non c'è più e sul suo vecchio tracciato si cammina. Dal 1977 la foresta è una riserva naturale biogenetica di circa 1.270 ettari, oggi affidata ai Carabinieri forestali."
+   ],
+   "k": "Da luogo di eremiti a meta di poeti e villeggianti, fino a riserva naturale: Vallombrosa ha attraversato mille anni di storia.",
+   "q": [
+    [
+     "In quale opera Milton cita Vallombrosa?",
+     [
+      "Il Paradiso perduto",
+      "La Divina Commedia",
+      "Amleto"
+     ],
+     0,
+     "Paragona gli angeli caduti alle foglie dei ruscelli di Vallombrosa."
+    ],
+    [
+     "Che cosa collegava la ferrovia inaugurata nel 1892?",
+     [
+      "Firenze e Arezzo",
+      "Sant'Ellero e il Saltino",
+      "Vallombrosa e Camaldoli"
+     ],
+     1,
+     "Era una ferrovia a cremagliera per i villeggianti."
+    ],
+    [
+     "Chi volle la ferrovia a cremagliera per il Saltino?",
+     [
+      "Il conte Giuseppe Telfener",
+      "John Milton",
+      "Adolfo di Bérenger"
+     ],
+     0,
+     "Fu inaugurata nel 1892."
+    ],
+    [
+     "Da quando la foresta è riserva naturale biogenetica?",
+     [
+      "Dal 1869",
+      "Dal 1977",
+      "Dal 2017"
+     ],
+     1,
+     "Circa 1.270 ettari."
+    ]
+   ],
+   "p": "Storia di Vallombrosa",
+   "img": "immagini/vallombrosa.svg"
+  }
+ ]
 }
