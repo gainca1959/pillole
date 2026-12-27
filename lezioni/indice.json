@@ -65,5 +65,20 @@
    "val6"
   ],
   "v": 2
+ },
+ {
+  "f": "psicologia-comportamento.json",
+  "n": "Psicologia del comportamento",
+  "d": "Percorso in 7 tappe: Pavlov, Skinner, Bandura, bambini, marshmallow, impotenza appresa, cambiare abitudini",
+  "ids": [
+   "cmp1",
+   "cmp2",
+   "cmp3",
+   "cmp4",
+   "cmp5",
+   "cmp6",
+   "cmp7"
+  ],
+  "v": 1
  }
 ]

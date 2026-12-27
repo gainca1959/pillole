@@ -1,0 +1,405 @@
+{
+ "formato": "pillole-lezioni",
+ "versione": 1,
+ "lezioni": [
+  {
+   "id": "cmp1",
+   "t": "psi",
+   "ti": "Pavlov e il condizionamento classico",
+   "s": "Comportamento · 1 di 7 · Come impariamo ad associare",
+   "c": [
+    "Ivan Pavlov era un fisiologo russo: vinse il Nobel nel 1904 per i suoi studi sulla digestione. Studiando la saliva dei cani notò una cosa strana: gli animali cominciavano a salivare prima di vedere il cibo, appena sentivano arrivare chi glielo portava.",
+    "Provò allora ad abbinare un suono neutro (un metronomo o un cicalino) al cibo. Dopo qualche ripetizione il suono da solo bastava a far salivare il cane. È il condizionamento classico: uno stimolo neutro diventa un segnale perché arriva insieme a qualcosa che conta.",
+    "Se il suono continua a presentarsi senza cibo, la risposta si indebolisce piano piano: si chiama estinzione. Ma non si cancella del tutto: dopo una pausa può ricomparire.",
+    "Anche noi funzioniamo così: il profumo di un piatto che ci riporta all'infanzia, l'ansia nella sala d'attesa del dentista, il jingle di una pubblicità. Molte emozioni sono associazioni imparate senza accorgercene."
+   ],
+   "k": "Il cervello impara ad associare: un segnale neutro può accendere un'emozione se arriva spesso insieme a qualcosa di importante.",
+   "q": [
+    [
+     "Che cosa faceva salivare i cani dopo il condizionamento?",
+     [
+      "Un suono abbinato più volte al cibo",
+      "Solo la vista della carne",
+      "Il buio"
+     ],
+     0,
+     "Il suono, da neutro, era diventato un segnale."
+    ],
+    [
+     "Per che cosa vinse il Nobel Pavlov?",
+     [
+      "Per gli studi sulla digestione",
+      "Per la psicoanalisi",
+      "Per la scoperta dei neuroni"
+     ],
+     0,
+     "Il condizionamento lo scoprì quasi per caso."
+    ],
+    [
+     "Come si chiama l'indebolirsi della risposta quando il segnale non è più seguito dal cibo?",
+     [
+      "Rinforzo",
+      "Estinzione",
+      "Imitazione"
+     ],
+     1,
+     "La risposta può però ricomparire dopo una pausa."
+    ],
+    [
+     "Quale di questi è un esempio di condizionamento classico?",
+     [
+      "Sentire ansia appena si entra dal dentista",
+      "Fare i compiti per avere un premio",
+      "Copiare un amico"
+     ],
+     0,
+     "È un'emozione associata a un luogo."
+    ]
+   ],
+   "p": "Psicologia del comportamento",
+   "img": "immagini/comportamento.svg"
+  },
+  {
+   "id": "cmp2",
+   "t": "psi",
+   "ti": "Skinner: premi e conseguenze",
+   "s": "Comportamento · 2 di 7 · Il condizionamento operante",
+   "c": [
+    "Burrhus F. Skinner, psicologo americano, studiò un altro tipo di apprendimento: quello guidato dalle conseguenze. In una gabbia speciale, un ratto o un piccione che premeva una leva riceveva cibo, e imparava presto a premerla sempre più spesso.",
+    "Il principio è semplice: un comportamento seguito da qualcosa di piacevole tende a ripetersi. Questo è il rinforzo positivo. Il rinforzo negativo invece non è una punizione: è togliere qualcosa di sgradevole, come il cicalino dell'auto che smette quando allacci la cintura.",
+    "La punizione serve a ridurre un comportamento, ma insegna cosa non fare, non cosa fare. Funziona meno bene se arriva tardi o in modo imprevedibile.",
+    "Skinner scoprì che i premi che arrivano a caso, ogni tanto, creano le abitudini più difficili da spegnere. È il meccanismo delle slot machine e, in parte, delle notifiche e dei 'mi piace' sul telefono: non sai quando arriverà la ricompensa, così continui a controllare."
+   ],
+   "k": "Ripetiamo ciò che viene premiato; i premi imprevedibili creano le abitudini più tenaci.",
+   "q": [
+    [
+     "Che cos'è il rinforzo negativo?",
+     [
+      "Una punizione",
+      "Togliere qualcosa di sgradevole dopo un comportamento",
+      "Ignorare qualcuno"
+     ],
+     1,
+     "Il cicalino della cintura che smette ne è un esempio."
+    ],
+    [
+     "Quali premi creano le abitudini più difficili da spegnere?",
+     [
+      "Quelli che arrivano sempre",
+      "Quelli imprevedibili, ogni tanto",
+      "Quelli grandi ma rari e annunciati"
+     ],
+     1,
+     "È il principio delle slot machine."
+    ],
+    [
+     "Qual è il limite principale della punizione?",
+     [
+      "Insegna cosa non fare, ma non cosa fare",
+      "Funziona solo sugli animali",
+      "Non ha nessun effetto"
+     ],
+     0,
+     "Per questo conviene premiare l'alternativa giusta."
+    ],
+    [
+     "Quali animali usava Skinner nei suoi esperimenti?",
+     [
+      "Cani e gatti",
+      "Ratti e piccioni",
+      "Scimmie e delfini"
+     ],
+     1,
+     "Imparavano a premere una leva per il cibo."
+    ]
+   ],
+   "p": "Psicologia del comportamento",
+   "img": "immagini/comportamento.svg"
+  },
+  {
+   "id": "cmp3",
+   "t": "psi",
+   "ti": "Bandura e la bambola Bobo",
+   "s": "Comportamento · 3 di 7 · Si impara guardando",
+   "c": [
+    "Nel 1961 Albert Bandura, all'Università di Stanford, mostrò a dei bambini di età prescolare un adulto che prendeva a pugni e calci una grossa bambola gonfiabile chiamata Bobo. Altri bambini videro un adulto che giocava tranquillo.",
+    "Lasciati poi soli con la bambola, i bambini che avevano visto l'adulto aggressivo la colpivano molto di più, spesso con gli stessi gesti e le stesse parole. Nessuno li aveva premiati: avevano semplicemente imitato.",
+    "Bandura la chiamò apprendimento per osservazione. Non serve provare in prima persona: guardiamo gli altri, notiamo cosa succede loro e copiamo, soprattutto chi ammiriamo o ci somiglia.",
+    "Per un genitore vuol dire che i bambini imparano più da quello che facciamo che da quello che diciamo. E vale anche per gli adulti: in un ambiente nuovo guardiamo come si comportano gli altri e ci adeguiamo."
+   ],
+   "k": "I bambini, e anche gli adulti, imparano soprattutto osservando: l'esempio conta più delle parole.",
+   "q": [
+    [
+     "Che cosa fecero i bambini che avevano visto l'adulto aggressivo?",
+     [
+      "Ignorarono la bambola",
+      "Colpirono la bambola imitando l'adulto",
+      "Piansero"
+     ],
+     1,
+     "Spesso con gli stessi gesti e le stesse parole."
+    ],
+    [
+     "I bambini erano stati premiati per imitare?",
+     [
+      "Sì, con dei dolci",
+      "No, avevano solo osservato",
+      "Sì, con degli elogi"
+     ],
+     1,
+     "Per imparare basta osservare."
+    ],
+    [
+     "Come chiamò Bandura questo tipo di apprendimento?",
+     [
+      "Condizionamento classico",
+      "Apprendimento per osservazione",
+      "Estinzione"
+     ],
+     1,
+     "Detto anche apprendimento sociale."
+    ],
+    [
+     "Chi tendiamo a imitare di più?",
+     [
+      "Chi ammiriamo o ci somiglia",
+      "Gli sconosciuti antipatici",
+      "Solo gli animali"
+     ],
+     0,
+     "Per i bambini, spesso, sono i genitori."
+    ]
+   ],
+   "p": "Psicologia del comportamento",
+   "img": "immagini/comportamento.svg"
+  },
+  {
+   "id": "cmp4",
+   "t": "psi",
+   "ti": "Bambini: lodare bene",
+   "s": "Comportamento · 4 di 7 · Lodi, attenzione e capricci",
+   "c": [
+    "Per i bambini l'attenzione degli adulti è uno dei premi più forti, nel bene e nel male. Se arriva soprattutto quando si comportano male, il messaggio è chiaro: fare i capricci funziona.",
+    "Per questo si consiglia di 'cogliere il bambino quando fa bene': notare e lodare subito i comportamenti positivi. Una lode precisa ('hai aspettato il tuo turno, bravo') funziona meglio di un generico 'sei bravissimo'.",
+    "Le ricerche di Carol Dweck suggeriscono di lodare l'impegno e le strategie più che il talento ('ti sei impegnato tanto' invece di 'sei intelligente'). Studi più recenti hanno trovato effetti più piccoli del previsto, ma l'idea di valorizzare lo sforzo resta un buon consiglio.",
+    "Quando si smette di dare attenzione a un capriccio, spesso all'inizio peggiora: il bambino 'alza il volume' per vedere se funziona ancora. Si chiama esplosione di estinzione. Se l'adulto resta calmo e coerente, poi il capriccio diminuisce."
+   ],
+   "k": "Premia con l'attenzione i comportamenti buoni, con lodi precise; quando ignori un capriccio aspettati che peggiori prima di migliorare.",
+   "q": [
+    [
+     "Quale lode è più efficace?",
+     [
+      "'Sei bravissimo'",
+      "'Hai aspettato il tuo turno, bravo'",
+      "Nessuna lode"
+     ],
+     1,
+     "La lode precisa dice al bambino cosa ripetere."
+    ],
+    [
+     "Che cosa succede spesso quando si inizia a ignorare un capriccio?",
+     [
+      "Sparisce subito",
+      "All'inizio peggiora",
+      "Si trasforma in pianto per sempre"
+     ],
+     1,
+     "È l'esplosione di estinzione: serve coerenza."
+    ],
+    [
+     "Che cosa consigliano gli studi di Carol Dweck di lodare?",
+     [
+      "Il talento",
+      "L'impegno e le strategie",
+      "Solo i voti alti"
+     ],
+     1,
+     "Gli effetti misurati sono più piccoli del previsto, ma il consiglio resta valido."
+    ],
+    [
+     "Perché un bambino può continuare a fare i capricci?",
+     [
+      "Perché così ottiene attenzione",
+      "Perché ha troppo sonno sempre",
+      "Perché lo ha deciso il pediatra"
+     ],
+     0,
+     "L'attenzione è un premio potente."
+    ]
+   ],
+   "p": "Psicologia del comportamento",
+   "img": "immagini/comportamento.svg"
+  },
+  {
+   "id": "cmp5",
+   "t": "psi",
+   "ti": "Il test del marshmallow",
+   "s": "Comportamento · 5 di 7 · Aspettare per avere di più",
+   "c": [
+    "Tra la fine degli anni '60 e gli anni '70 lo psicologo Walter Mischel, a Stanford, propose a bambini di circa 4-5 anni una scelta: un dolcetto subito, oppure due se riuscivano ad aspettare da soli che l'adulto tornasse.",
+    "Anni dopo, i bambini che avevano aspettato di più risultavano in media con risultati scolastici migliori. Il test divenne famoso come prova che l'autocontrollo da piccoli predice il successo da grandi.",
+    "Nel 2018 uno studio con molti più bambini e di famiglie più varie trovò un legame molto più debole, in gran parte spiegato dall'ambiente familiare. E un esperimento del 2012 mostrò che i bambini aspettano molto di più se l'adulto si è dimostrato affidabile: se le promesse non vengono mantenute, prendere subito è una scelta sensata.",
+    "I bambini che aspettavano di più usavano dei trucchi: si coprivano gli occhi, cantavano, giravano la sedia. La lezione vale anche per gli adulti: l'autocontrollo è più facile se togliamo la tentazione dalla vista invece di contare sulla forza di volontà."
+   ],
+   "k": "Saper aspettare dipende anche dalla fiducia e dall'ambiente; il trucco migliore è togliere la tentazione dalla vista.",
+   "q": [
+    [
+     "Che cosa ottenevano i bambini che aspettavano?",
+     [
+      "Due dolcetti invece di uno",
+      "Un giocattolo",
+      "Niente"
+     ],
+     0,
+     "Bastava aspettare che l'adulto tornasse."
+    ],
+    [
+     "Che cosa trovò lo studio del 2018?",
+     [
+      "Un legame più forte del previsto",
+      "Un legame molto più debole, spiegato in gran parte dall'ambiente familiare",
+      "Che i dolci fanno male"
+     ],
+     1,
+     "Il campione era più grande e più vario."
+    ],
+    [
+     "Perché i bambini aspettano di più con un adulto affidabile?",
+     [
+      "Perché si fidano che la promessa sarà mantenuta",
+      "Perché hanno paura",
+      "Perché non hanno fame"
+     ],
+     0,
+     "Se le promesse non sono mantenute, prendere subito è sensato."
+    ],
+    [
+     "Quale trucco aiutava i bambini ad aspettare?",
+     [
+      "Fissare il dolcetto",
+      "Distrarsi o non guardarlo",
+      "Annusarlo"
+     ],
+     1,
+     "Vale anche per gli adulti: via la tentazione dalla vista."
+    ]
+   ],
+   "p": "Psicologia del comportamento",
+   "img": "immagini/comportamento.svg"
+  },
+  {
+   "id": "cmp6",
+   "t": "psi",
+   "ti": "L'impotenza appresa",
+   "s": "Comportamento · 6 di 7 · Quando si smette di provarci",
+   "c": [
+    "Negli anni '60 Martin Seligman e Steven Maier notarono che degli animali che avevano subito piccole scosse impossibili da evitare, in seguito non provavano a fuggire nemmeno quando la via d'uscita c'era. La chiamarono impotenza appresa.",
+    "L'idea si allargò alle persone: dopo molti insuccessi che sembrano non dipendere da noi, possiamo smettere di provarci anche quando potremmo farcela. Uno studente che si convince di 'non essere portato per la matematica' smette di esercitarsi.",
+    "Decenni dopo, nel 2016, gli stessi Maier e Seligman rividero la teoria alla luce delle neuroscienze: la passività sarebbe la reazione automatica di fronte al pericolo, mentre ciò che si impara è che abbiamo il controllo.",
+    "La buona notizia è che il senso di controllo si può allenare: obiettivi piccoli e raggiungibili, notare i propri progressi, chiedersi 'cosa dipende da me?'. Con i bambini aiuta lasciarli provare da soli compiti alla loro portata."
+   ],
+   "k": "Se pensiamo che nulla dipenda da noi smettiamo di provare; piccoli successi insegnano che possiamo farcela.",
+   "q": [
+    [
+     "Che cosa facevano gli animali dopo le scosse inevitabili?",
+     [
+      "Fuggivano subito",
+      "Non provavano a fuggire anche quando potevano",
+      "Attaccavano"
+     ],
+     1,
+     "Avevano 'imparato' che non serviva."
+    ],
+    [
+     "Chi studiò l'impotenza appresa?",
+     [
+      "Martin Seligman e Steven Maier",
+      "Pavlov e Skinner",
+      "Freud e Jung"
+     ],
+     0,
+     "Iniziarono negli anni '60."
+    ],
+    [
+     "Come rividero la teoria nel 2016?",
+     [
+      "La passività è automatica: si impara di avere il controllo",
+      "La teoria era tutta inventata",
+      "Vale solo per i cani"
+     ],
+     0,
+     "Grazie alle neuroscienze."
+    ],
+    [
+     "Che cosa aiuta a ritrovare il senso di controllo?",
+     [
+      "Obiettivi piccoli e raggiungibili",
+      "Evitare ogni sfida",
+      "Pensare che sia tutto fortuna"
+     ],
+     0,
+     "Ogni piccolo successo conta."
+    ]
+   ],
+   "p": "Psicologia del comportamento",
+   "img": "immagini/comportamento.svg"
+  },
+  {
+   "id": "cmp7",
+   "t": "psi",
+   "ti": "Cambiare un comportamento",
+   "s": "Comportamento · 7 di 7 · Il modello ABC e il 'se... allora'",
+   "c": [
+    "Gli psicologi del comportamento usano uno schema semplice, l'ABC: Antecedente (cosa succede prima), Comportamento (cosa facciamo), Conseguenza (cosa succede dopo). Per cambiare un'abitudine conviene agire sulla A e sulla C, non solo sulla volontà.",
+    "Agire sull'antecedente significa cambiare l'ambiente: il telefono in un'altra stanza mentre si studia, la frutta in vista sul tavolo, le scarpe da corsa pronte vicino alla porta.",
+    "Agire sulla conseguenza significa premiarsi subito: il cervello dà più peso a un piccolo premio immediato che a un grande beneficio lontano. Segnare su un calendario ogni giorno riuscito è già una ricompensa.",
+    "Lo psicologo Peter Gollwitzer ha studiato le 'intenzioni di attuazione': piani del tipo 'se... allora' ('se finisco di pranzare, allora faccio 10 minuti di camminata'). Molti studi mostrano che aumentano le probabilità di passare all'azione rispetto al solo 'voglio farlo'."
+   ],
+   "k": "Per cambiare un comportamento cambia ciò che succede prima e dopo, e prepara un piano 'se... allora'.",
+   "q": [
+    [
+     "Che cosa significa la A del modello ABC?",
+     [
+      "Antecedente: cosa succede prima",
+      "Abitudine",
+      "Attenzione"
+     ],
+     0,
+     "Poi Comportamento e Conseguenza."
+    ],
+    [
+     "Quale è un esempio di intervento sull'antecedente?",
+     [
+      "Mettere il telefono in un'altra stanza mentre si studia",
+      "Sgridarsi dopo",
+      "Sperare nella forza di volontà"
+     ],
+     0,
+     "Si cambia l'ambiente."
+    ],
+    [
+     "Che forma ha un'intenzione di attuazione?",
+     [
+      "'Prima o poi lo farò'",
+      "'Se succede X, allora faccio Y'",
+      "'Devo farlo assolutamente'"
+     ],
+     1,
+     "Le ha studiate Peter Gollwitzer."
+    ],
+    [
+     "A che cosa dà più peso il cervello?",
+     [
+      "A un piccolo premio immediato",
+      "A un grande beneficio lontano",
+      "A nessuno dei due"
+     ],
+     0,
+     "Per questo conviene premiarsi subito."
+    ]
+   ],
+   "p": "Psicologia del comportamento",
+   "img": "immagini/comportamento.svg"
+  }
+ ]
+}
