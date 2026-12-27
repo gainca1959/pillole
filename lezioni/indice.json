@@ -80,5 +80,20 @@
    "cmp7"
   ],
   "v": 1
+ },
+ {
+  "f": "psicologia-adolescenza.json",
+  "n": "Psicologia dell'adolescenza",
+  "d": "Percorso in 7 tappe: cervello, rischi e amici, sonno, identità, emozioni, social, genitori",
+  "ids": [
+   "ado1",
+   "ado2",
+   "ado3",
+   "ado4",
+   "ado5",
+   "ado6",
+   "ado7"
+  ],
+  "v": 1
  }
 ]

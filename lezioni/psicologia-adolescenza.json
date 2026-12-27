@@ -1,0 +1,405 @@
+{
+ "formato": "pillole-lezioni",
+ "versione": 1,
+ "lezioni": [
+  {
+   "id": "ado1",
+   "t": "psi",
+   "ti": "Un cervello in costruzione",
+   "s": "Adolescenza · 1 di 7 · Perché l'adolescenza è speciale",
+   "c": [
+    "Fino agli anni '90 si pensava che il cervello fosse quasi completo già nell'infanzia. Le risonanze magnetiche hanno mostrato invece che durante l'adolescenza cambia moltissimo, e continua a maturare fin verso i 20-25 anni.",
+    "Due processi lavorano insieme. La potatura sinaptica elimina i collegamenti tra neuroni poco usati, rafforzando quelli utili: 'usalo o perdilo'. La mielinizzazione riveste le fibre nervose di una guaina che rende i segnali più veloci.",
+    "La corteccia prefrontale, dietro la fronte, è tra le ultime aree a maturare: serve a pianificare, frenare gli impulsi e valutare le conseguenze. Le aree legate alle emozioni e alla ricompensa invece si attivano molto presto e con forza.",
+    "Non è un difetto: è un cervello costruito per esplorare, imparare in fretta e diventare indipendente. Proprio perché è così plastico, quello che si fa in questi anni (studio, sport, musica, amicizie) lascia un'impronta profonda."
+   ],
+   "k": "Il cervello adolescente è un cantiere aperto: le emozioni corrono più veloci dei freni, ma la plasticità è enorme.",
+   "q": [
+    [
+     "Fino a che età circa continua a maturare il cervello?",
+     [
+      "Fino ai 12 anni",
+      "Fino verso i 20-25 anni",
+      "Smette alla nascita"
+     ],
+     1,
+     "L'età è indicativa: varia da persona a persona."
+    ],
+    [
+     "Che cos'è la potatura sinaptica?",
+     [
+      "L'eliminazione dei collegamenti poco usati",
+      "La nascita di nuovi neuroni",
+      "Un tipo di sonno"
+     ],
+     0,
+     "Rafforza i collegamenti utili: 'usalo o perdilo'."
+    ],
+    [
+     "Quale area matura tra le ultime?",
+     [
+      "La corteccia prefrontale",
+      "Le aree della vista",
+      "Il tronco encefalico"
+     ],
+     0,
+     "Serve a pianificare e frenare gli impulsi."
+    ],
+    [
+     "Che cosa fa la mielinizzazione?",
+     [
+      "Rende più veloci i segnali nervosi",
+      "Cancella i ricordi",
+      "Produce ormoni"
+     ],
+     0,
+     "Riveste le fibre nervose con una guaina."
+    ]
+   ],
+   "p": "Psicologia dell'adolescenza",
+   "img": "immagini/adolescenza.svg"
+  },
+  {
+   "id": "ado2",
+   "t": "psi",
+   "ti": "Rischi e amici",
+   "s": "Adolescenza · 2 di 7 · L'effetto del gruppo",
+   "c": [
+    "Gli adolescenti sanno valutare i rischi quasi come gli adulti quando sono calmi e da soli. Il quadro cambia quando le emozioni sono forti o quando ci sono altri coetanei a guardare.",
+    "Lo psicologo Laurence Steinberg lo ha mostrato con un videogioco di guida: dovevi arrivare in fretta e decidere se passare con il giallo. Da soli, adolescenti e adulti rischiavano in modo simile. Con gli amici a guardare, gli adolescenti rischiavano molto di più, gli adulti no.",
+    "Con le risonanze magnetiche si è visto che la presenza dei coetanei accende di più le aree della ricompensa: il rischio diventa più 'eccitante'. Essere accettati dal gruppo, in questa età, conta quasi quanto un premio concreto.",
+    "Ma l'influenza degli amici funziona anche al contrario: amici che studiano, fanno sport o volontariato spingono verso quei comportamenti. E i rischi 'buoni', come provare uno sport nuovo, parlare in pubblico o candidarsi a qualcosa, soddisfano lo stesso bisogno di sfida."
+   ],
+   "k": "Davanti agli amici il cervello adolescente cerca di più la ricompensa: meglio scegliere sfide buone e amici che spingono in alto.",
+   "q": [
+    [
+     "Nel gioco di guida di Steinberg, quando gli adolescenti rischiavano di più?",
+     [
+      "Da soli",
+      "Con gli amici a guardare",
+      "Di notte"
+     ],
+     1,
+     "Per gli adulti invece la presenza degli amici non cambiava molto."
+    ],
+    [
+     "Che cosa accende la presenza dei coetanei nel cervello adolescente?",
+     [
+      "Le aree della ricompensa",
+      "Le aree della vista",
+      "Nulla di particolare"
+     ],
+     0,
+     "Il rischio diventa più 'eccitante'."
+    ],
+    [
+     "Gli adolescenti, da calmi e da soli, valutano i rischi...",
+     [
+      "Molto peggio degli adulti",
+      "Quasi come gli adulti",
+      "Non li valutano affatto"
+     ],
+     1,
+     "Le differenze emergono con emozioni forti e coetanei presenti."
+    ],
+    [
+     "Quale è un esempio di 'rischio buono'?",
+     [
+      "Provare uno sport nuovo",
+      "Guidare veloce",
+      "Saltare la scuola"
+     ],
+     0,
+     "Soddisfa il bisogno di sfida senza pericoli seri."
+    ]
+   ],
+   "p": "Psicologia dell'adolescenza",
+   "img": "immagini/adolescenza.svg"
+  },
+  {
+   "id": "ado3",
+   "t": "psi",
+   "ti": "Il sonno degli adolescenti",
+   "s": "Adolescenza · 3 di 7 · Non è pigrizia, è biologia",
+   "c": [
+    "Con la pubertà l'orologio biologico si sposta in avanti: la melatonina, l'ormone che segnala al corpo che è ora di dormire, viene rilasciata più tardi la sera. Per questo molti ragazzi non hanno sonno prima delle 23 e faticano ad alzarsi presto.",
+    "Secondo l'Accademia americana di medicina del sonno, tra i 13 e i 18 anni servono 8-10 ore di sonno per notte. Molti adolescenti ne dormono molte meno nei giorni di scuola e cercano di recuperare nel fine settimana.",
+    "Dormire poco pesa su memoria, attenzione, umore e capacità di controllare le emozioni. Durante il sonno il cervello consolida quello che si è imparato di giorno: studiare fino a tardi tagliando il sonno spesso è controproducente.",
+    "Aiutano orari regolari anche nel weekend, luce del giorno al mattino e schermi lontani nell'ultima ora prima di dormire. In alcune città americane, spostare l'ingresso a scuola più tardi ha aumentato le ore di sonno dei ragazzi."
+   ],
+   "k": "Gli adolescenti hanno un orologio interno spostato in avanti e bisogno di 8-10 ore: il sonno è parte dello studio.",
+   "q": [
+    [
+     "Perché molti adolescenti non hanno sonno presto la sera?",
+     [
+      "Perché la melatonina viene rilasciata più tardi",
+      "Per pigrizia",
+      "Perché mangiano troppo"
+     ],
+     0,
+     "L'orologio biologico si sposta in avanti con la pubertà."
+    ],
+    [
+     "Quante ore di sonno servono tra i 13 e i 18 anni?",
+     [
+      "5-6",
+      "8-10",
+      "12-14"
+     ],
+     1,
+     "Secondo l'Accademia americana di medicina del sonno."
+    ],
+    [
+     "Che cosa fa il cervello durante il sonno?",
+     [
+      "Consolida quello che si è imparato",
+      "Si spegne del tutto",
+      "Cancella i ricordi recenti"
+     ],
+     0,
+     "Tagliare il sonno per studiare spesso non conviene."
+    ],
+    [
+     "Quale abitudine aiuta a dormire meglio?",
+     [
+      "Schermi lontani nell'ultima ora prima di dormire",
+      "Orari diversi ogni giorno",
+      "Caffè la sera"
+     ],
+     0,
+     "Aiutano anche orari regolari e luce al mattino."
+    ]
+   ],
+   "p": "Psicologia dell'adolescenza",
+   "img": "immagini/adolescenza.svg"
+  },
+  {
+   "id": "ado4",
+   "t": "psi",
+   "ti": "Chi sono io?",
+   "s": "Adolescenza · 4 di 7 · L'identità secondo Erikson e Marcia",
+   "c": [
+    "Lo psicoanalista Erik Erikson descrisse la vita come una serie di tappe, ognuna con una sfida. Per l'adolescenza la sfida è 'identità contro confusione dei ruoli': capire chi si è, cosa si vuole, in cosa si crede.",
+    "Per questo è normale provare stili, gruppi, idee e passioni diverse, e cambiare. Erikson parlava di 'moratoria': un periodo in cui la società concede di sperimentare prima di prendere impegni definitivi.",
+    "Lo psicologo James Marcia ha descritto quattro situazioni, in base a quanto si è esplorato e a quanto ci si è impegnati: identità diffusa (né esplorata né scelta), preclusa (scelta senza esplorare, spesso seguendo i genitori), moratoria (si sta esplorando), raggiunta (si è esplorato e poi scelto).",
+    "Non sono caselle fisse: si può passare dall'una all'altra, e si può essere in una situazione per lo studio e in un'altra per le amicizie o le idee politiche. Esplorare non è perdere tempo: è il modo in cui si costruisce un'identità solida."
+   ],
+   "k": "Provare, cambiare idea ed esplorare è il lavoro normale dell'adolescenza per costruire chi si è.",
+   "q": [
+    [
+     "Qual è la sfida dell'adolescenza secondo Erikson?",
+     [
+      "Identità contro confusione dei ruoli",
+      "Fiducia contro sfiducia",
+      "Saggezza contro disperazione"
+     ],
+     0,
+     "Capire chi si è e in cosa si crede."
+    ],
+    [
+     "Che cosa indica l'identità 'preclusa' secondo Marcia?",
+     [
+      "Una scelta fatta senza esplorare",
+      "Una fase di esplorazione",
+      "Nessuna scelta e nessuna esplorazione"
+     ],
+     0,
+     "Spesso si seguono le scelte dei genitori."
+    ],
+    [
+     "Che cosa significa 'moratoria'?",
+     [
+      "Un periodo per sperimentare prima di impegnarsi",
+      "Una punizione",
+      "La fine dell'adolescenza"
+     ],
+     0,
+     "Ne parlavano sia Erikson sia Marcia."
+    ],
+    [
+     "Le situazioni di Marcia sono caselle fisse?",
+     [
+      "Sì, per tutta la vita",
+      "No, si può passare dall'una all'altra",
+      "Valgono solo per i maschi"
+     ],
+     1,
+     "E possono essere diverse nei vari ambiti della vita."
+    ]
+   ],
+   "p": "Psicologia dell'adolescenza",
+   "img": "immagini/adolescenza.svg"
+  },
+  {
+   "id": "ado5",
+   "t": "psi",
+   "ti": "Tutti mi guardano",
+   "s": "Adolescenza · 5 di 7 · Pubblico immaginario ed emozioni",
+   "c": [
+    "Nel 1967 lo psicologo David Elkind descrisse il 'pubblico immaginario': la sensazione, tipica dell'adolescenza, che tutti stiano osservando e giudicando come ci si veste, come si parla, ogni piccolo errore.",
+    "Elkind parlò anche di 'favola personale': l'idea che le proprie esperienze siano uniche e che nessuno possa capirle ('a me non succederà', 'nessuno ha mai provato quello che provo io'). Studi successivi mostrano che queste sensazioni esistono, ma non scompaiono del tutto da adulti.",
+    "Le emozioni in adolescenza sono spesso più intense e cambiano in fretta, anche per i cambiamenti ormonali e del cervello. Sbalzi d'umore frequenti sono normali; una tristezza o un'ansia che durano settimane e impediscono di vivere bene no.",
+    "Secondo l'Organizzazione mondiale della sanità, metà dei disturbi mentali inizia entro i 14 anni, ma spesso non vengono riconosciuti. Parlarne con un adulto di fiducia, un medico o uno psicologo è un segno di forza: prima si chiede aiuto, meglio si sta."
+   ],
+   "k": "Sentirsi osservati e provare emozioni forti è normale; se il malessere dura a lungo, chiedere aiuto è la scelta giusta.",
+   "q": [
+    [
+     "Che cos'è il 'pubblico immaginario'?",
+     [
+      "La sensazione che tutti ci osservino e giudichino",
+      "Un gruppo di amici immaginari",
+      "Il pubblico di un concerto"
+     ],
+     0,
+     "Lo descrisse David Elkind nel 1967."
+    ],
+    [
+     "Che cosa dice la 'favola personale'?",
+     [
+      "Che le proprie esperienze sono uniche e incomprensibili agli altri",
+      "Che le favole aiutano a dormire",
+      "Che bisogna scrivere un diario"
+     ],
+     0,
+     "Per esempio: 'a me non succederà'."
+    ],
+    [
+     "Quando la tristezza dovrebbe preoccupare?",
+     [
+      "Quando dura settimane e impedisce di vivere bene",
+      "Ogni volta che si è giù per un giorno",
+      "Mai"
+     ],
+     0,
+     "Gli sbalzi d'umore brevi sono normali."
+    ],
+    [
+     "Secondo l'OMS, entro che età inizia metà dei disturbi mentali?",
+     [
+      "14 anni",
+      "30 anni",
+      "50 anni"
+     ],
+     0,
+     "Per questo è importante chiedere aiuto presto."
+    ]
+   ],
+   "p": "Psicologia dell'adolescenza",
+   "img": "immagini/adolescenza.svg"
+  },
+  {
+   "id": "ado6",
+   "t": "psi",
+   "ti": "Social media e benessere",
+   "s": "Adolescenza · 6 di 7 · Cosa dice davvero la ricerca",
+   "c": [
+    "Si sente spesso dire che i social rovinano gli adolescenti. La ricerca è più sfumata: grandi studi su migliaia di ragazzi hanno trovato, in media, legami tra uso dei social e benessere piuttosto piccoli. Altri ricercatori sostengono che l'effetto sia più forte, soprattutto per le ragazze.",
+    "Conta meno 'quanto' e più 'come'. Scrivere agli amici e sentirsi parte di un gruppo può fare bene; scorrere passivamente vite perfette e confrontarsi con gli altri tende a far sentire peggio.",
+    "Un effetto più chiaro riguarda il sonno: il telefono a letto ruba ore di riposo, e la mancanza di sonno peggiora l'umore. Anche le notifiche, con le loro ricompense imprevedibili, rendono difficile staccarsi.",
+    "Alcuni ragazzi sono più vulnerabili di altri, ad esempio chi ha già un'autostima fragile o subisce cyberbullismo. Strategie utili: notifiche spente, telefono fuori dalla camera la notte, chiedersi 'come mi sento dopo averlo usato?' e seguire account che fanno stare bene."
+   ],
+   "k": "Sui social conta come li usi: connettersi con gli amici aiuta, confrontarsi e perdere sonno no.",
+   "q": [
+    [
+     "Che cosa hanno trovato in media i grandi studi su social e benessere?",
+     [
+      "Legami piuttosto piccoli",
+      "Un danno enorme per tutti",
+      "Nessuna differenza in nessun caso"
+     ],
+     0,
+     "Il dibattito tra i ricercatori è ancora aperto."
+    ],
+    [
+     "Quale uso dei social tende a far sentire peggio?",
+     [
+      "Scorrere passivamente e confrontarsi",
+      "Scrivere agli amici",
+      "Organizzare un'uscita"
+     ],
+     0,
+     "Conta più il 'come' del 'quanto'."
+    ],
+    [
+     "Su che cosa i social hanno un effetto più chiaro?",
+     [
+      "Sul sonno",
+      "Sull'altezza",
+      "Sulla vista dei colori"
+     ],
+     0,
+     "Il telefono a letto ruba ore di riposo."
+    ],
+    [
+     "Quale strategia aiuta?",
+     [
+      "Telefono fuori dalla camera la notte",
+      "Notifiche sempre accese",
+      "Controllare il telefono appena svegli"
+     ],
+     0,
+     "Anche spegnere le notifiche aiuta."
+    ]
+   ],
+   "p": "Psicologia dell'adolescenza",
+   "img": "immagini/adolescenza.svg"
+  },
+  {
+   "id": "ado7",
+   "t": "psi",
+   "ti": "Genitori e figli adolescenti",
+   "s": "Adolescenza · 7 di 7 · Regole, affetto e autonomia",
+   "c": [
+    "La psicologa Diana Baumrind descrisse diversi stili educativi. Quello 'autorevole' unisce affetto e regole chiare, spiegate e discusse. Quello 'autoritario' ha molte regole ma poco dialogo; quello 'permissivo' tanto affetto ma pochi limiti.",
+    "Molti studi associano lo stile autorevole a risultati migliori: più autostima, migliori risultati scolastici, meno comportamenti a rischio. I ragazzi sanno cosa ci si aspetta da loro e sentono di potersi confrontare.",
+    "I litigi aumentano all'inizio dell'adolescenza, ma riguardano soprattutto cose quotidiane: orari, camera in disordine, telefono. Nella maggior parte delle famiglie il legame resta forte, e i valori di fondo dei genitori continuano a contare.",
+    "Chiedere più autonomia è il compito dell'adolescente; concederla gradualmente, mano a mano che cresce la fiducia, è quello dell'adulto. Ascoltare senza giudicare subito, e scegliere le battaglie che contano davvero, aiuta entrambi."
+   ],
+   "k": "Affetto più regole spiegate funziona meglio: l'autonomia cresce insieme alla fiducia.",
+   "q": [
+    [
+     "Che cosa unisce lo stile 'autorevole'?",
+     [
+      "Affetto e regole chiare spiegate",
+      "Molte regole e poco dialogo",
+      "Molto affetto e nessun limite"
+     ],
+     0,
+     "Lo descrisse Diana Baumrind."
+    ],
+    [
+     "Su che cosa litigano più spesso genitori e adolescenti?",
+     [
+      "Cose quotidiane come orari e telefono",
+      "I valori fondamentali",
+      "Nulla, non litigano mai"
+     ],
+     0,
+     "Il legame di fondo di solito resta forte."
+    ],
+    [
+     "A che cosa è associato lo stile autorevole?",
+     [
+      "Più autostima e meno comportamenti a rischio",
+      "Più ribellione",
+      "Peggiori risultati scolastici"
+     ],
+     0,
+     "Secondo molti studi."
+    ],
+    [
+     "Come conviene concedere l'autonomia?",
+     [
+      "Gradualmente, con la fiducia",
+      "Tutta subito",
+      "Mai fino ai 25 anni"
+     ],
+     0,
+     "Ascoltare e scegliere le battaglie importanti aiuta."
+    ]
+   ],
+   "p": "Psicologia dell'adolescenza",
+   "img": "immagini/adolescenza.svg"
+  }
+ ]
+}
